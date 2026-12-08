@@ -1,0 +1,1533 @@
+[
+  {
+    "id": "bp-crusade",
+    "name": "Crusade Battle Pack",
+    "version": "v5.0",
+    "pointsTiers": [
+      {
+        "size": "Small",
+        "points": 1000,
+        "notes": "No Lords of War. Variation +/- 250 or 500pts."
+      },
+      {
+        "size": "Average",
+        "points": 1500,
+        "notes": "No Lords of War. Variation +/- 250 or 500pts."
+      },
+      {
+        "size": "Large",
+        "points": 2000,
+        "notes": "Lords of War permitted (2,000pts and above)."
+      }
+    ],
+    "forceOrg": {
+      "crusade": {
+        "HQ": {
+          "min": 1,
+          "max": 3,
+          "compulsory": 1,
+          "label": "HQ"
+        },
+        "Troops": {
+          "min": 2,
+          "max": 6,
+          "compulsory": 2,
+          "label": "Troops"
+        },
+        "Elite": {
+          "min": 0,
+          "max": 4,
+          "compulsory": 0,
+          "label": "Elite"
+        },
+        "Fast Attack": {
+          "min": 0,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Fast Attack"
+        },
+        "Heavy Support": {
+          "min": 0,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Heavy Support"
+        },
+        "Flyer": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Flyer"
+        },
+        "Fortification": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Fortification"
+        },
+        "Lord of War": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Lord of War (2000+ pts)"
+        }
+      },
+      "allied": {
+        "HQ": {
+          "min": 1,
+          "max": 1,
+          "compulsory": 1,
+          "label": "HQ"
+        },
+        "Troops": {
+          "min": 1,
+          "max": 3,
+          "compulsory": 1,
+          "label": "Troops"
+        },
+        "Elite": {
+          "min": 0,
+          "max": 2,
+          "compulsory": 0,
+          "label": "Elite"
+        },
+        "Fast Attack": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Fast Attack"
+        },
+        "Heavy Support": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Heavy Support"
+        }
+      }
+    },
+    "missionSpecialRules": [
+      {
+        "name": "Night Fighting",
+        "rules": "No unit is considered visible for shooting unless within 18\". Roll 2D6 before deployment: 2-4 Dawn (rounds 1-2), 5-9 Day (not used), 10-12 Dusk (rounds 4-5)."
+      },
+      {
+        "name": "Prepared Defence",
+        "rules": "Player going second may have every eligible unit set to a Reaction before turn 1 begins."
+      },
+      {
+        "name": "Dedicated Transports",
+        "rules": "You may take 1 Dedicated Transport for each Troops or Elite slot you have filled in your army."
+      }
+    ],
+    "weatherTable": [
+      {
+        "roll": 1,
+        "name": "Sweltering Heat",
+        "description": "Gets Hot! triggers on unmodified 1 or 2 while active."
+      },
+      {
+        "roll": 2,
+        "name": "Pouring Rain & Mud",
+        "description": "All terrain (including open ground) treated as Difficult. Fly units treat all terrain as Dangerous."
+      },
+      {
+        "roll": 3,
+        "name": "Freezing Temperatures",
+        "description": "Units wishing to Advance must first pass a Leadership test."
+      },
+      {
+        "roll": 4,
+        "name": "Warp Storm",
+        "description": "Psykers suffering Perils add +1 to their Perils of the Warp roll."
+      },
+      {
+        "roll": 5,
+        "name": "Unholy Ground",
+        "description": "All units -1 Ld. Daemon units gain +1 Ld instead."
+      },
+      {
+        "roll": 6,
+        "name": "Acid Rain",
+        "description": "All units must re-roll Armour save rolls of 6. Vehicles count all facings as 1 lower."
+      }
+    ],
+    "secondarySelectionMode": "self",
+    "secondaryObjectives": [
+      {
+        "name": "Decapitating Strike",
+        "description": "Score 1 additional VP if the enemy Warlord has been slain at the end of the Battle."
+      },
+      {
+        "name": "Give no Ground",
+        "description": "Score 1 additional VP if there are no enemy models in your deployment zone at the end of the battle."
+      },
+      {
+        "name": "Armor Kill",
+        "description": "Score 1 additional VP if the enemy has no Vehicle type units left on the board which are not Wrecks at the end of the battle."
+      },
+      {
+        "name": "Genocide",
+        "description": "Score 1 additional VP if the enemy has no Infantry type units left on the board at the end of the battle."
+      },
+      {
+        "name": "Big Game Hunter",
+        "description": "Score 1 additional VP if the enemy has no Monster, Knight or Titan type units at the end of the battle."
+      },
+      {
+        "name": "Despoil",
+        "description": "Score 1 additional VP if you have at least 1 Fortification type unit left on the battlefield at the end of the battle."
+      },
+      {
+        "name": "Terror Strike",
+        "description": "Score 1 additional VP if at least 2 enemy units Fled from the battlefield at the end of the battle."
+      },
+      {
+        "name": "No Shame",
+        "description": "Score 1 additional VP if no units from your army Fled the battlefield at the end of the battle."
+      },
+      {
+        "name": "Priority Survival",
+        "description": "Score 1 additional VP if your Warlord is alive and on the battlefield at the end of the battle."
+      },
+      {
+        "name": "Break the Line",
+        "description": "Score 1 additional VP if you have at least 1 unit in your opponent's deployment zone at the end of the battle."
+      }
+    ],
+    "missions": [
+      {
+        "id": "mis-1",
+        "number": 1,
+        "name": "Sudden Assault",
+        "fluff": "Many battles are unforeseen and unpredictable. Sudden clashing firefights unfold as forces pounce upon unsuspecting foes, scattering armies as carnage unfolds.",
+        "attackerDefender": "Defender deploys first. Attacker deploys second.",
+        "deployment": "Scattered Deployment: Each player rolls D6 for each unit not starting in reserves and deploys in the matching zone. Cannot deploy within 3\" of enemy. Reserves may arrive turn 1 on 3+.",
+        "victoryConditions": [
+          "Score 1 VP each time an opponent unit is slain/removed as casualty.",
+          "Score 1 additional VP if enemy Warlord has been slain.",
+          "Player with highest VP at the end wins."
+        ],
+        "specialRules": [
+          "Night Fighting",
+          "Prepared Defence",
+          "Secondary Objectives"
+        ],
+        "layoutDescription": "Grid divided into scattered sectors (Attacker and Defender zones 1 to 6 interleaved)."
+      },
+      {
+        "id": "mis-2",
+        "number": 2,
+        "name": "Supply Lines",
+        "fluff": "Raids are launched behind enemy lines to intercept and disrupt critical supply routes vital for ongoing campaign survival.",
+        "attackerDefender": "Defender deploys first. Attacker deploys second.",
+        "deployment": "Opposing deployment zones along opposite table edges with 5 objective markers (A, B, C, D, E) along the central convoy route.",
+        "victoryConditions": [
+          "Defender: 1 VP for Obj A, 2 VP each for Obj B, C, or D, 3 VP for Obj E. Holding ALL objectives = Major Victory!",
+          "Attacker: 1 VP for Obj E, 3 VP for Obj C, 2 VP each for Obj D, B, or A. Holding ALL objectives = Major Victory!",
+          "Highest VP (or Major Victory) claims triumph."
+        ],
+        "specialRules": [
+          "Night Fighting",
+          "Prepared Defence",
+          "Secondary Objectives"
+        ],
+        "layoutDescription": "Defender bottom edge, Attacker top edge. 5 Objectives along central corridor: A (rear defender), B/C/D (midfield), E (attacker rear)."
+      },
+      {
+        "id": "mis-3",
+        "number": 3,
+        "name": "Breakthrough",
+        "fluff": "Forces array themselves to smash through the frontline and overrun vital operational sectors beyond.",
+        "attackerDefender": "Defender deploys first. Attacker deploys second.",
+        "deployment": "Standard opposing deployment zones across long table edges. 5 Objectives placed across both territories.",
+        "victoryConditions": [
+          "Score 1 VP for each objective controlled partially within your own deployment zone.",
+          "Score 2 VP for each objective controlled partially within opponent's deployment zone.",
+          "In case of draw: side with most enemy units slain scores Minor Victory!"
+        ],
+        "specialRules": [
+          "Night Fighting",
+          "Prepared Defence",
+          "Secondary Objectives"
+        ],
+        "layoutDescription": "Linear confrontation with 3 objectives near attacker edge and 2 near defender edge."
+      },
+      {
+        "id": "mis-4",
+        "number": 4,
+        "name": "Hold or Die",
+        "fluff": "One side finds themselves surrounded on all sides and must hold a singular bastion until relief forces arrive or die to the last warrior.",
+        "attackerDefender": "Defender deploys first in center. Attacker deploys surrounding flanking zones second.",
+        "deployment": "Each side must place up to 50% in reserves (arrive via Outflank turn 2+). Defender deploys in central redoubt.",
+        "victoryConditions": [
+          "Controlling the Central Objective at game end scores 3 VP.",
+          "Defender scores 1 VP for each surviving unit on the battlefield.",
+          "Attacker scores 1 VP for each enemy unit slain (including summoned).",
+          "Highest VP at game end wins."
+        ],
+        "specialRules": [
+          "Night Fighting",
+          "Prepared Defence",
+          "Secondary Objectives"
+        ],
+        "layoutDescription": "Central Defender zone containing 1 primary objective, surrounded by Attacker pincer deployment zones."
+      },
+      {
+        "id": "mis-5",
+        "number": 5,
+        "name": "Onslaught",
+        "fluff": "Armies grind against each other in an escalating assault of pure attrition, determined to break each other's will.",
+        "attackerDefender": "Defender deploys first. Attacker deploys second.",
+        "deployment": "Opposing flank deployment zones.",
+        "victoryConditions": [
+          "Score 2 VP if opponent has less than 50% of total army alive.",
+          "Score 3 VP if opponent has less than 25% of total army alive.",
+          "Score 1 VP if enemy Warlord is slain.",
+          "Highest VP wins."
+        ],
+        "specialRules": [
+          "Night Fighting",
+          "Prepared Defence",
+          "Secondary Objectives"
+        ],
+        "layoutDescription": "Pitch battle across open theater, attrition focused."
+      },
+      {
+        "id": "mis-6",
+        "number": 6,
+        "name": "Border Patrol",
+        "fluff": "Clashing border patrols battle over vital crossroads and passes between contested imperial sectors.",
+        "attackerDefender": "Defender deploys first. Attacker deploys second.",
+        "deployment": "Opposing deployment zones with 4 tactical border markers.",
+        "victoryConditions": [
+          "1 VP for controlling the objective in your own deployment zone.",
+          "2 VP each for controlling either of the two center objectives.",
+          "3 VP for controlling the objective in your opponent's deployment zone.",
+          "Highest VP at end wins."
+        ],
+        "specialRules": [
+          "Night Fighting",
+          "Prepared Defence",
+          "Secondary Objectives"
+        ],
+        "layoutDescription": "1 friendly base objective, 2 neutral crossroad objectives in center, 1 hostile forward objective."
+      }
+    ]
+  },
+  {
+    "id": "bp-war-games",
+    "name": "War Games Battle Pack",
+    "version": "v5.0",
+    "description": "To test the skill at arms of generals and their men is the ultimate in competition. Through such battles, perfection for the greater war is honed. Intended for competitive level play.",
+    "pointsTiers": [
+      {
+        "size": "Small",
+        "points": 1000,
+        "notes": "No Lords of War."
+      },
+      {
+        "size": "Average",
+        "points": 1500,
+        "notes": "Recommended for competitive games which allow customization but require careful tool selection."
+      },
+      {
+        "size": "Large",
+        "points": 2000,
+        "notes": "Ideal for large-scale games. Lords of War permitted (2,000pts and above)."
+      }
+    ],
+    "forceOrg": {
+      "wargames": {
+        "HQ": {
+          "min": 1,
+          "max": 3,
+          "compulsory": 1,
+          "label": "HQ"
+        },
+        "Troops": {
+          "min": 2,
+          "max": 6,
+          "compulsory": 2,
+          "label": "Troops"
+        },
+        "Elite": {
+          "min": 0,
+          "max": 4,
+          "compulsory": 0,
+          "label": "Elite"
+        },
+        "Fast Attack": {
+          "min": 0,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Fast Attack"
+        },
+        "Heavy Support": {
+          "min": 0,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Heavy Support"
+        },
+        "Flyer": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Flyer"
+        },
+        "Fortification": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Fortification"
+        },
+        "Lord of War": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Lord of War (2000+ pts)"
+        }
+      },
+      "allied": {
+        "HQ": {
+          "min": 0,
+          "max": 0,
+          "compulsory": 0,
+          "label": "No Allied Detachments Permitted"
+        }
+      }
+    },
+    "missionSpecialRules": [
+      {
+        "name": "Prepared Defence",
+        "rules": "When a Mission contains this special rule, the player who is going second in the game may have every unit set to a reaction that the unit is eligible for. A unit that is eligible for more than 1 type of reaction must clearly declare which one each unit is set to before the first turn begins. Every unit in the game can be set to overwatch, while Vehicles with smoke launchers have the option to set to smoke, other units with unique reactions may opt to set their reaction instead."
+      }
+    ],
+    "secondarySelectionMode": "opponent",
+    "secondaryObjectives": [
+      {
+        "name": "Decapitating Strike",
+        "description": "Score 1 additional VP if the enemy Warlord has been slain at the end of the Battle."
+      },
+      {
+        "name": "Give no Ground",
+        "description": "Score 1 additional VP if there are no enemy models in its deployment zone at the end of the battle."
+      },
+      {
+        "name": "Armor Kill",
+        "description": "Score 1 additional VP if the enemy has no Vehicle type units left on the board which are not Wrecks at the end of the battle."
+      },
+      {
+        "name": "Genocide",
+        "description": "Score 1 additional VP if the enemy has no Infantry type units left on the board at the end of the battle."
+      },
+      {
+        "name": "Big Game Hunter",
+        "description": "Score 1 additional VP if the enemy has no Monster, Knight or Titan type units at the end of the battle."
+      },
+      {
+        "name": "Despoil",
+        "description": "Score 1 additional VP if you have at least 1 Fortification type unit left on the battlefield at the end of the battle."
+      },
+      {
+        "name": "Terror Strike",
+        "description": "Score 1 additional VP if at least 2 enemy units Fled from the battlefield at the end of the battle."
+      },
+      {
+        "name": "No Shame",
+        "description": "Score 1 additional VP if no units from your army Fled the battlefield at the end of the battle."
+      },
+      {
+        "name": "Priority Survival",
+        "description": "Score 1 additional VP if your Warlord is alive and on the battlefield at the end of the battle."
+      },
+      {
+        "name": "Break the Line",
+        "description": "Score 1 additional VP if you have at least 1 unit in your opponent's deployment zone at the end of the battle."
+      }
+    ],
+    "missions": [
+      {
+        "id": "wg-1",
+        "number": 1,
+        "name": "Point Control (Territory Points)",
+        "fluff": "Test your skills in a competition to control territory points.",
+        "attackerDefender": "Red Player deploys first, then Blue Player. Roll off to determine first turn.",
+        "deployment": "Opposing deployment zones across the table with 3 objective markers placed along the horizontal center line.",
+        "victoryConditions": [
+          "Each player starts with 10VP.",
+          "At the end of each player turn, a player loses 1VP for each objective controlled by their opponent.",
+          "At the end of Battle Round 5, the player with the most VP remaining is the winner.",
+          "Players may score additional VP by fulfilling secondary Objectives."
+        ],
+        "specialRules": [
+          "Prepared Defence",
+          "Secondary Objectives"
+        ],
+        "layoutDescription": "Red zone along top edge, Blue zone along bottom edge. 3 Objective Markers spaced along the center midline."
+      },
+      {
+        "id": "wg-2",
+        "number": 2,
+        "name": "Domination",
+        "fluff": "Combatants must dominate the battlefield to score points in a race to victory.",
+        "attackerDefender": "Red Player deploys first, then Blue Player. Roll off to determine first turn.",
+        "deployment": "Opposing deployment zones across the table with 3 objective markers along the center.",
+        "victoryConditions": [
+          "At the end of each Battle Round, a player scores 1VP if they control at least 2 Objective Markers. If an Objective is contested, neither player counts as controlling it.",
+          "You may score additional VP by completing Secondary Objectives.",
+          "At the end of Battle Round 5, the player with the most VP is the winner."
+        ],
+        "specialRules": [
+          "Prepared Defence",
+          "Secondary Objectives"
+        ],
+        "layoutDescription": "Red zone top edge, Blue zone bottom edge. 3 Objective Markers in the midfield."
+      },
+      {
+        "id": "wg-3",
+        "number": 3,
+        "name": "Head-to-Head",
+        "fluff": "In head-to-head combat. Clash with the opponent for supremacy as the better warrior.",
+        "attackerDefender": "Red Player deploys first, then Blue Player. Roll off to determine first turn.",
+        "deployment": "Short table edges: Blue deployment zone on left flank, Red deployment zone on right flank.",
+        "victoryConditions": [
+          "Players score 1VP for each enemy unit that is Slain and removed from play or otherwise becomes a Wreck.",
+          "You may score additional VP by completing Secondary Objectives.",
+          "At the end of the Battle Round 3, the player with the most VP is the winner."
+        ],
+        "specialRules": [
+          "Prepared Defence",
+          "Secondary Objectives"
+        ],
+        "layoutDescription": "Flank-to-flank clash along short edges. Pure attrition combat across 3 Battle Rounds."
+      }
+    ]
+  },
+  {
+    "id": "bp-void-war",
+    "name": "Void War Battle Pack",
+    "version": "v5.0",
+    "description": "As endless battles rage across worlds, so too does blood run thick through the void of space. Boarding actions and close-quarters combat fought in the bowels of starships, space stations, and upon the exposed hulls of void craft.",
+    "pointsTiers": [
+      {
+        "size": "Small",
+        "points": 1000,
+        "notes": "Lords of War not permitted. Variation +/- 250 or 500pts."
+      },
+      {
+        "size": "Average",
+        "points": 1500,
+        "notes": "Lords of War not permitted. Variation +/- 250 or 500pts."
+      },
+      {
+        "size": "Large",
+        "points": 2000,
+        "notes": "Lords of War not permitted. Variation +/- 250 or 500pts."
+      }
+    ],
+    "forceOrg": {
+      "void": {
+        "HQ": {
+          "min": 1,
+          "max": 3,
+          "compulsory": 1,
+          "label": "HQ"
+        },
+        "Troops": {
+          "min": 2,
+          "max": 6,
+          "compulsory": 2,
+          "label": "Troops"
+        },
+        "Elite": {
+          "min": 0,
+          "max": 4,
+          "compulsory": 0,
+          "label": "Elite"
+        },
+        "Fast Attack": {
+          "min": 0,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Fast Attack"
+        },
+        "Heavy Support": {
+          "min": 0,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Heavy Support"
+        }
+      },
+      "allied": {
+        "HQ": {
+          "min": 1,
+          "max": 1,
+          "compulsory": 1,
+          "label": "HQ"
+        },
+        "Troops": {
+          "min": 1,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Troops"
+        },
+        "Elite": {
+          "min": 0,
+          "max": 2,
+          "compulsory": 0,
+          "label": "Elite"
+        },
+        "Fast Attack": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Fast Attack"
+        },
+        "Heavy Support": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Heavy Support"
+        }
+      }
+    },
+    "missionSpecialRules": [
+      {
+        "name": "Hazardous Environment",
+        "rules": "Before the start of a Mission, determine environmental effects by rolling a D4: 1. Blackout (visibility capped at 12\" unless Night Vision), 2. Radiation Leak (-1 Toughness to non-Walker/Automata units), 3. Geller Field Failure (Perils on doubles, -1 Ld to non-Daemons), 4. Compartment Fires (stationary units take D6+2 automatic S3 hits at end of Movement)."
+      },
+      {
+        "name": "Zone Mortalis",
+        "rules": "All Blast and Large Blast weapons do not scatter and instead are treated as rolling 1\" when they would scatter their blast marker. Weapons with Spray gain Shred. Units with Jump Packs/Wings/Jetpacks may never Deep Strike. Units equipped with Jump Packs/Wings/Jetpacks that perform a Normal Move or an Advance Move must take dangerous terrain tests at the end of their Movement unless they move less than half their Movement (M) characteristic."
+      },
+      {
+        "name": "Enemy Unknown",
+        "rules": "During deployment, assign each unit a secret number and place numbered blip markers. Markers move as their assigned unit. The first time a marker draws visibility to an enemy unit or marker, deploy the assigned unit within 1\" of the marker and remove it."
+      },
+      {
+        "name": "Prepared Defence",
+        "rules": "Player going second may set every unit to an eligible reaction before turn 1 begins."
+      },
+      {
+        "name": "Hazardous Materials",
+        "rules": "Each time a unit shoots with an S7+ weapon, roll off: winner places and scatters a Large Blast marker dealing automatic S8 AP5 hits to all models hit."
+      },
+      {
+        "name": "Final Stand",
+        "rules": "The Defender's units do not take Panic tests. They are considered to have automatically passed all Panic tests they are required to make."
+      },
+      {
+        "name": "Power Spike and Rerouting",
+        "rules": "At the start of each battle round, Attacker selects 1 objective to be worth 2VP this round; Defender selects 1 objective to be worth 0VP this round."
+      },
+      {
+        "name": "Dark of Void",
+        "rules": "When a unit would take a Pinning test or takes a hit from an S7+ weapon, every model in the unit must take an Initiative test (roll D6). If the roll is higher than the model's Initiative, it is slain and sucked into the vacuum of space!"
+      },
+      {
+        "name": "Forwards Assault",
+        "rules": "The Attacker may not place units in Outflank and may not use the Outflank special rule. The Defender may not place units in Deep Strike and may not use the Deep Strike special rule."
+      }
+    ],
+    "environmentalEffects": [
+      {
+        "roll": 1,
+        "name": "Blackout",
+        "description": "Units in both armies cannot target enemy units or draw visibility to any unit more than 12\" away unless they have the Night Vision special rule."
+      },
+      {
+        "roll": 2,
+        "name": "Radiation Leak",
+        "description": "All units that are not Walker or Automata type units have their Toughness (T) characteristic reduced by 1."
+      },
+      {
+        "roll": 3,
+        "name": "Geller Field Failure",
+        "description": "Psykers suffer a Peril of the Warp on any result of a doubles when attempting to cast Psychic Powers. All units except those with the Daemon keyword suffer -1 to their Leadership (LD) characteristic."
+      },
+      {
+        "roll": 4,
+        "name": "Compartment Fires",
+        "description": "Any unit that does not move in the Movement Phase is caught in rapidly spreading fires and takes D6+2 Automatic Strength 3 hits with no AP at the end of the Movement Phase. Saves may be taken as normal against these hits."
+      }
+    ],
+    "missions": [
+      {
+        "id": "vw-1",
+        "number": 1,
+        "name": "Hull Breach",
+        "fluff": "Boarding torpedoes and teleporting troops breach the enemy vessel to carve a path forward through desperate defenders.",
+        "attackerDefender": "Defender deploys first. Attacker deploys second.",
+        "deployment": "Attacker top zone, Defender bottom zone. Uses Enemy Unknown hidden numbered markers.",
+        "victoryConditions": [
+          "Attacker scores 1VP for each unit that ends the game in the Defenders Deployment Zone or moved off the board from the Defenders Deployment Zone during the battle.",
+          "Defender scores 1VP for each Attacker unit that was slain and removed from play as a casualty.",
+          "Player with highest VP at the end of the game is the winner."
+        ],
+        "specialRules": [
+          "Hazardous Environment",
+          "Prepared Defence",
+          "Zone Mortalis"
+        ],
+        "layoutDescription": "Attacker top zone, Defender bottom zone. Forward assault restrictions apply (Attacker cannot Outflank; Defender cannot Deep Strike)."
+      },
+      {
+        "id": "vw-2",
+        "number": 2,
+        "name": "Hangar Control",
+        "fluff": "Fierce combat erupts in flight decks and cargo bays near rows of vehicles and volatile fuel stores.",
+        "attackerDefender": "Attacker deploys first (corner red zone), Defender deploys second (opposite corner blue zone).",
+        "deployment": "Opposing diagonal corners with 6 objective markers across cargo bays and hangars.",
+        "victoryConditions": [
+          "Players score 1 VP at the end of the game for each Objective they control.",
+          "Hazardous Materials: Whenever a unit shoots with an S7+ weapon, roll off: winner places and scatters a Large Blast marker dealing automatic S8 AP5 hits to all models hit.",
+          "Player with the most Victory Points at the end of the game wins the battle."
+        ],
+        "specialRules": [
+          "Hazardous Environment",
+          "Prepared Defence",
+          "Zone Mortalis"
+        ],
+        "layoutDescription": "Attacker corner zone, Defender opposite corner zone, with 6 distributed objective markers."
+      },
+      {
+        "id": "vw-3",
+        "number": 3,
+        "name": "Bridge Defence",
+        "fluff": "The bridge of the starship is heavily fortified as attackers attempt to decapitate vessel command.",
+        "attackerDefender": "Defender deploys first in central command zone. Attacker deploys second in pincer zones.",
+        "deployment": "Defender central bridge zone, Attacker outer surrounding flanking zones.",
+        "victoryConditions": [
+          "Attacker scores 1VP for slaying the Defender's Warlord.",
+          "Both sides score 1 VP for each quadrant of the battlefield they control (more models than opponent; Bulky (x) counts as x models).",
+          "Final Stand: Defender units do not take Panic tests (automatically pass).",
+          "Side with the most VP at the end of the battle is the winner."
+        ],
+        "specialRules": [
+          "Hazardous Environment",
+          "Prepared Defence",
+          "Zone Mortalis"
+        ],
+        "layoutDescription": "Central command bridge flanked by attacker corridors. Table divided into 4 scored quadrants."
+      },
+      {
+        "id": "vw-4",
+        "number": 4,
+        "name": "Power Supply",
+        "fluff": "Battle spills into engineeriums and critical engine reactors providing power to the entire starship.",
+        "attackerDefender": "Defender deploys first, Attacker deploys second.",
+        "deployment": "Attacker left flank triangle zone, Defender right flank triangle zone with 3 central reactor objectives.",
+        "victoryConditions": [
+          "Both players score 1VP at the end of each battle round for each Objective they control.",
+          "Power Spike and Rerouting: Start of each round, Attacker selects 1 objective to be worth 2VP; Defender selects 1 objective to be worth 0VP.",
+          "Player with the highest number of Victory Points at the end of the game is the winner."
+        ],
+        "specialRules": [
+          "Hazardous Environment",
+          "Prepared Defence",
+          "Zone Mortalis"
+        ],
+        "layoutDescription": "Opposing angled deployment zones with 3 reactor objectives along the power conduit line."
+      },
+      {
+        "id": "vw-5",
+        "number": 5,
+        "name": "Sweep & Clear",
+        "fluff": "Roving forces clash room by room in ruthless compartment-clearing firefights where no quarter is given.",
+        "attackerDefender": "Attacker deploys first, Defender deploys second.",
+        "deployment": "Opposing deployment zones utilizing Enemy Unknown hidden numbered markers.",
+        "victoryConditions": [
+          "Each player scores 1VP for each enemy unit that is completely slain and removed from play but did not retreat from the battlefield.",
+          "Player with the highest number of Victory Points at the end of the game is the winner."
+        ],
+        "specialRules": [
+          "Hazardous Environment",
+          "Prepared Defence",
+          "Zone Mortalis"
+        ],
+        "layoutDescription": "Opposing deployment zones in ship interior; blinds/markers used until line of sight is drawn."
+      },
+      {
+        "id": "vw-6",
+        "number": 6,
+        "name": "Void Clash",
+        "fluff": "Desperate boarding operations take place on the outer hull of the starship exposed directly to the cold void of space.",
+        "attackerDefender": "Attacker deploys first (two circular airlock zones), Defender deploys second (two opposing airlock zones).",
+        "deployment": "Surface airlocks and hull breach access points across the exposed ship exterior.",
+        "victoryConditions": [
+          "Each player scores 1VP for each deployment zone they control at the end of the battle.",
+          "Dark of Void: When a unit takes a Pinning test or hit from an S7+ weapon, every model takes an Initiative test. If roll > I, the model is blown into deep space and instantly slain!",
+          "Player with the highest number of Victory Points at the end of the game is the winner."
+        ],
+        "specialRules": [
+          "Prepared Defence"
+        ],
+        "layoutDescription": "Exterior ship hull with 4 circular airlock/access deployment zones."
+      }
+    ]
+  },
+  {
+    "id": "bp-shadow-war",
+    "name": "Shadow War Battle Pack",
+    "version": "v5.0",
+    "description": "In the shadows of a thousand crusades, smaller more focused skirmishes unfold for critical and non-critical objectives alike. Asymmetrical challenges of warfare, vital intelligence, raided munitions, dark rituals, and the recovery of holy relics.",
+    "pointsTiers": [
+      {
+        "size": "Small",
+        "points": 800,
+        "notes": "No Lords of War. Variation +/- 250 or 500pts."
+      },
+      {
+        "size": "Average",
+        "points": 1000,
+        "notes": "No Lords of War. Variation +/- 250 or 500pts."
+      },
+      {
+        "size": "Large",
+        "points": 1500,
+        "notes": "No Lords of War. Variation +/- 250 or 500pts."
+      }
+    ],
+    "forceOrg": {
+      "shadow": {
+        "HQ": {
+          "min": 1,
+          "max": 3,
+          "compulsory": 1,
+          "label": "HQ"
+        },
+        "Troops": {
+          "min": 2,
+          "max": 6,
+          "compulsory": 2,
+          "label": "Troops"
+        },
+        "Elite": {
+          "min": 0,
+          "max": 4,
+          "compulsory": 0,
+          "label": "Elite"
+        },
+        "Fast Attack": {
+          "min": 0,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Fast Attack"
+        },
+        "Heavy Support": {
+          "min": 0,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Heavy Support"
+        },
+        "Flyer": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Flyer"
+        }
+      },
+      "allied": {
+        "HQ": {
+          "min": 0,
+          "max": 0,
+          "compulsory": 0,
+          "label": "No Allied Detachments in Shadow War"
+        }
+      }
+    },
+    "missionSpecialRules": [
+      {
+        "name": "Night Fighting",
+        "rules": "No unit on the battlefield is considered visible for the purposes of shooting attacks unless they are within 18\" during Night Fighting. Roll 2D6 before deployment: 2-4 Dawn (rounds 1-2), 5-9 Day (not in effect), 10-12 Dusk (rounds 4-5+)."
+      },
+      {
+        "name": "Prepared Defence",
+        "rules": "The player going second may have every unit set to an eligible reaction before the first turn begins."
+      },
+      {
+        "name": "Weather Effects",
+        "rules": "Roll a D6 to determine the weather pattern for the battlefield (optional): 1. Sweltering Heat (Gets Hot on 1-2), 2. Pouring Rain & Mud (Difficult terrain; Fly treated as Dangerous), 3. Freezing Temperatures (Ld test to Advance), 4. Warp Storm (+1 to Perils roll), 5. Unholy Ground (-1 Ld, +1 Ld to Daemons), 6. Acid Rain (re-roll 6s on Armour saves, -1 to all Armour Facings)."
+      },
+      {
+        "name": "The Relic",
+        "rules": "Only a Character model ending movement within 2\" can pick up the relic (cannot shoot, charge, fight, react, cast, or use rites/prayers while holding). If a Character holding the relic is slain, place the marker within 1\" of the model before removing it."
+      },
+      {
+        "name": "Evacuation",
+        "rules": "Transports and units embarked upon them during deployment must begin the game in reserves and may not arrive until the second battle round."
+      },
+      {
+        "name": "Time Limit",
+        "rules": "This mission is only played for 4 Battle Rounds instead of 5. Attacker can burn stockpiles at round end for VP equal to the current round number."
+      },
+      {
+        "name": "Chosen target",
+        "rules": "Before deployment, Attacker designates 1 enemy non-expendable unit. Slaying it yields VP based on its characteristics (sum total: Infantry 1VP, Veteran 1VP, Character 2VP, Cavalry/Bike/Jetbike 2VP, Walker/Monster/Battlesuit 3VP, Super Heavy 4VP, Warlord 1VP, Vehicle 3VP)."
+      },
+      {
+        "name": "Forward Elements",
+        "rules": "Units may not Infiltrate during deployment. Units must sweep objectives in ascending numerical order by Setting to Observe instead of shooting."
+      },
+      {
+        "name": "The Ritual",
+        "rules": "Controlling 4 of the 5 ritual pillar sites at the end of the game grants an immediate victory."
+      },
+      {
+        "name": "Recovery Vehicles",
+        "rules": "Any Transport may be designated a Recovery Vehicle during deployment (losing transport capacity). While within 6\" of an objective, allows re-rolling the salvage VP dice. Each surviving Recovery Vehicle scores D3 extra VP."
+      }
+    ],
+    "weatherTable": [
+      {
+        "roll": 1,
+        "name": "Sweltering Heat",
+        "description": "Weapons with Gets Hot! get hot on an unmodified hit roll of 1 or 2."
+      },
+      {
+        "roll": 2,
+        "name": "Pouring Rain & Mud",
+        "description": "All terrain including open terrain is treated as Difficult terrain. Units with Fly treat all terrain as dangerous terrain."
+      },
+      {
+        "roll": 3,
+        "name": "Freezing Temperatures",
+        "description": "If a unit wishes to Advance in the Movement phase, it must first pass a Leadership test."
+      },
+      {
+        "roll": 4,
+        "name": "Warp Storm",
+        "description": "Psykers suffering a Peril of the Warp add 1 to the roll on the Peril of the Warp chart."
+      },
+      {
+        "roll": 5,
+        "name": "Unholy Ground",
+        "description": "All units have -1 Leadership (LD). Units with Daemon keyword gain +1 Leadership (LD)."
+      },
+      {
+        "roll": 6,
+        "name": "Acid Rain",
+        "description": "All units must re-roll Armour save rolls of a 6. Vehicle type units count all Armour Facings as 1 lower."
+      }
+    ],
+    "missions": [
+      {
+        "id": "sw-1",
+        "number": 1,
+        "name": "The Relic",
+        "fluff": "Forces clash in brutal skirmishes over an ancient, holy icon that could turn the tide of an entire crusade.",
+        "attackerDefender": "Attacker deploys first, Defender deploys second.",
+        "deployment": "Opposing deployment zones with a single Relic token in the dead centre of the table.",
+        "victoryConditions": [
+          "The Relic: Only a Character model ending movement within 2\" can pick up the relic (cannot shoot, charge, fight, react, cast, or use rites/prayers while holding).",
+          "Evacuation: Transports and embarked units must start in reserves and cannot arrive until battle round 2.",
+          "Attacker Scores VP: 1 VP if Defender never picks up relic; 1 VP if Character holds relic at game end; 1 VP if Character exits via friendly table edge (+1 bonus VP if never embarked on transport); 1 VP if no Characters left but a model is within 6\" of relic.",
+          "Defender Scores VP: 1 VP if Attacker never picks up relic; 1 VP if no Attacker models within 6\" of relic at game end; 1 VP if no Attacker models within 12\" of relic; 1 VP if Defender Character holds relic at game end.",
+          "Winner is player with most VP at end of game."
+        ],
+        "specialRules": [
+          "Night Fighting",
+          "Prepared Defence"
+        ],
+        "layoutDescription": "Opposing deployment zones flanking a solitary sacred relic marker in the exact table center."
+      },
+      {
+        "id": "sw-2",
+        "number": 2,
+        "name": "Supply Raid",
+        "fluff": "Strike forces raid ammunition and supply stockpiles behind enemy lines in swift and brutal firefights.",
+        "attackerDefender": "Attacker deploys first, Defender deploys second.",
+        "deployment": "Opposing zones with 5 supply stockpile objective markers placed across the field.",
+        "victoryConditions": [
+          "Time Limit: Played for 4 Battle Rounds only.",
+          "A player scores 1VP at the end of each Battle Round for every Objective marker they control.",
+          "If Attacker controls an uncontested Objective, they may burn the stockpile at the end of a round: scores VP equal to the current round number, then removes the marker.",
+          "Defender scores 1 additional VP at end of battle for each stockpile not burned by Attacker after round 1.",
+          "Winner is player with most VP at the end of the battle."
+        ],
+        "specialRules": [
+          "Night Fighting",
+          "Prepared Defence"
+        ],
+        "layoutDescription": "Attacker top zone, Defender bottom zone, with 5 stockpile markers between the battle lines."
+      },
+      {
+        "id": "sw-3",
+        "number": 3,
+        "name": "Assassination",
+        "fluff": "High-value targets, commanders, and champion war assets are hunted down in targeted decapitation strikes.",
+        "attackerDefender": "Attacker deploys first, Defender deploys second.",
+        "deployment": "Attacker left zone, Defender right zone.",
+        "victoryConditions": [
+          "Chosen Target: Attacker designates 1 non-Expendable, non-Swarm, non-Dedicated Transport enemy unit before deployment.",
+          "Attacker VP for slaying target: Infantry (1 VP), Veteran (1 VP), Character (2 VP), Cavalry/Bike/Jetbike (2 VP), Walker/Monster/Battlesuit (3 VP), Super Heavy (4 VP), Warlord (1 VP), Vehicle (3 VP). Sum all that apply!",
+          "Defender VP: 1 VP each for slaying 25%, 50%, 75%, and 100% of Attacker army (max 4 VP). +1 VP for slaying enemy Warlord. +1 VP for ending unit in Attacker deployment zone.",
+          "Player with the most VP at end of battle wins."
+        ],
+        "specialRules": [
+          "Night Fighting",
+          "Prepared Defence"
+        ],
+        "layoutDescription": "Opposing flank deployment zones focused on protecting or eliminating designated priority target."
+      },
+      {
+        "id": "sw-4",
+        "number": 4,
+        "name": "Force Recon",
+        "fluff": "Forward recon elements sweep across the terrain in a race to survey contested sectors before the main armies clash.",
+        "attackerDefender": "Defender deploys first, Attacker deploys second.",
+        "deployment": "Opposing diagonal corners with 6 numbered objectives (3 Attacker objectives 1-3, 3 Defender objectives 1-3). Units may not Infiltrate.",
+        "victoryConditions": [
+          "Both players must sweep their 3 objectives in ascending numerical order (1 -> 2 -> 3).",
+          "To Sweep an Objective: A reaction-capable unit sets to Observe instead of shooting while within 6\" of the marker. If alive at start of next player turn, scores 1VP.",
+          "Objectives must be swept in exact numerical order to score VP. Each objective can only be swept once (max 3 VP).",
+          "Winner is player with most VP at the end of the game."
+        ],
+        "specialRules": [
+          "Night Fighting",
+          "Prepared Defence"
+        ],
+        "layoutDescription": "Diagonal corner deployment zones with numbered scan beacons 1, 2, and 3 for each side."
+      },
+      {
+        "id": "sw-5",
+        "number": 5,
+        "name": "The Ritual",
+        "fluff": "Occult cabals and tech-heretics defend arcane pillars while attackers scramble to disrupt a dark rite.",
+        "attackerDefender": "Defender deploys first, Attacker deploys second.",
+        "deployment": "Opposing deployment zones with 5 ritual pillar objective markers across the ritual circle.",
+        "victoryConditions": [
+          "Scattered across the area are 5 figurative ritual pillars (runes, vid feeds, beacons, repair pylons).",
+          "Attacker wins immediately if controlling 4 pillar sites at the end of the game.",
+          "Defender wins immediately if controlling 4 pillar sites at the end of the game.",
+          "If neither side controls 4 pillars, player controlling the most sites at the end wins."
+        ],
+        "specialRules": [
+          "Night Fighting",
+          "Prepared Defence"
+        ],
+        "layoutDescription": "Central pentagram ritual formation of 5 pillar objectives flanked by north/south deployment zones."
+      },
+      {
+        "id": "sw-6",
+        "number": 6,
+        "name": "Recovery",
+        "fluff": "Recovery teams scour battlefield ruins for salvage, clashing with enemy scavengers over precious technology.",
+        "attackerDefender": "Defender deploys first, Attacker deploys second.",
+        "deployment": "Opposing deployment zones with salvage markers across the ruins.",
+        "victoryConditions": [
+          "Recovery Vehicles: Any unit with Transport keyword may be designated a Recovery Vehicle (cannot transport units, allows re-rolling objective VP roll, worth D3 extra VP at end if surviving).",
+          "Salvage Objectives: The first time an objective is captured, player rolls D6. The objective is worth that many VP at game end!",
+          "Player with the most VP at the end of the battle is the winner."
+        ],
+        "specialRules": [
+          "Night Fighting",
+          "Prepared Defence"
+        ],
+        "layoutDescription": "Ruined urban landscape with multiple variable salvage objective caches."
+      }
+    ]
+  },
+  {
+    "id": "bp-maelstrom",
+    "name": "Maelstrom of War Battle Pack",
+    "version": "v5.0",
+    "description": "The Chaos of war is ever changing. In such conflict, victory rests upon a knife's edge as the very goal changes. Designed for standard matched and competitive level play with variable tactical objectives.",
+    "pointsTiers": [
+      {
+        "size": "Small",
+        "points": 1000,
+        "notes": "No Lords of War."
+      },
+      {
+        "size": "Average",
+        "points": 1500,
+        "notes": "Recommended standard competitive size."
+      },
+      {
+        "size": "Large",
+        "points": 2000,
+        "notes": "Lords of War permitted (2,000pts and above)."
+      }
+    ],
+    "forceOrg": {
+      "maelstrom": {
+        "HQ": {
+          "min": 1,
+          "max": 3,
+          "compulsory": 1,
+          "label": "HQ"
+        },
+        "Troops": {
+          "min": 2,
+          "max": 6,
+          "compulsory": 2,
+          "label": "Troops"
+        },
+        "Elite": {
+          "min": 0,
+          "max": 4,
+          "compulsory": 0,
+          "label": "Elite"
+        },
+        "Fast Attack": {
+          "min": 0,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Fast Attack"
+        },
+        "Heavy Support": {
+          "min": 0,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Heavy Support"
+        },
+        "Flyer": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Flyer"
+        },
+        "Fortification": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Fortification"
+        },
+        "Lord of War": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Lord of War (2000+ pts)"
+        }
+      },
+      "allied": {
+        "HQ": {
+          "min": 1,
+          "max": 1,
+          "compulsory": 1,
+          "label": "HQ"
+        },
+        "Troops": {
+          "min": 1,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Troops"
+        },
+        "Elite": {
+          "min": 0,
+          "max": 2,
+          "compulsory": 0,
+          "label": "Elite"
+        },
+        "Fast Attack": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Fast Attack"
+        },
+        "Heavy Support": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Heavy Support"
+        }
+      }
+    },
+    "missionSpecialRules": [
+      {
+        "name": "Prepared Defence",
+        "rules": "Player going second may set every unit to an eligible reaction before turn 1 begins."
+      },
+      {
+        "name": "Variable Primary Objectives",
+        "rules": "Generated each Battle Round. At the start of each of your turns, generate up to 3 Primary Objectives using the D66 table. At the end of each turn, you may discard 1 Objective. Players may also spend 1 VP of their own to force opponent to discard and redraw an objective."
+      }
+    ],
+    "fixedSecondaries": true,
+    "secondarySelectionMode": "fixed",
+    "secondaryObjectives": [
+      {
+        "name": "Decapitating Strike",
+        "description": "Score 1 additional VP if the enemy Warlord has been slain at the end of the Battle."
+      },
+      {
+        "name": "First Blood",
+        "description": "Score 1 additional VP if you were the first player to completely destroy 1 enemy unit."
+      },
+      {
+        "name": "Break the Line",
+        "description": "Score 1 additional VP if you have at least 1 unit in your opponent's deployment zone at the end of the battle."
+      }
+    ],
+    "variableObjectives": [
+      {
+        "roll": 11,
+        "name": "Secure Objective 1",
+        "condition": "Score 1 Victory Point if you control Objective 1 at the end of your turn."
+      },
+      {
+        "roll": 12,
+        "name": "Secure Objective 2",
+        "condition": "Score 1 Victory Point if you control Objective 2 at the end of your turn."
+      },
+      {
+        "roll": 13,
+        "name": "Secure Objective 3",
+        "condition": "Score 1 Victory Point if you control Objective 3 at the end of your turn."
+      },
+      {
+        "roll": 14,
+        "name": "Secure Objective 4",
+        "condition": "Score 1 Victory Point if you control Objective 4 at the end of your turn."
+      },
+      {
+        "roll": 15,
+        "name": "Secure Objective 5",
+        "condition": "Score 1 Victory Point if you control Objective 5 at the end of your turn."
+      },
+      {
+        "roll": 16,
+        "name": "Secure Objective 6",
+        "condition": "Score 1 Victory Point if you control Objective 6 at the end of your turn."
+      },
+      {
+        "roll": 21,
+        "name": "Secure Objective 1",
+        "condition": "Score 1 Victory Point if you control Objective 1 at the end of your turn."
+      },
+      {
+        "roll": 22,
+        "name": "Secure Objective 2",
+        "condition": "Score 1 Victory Point if you control Objective 2 at the end of your turn."
+      },
+      {
+        "roll": 23,
+        "name": "Secure Objective 3",
+        "condition": "Score 1 Victory Point if you control Objective 3 at the end of your turn."
+      },
+      {
+        "roll": 24,
+        "name": "Secure Objective 4",
+        "condition": "Score 1 Victory Point if you control Objective 4 at the end of your turn."
+      },
+      {
+        "roll": 25,
+        "name": "Secure Objective 5",
+        "condition": "Score 1 Victory Point if you control Objective 5 at the end of your turn."
+      },
+      {
+        "roll": 26,
+        "name": "Secure Objective 6",
+        "condition": "Score 1 Victory Point if you control Objective 6 at the end of your turn."
+      },
+      {
+        "roll": 31,
+        "name": "Secure Objective 1",
+        "condition": "Score 1 Victory Point if you control Objective 1 at the end of your turn."
+      },
+      {
+        "roll": 32,
+        "name": "Secure Objective 2",
+        "condition": "Score 1 Victory Point if you control Objective 2 at the end of your turn."
+      },
+      {
+        "roll": 33,
+        "name": "Secure Objective 3",
+        "condition": "Score 1 Victory Point if you control Objective 3 at the end of your turn."
+      },
+      {
+        "roll": 34,
+        "name": "Secure Objective 4",
+        "condition": "Score 1 Victory Point if you control Objective 4 at the end of your turn."
+      },
+      {
+        "roll": 35,
+        "name": "Secure Objective 5",
+        "condition": "Score 1 Victory Point if you control Objective 5 at the end of your turn."
+      },
+      {
+        "roll": 36,
+        "name": "Secure Objective 6",
+        "condition": "Score 1 Victory Point if you control Objective 6 at the end of your turn."
+      },
+      {
+        "roll": 41,
+        "name": "Recon",
+        "condition": "Score 1 Victory Point at end of turn if 1 unit has visibility to 2+ Objective Markers. Score D3 if a single unit has visibility to 4+ Objective Markers."
+      },
+      {
+        "roll": 42,
+        "name": "Behind Enemy Lines",
+        "condition": "Score 1 Victory Point if 1 unit is in opponent's Deployment Zone. If 3 non-Expendable units are present, score D3 Victory Points instead."
+      },
+      {
+        "roll": 43,
+        "name": "Hold the Line",
+        "condition": "Score 1 Victory Point if 1 unit is in your Deployment Zone. Score D3 Victory Points if 3+ non-Expendable units are in your Deployment Zone instead."
+      },
+      {
+        "roll": 44,
+        "name": "Ascendency",
+        "condition": "Score D3 Victory Points if you control 3 Objectives at the end of your turn."
+      },
+      {
+        "roll": 45,
+        "name": "Supremacy",
+        "condition": "Score D3 Victory Points at end of turn if you control at least 2 Objective Markers and twice as many Objective Markers as your opponent."
+      },
+      {
+        "roll": 46,
+        "name": "Domination",
+        "condition": "Score D3+3 Victory Points if you control every Objective Marker at the end of your turn."
+      },
+      {
+        "roll": 51,
+        "name": "Overwhelming Firepower",
+        "condition": "Score 1 Victory Point if you destroyed at least 1 enemy unit in your Shooting Phase. Score D3 if you destroyed 3 or more enemy units in your Shooting Phase."
+      },
+      {
+        "roll": 52,
+        "name": "Blood & Guts",
+        "condition": "Score 1 Victory Point if you destroyed at least 1 enemy unit in your Combat Phase. Score D3 if you destroyed 3 or more enemy units in your Combat Phase."
+      },
+      {
+        "roll": 53,
+        "name": "No Prisoners",
+        "condition": "Score 1 Victory Point if an enemy unit was completely destroyed this turn. Score D3 if 3-5 enemy units destroyed. Score D3+3 if 6+ enemy units destroyed."
+      },
+      {
+        "roll": 54,
+        "name": "Hungry for Glory",
+        "condition": "Score 1 Victory Point if a Character unit inflicted an unsaved wound. Score D3 if 3 or more of your Character units inflicted unsaved wounds this turn."
+      },
+      {
+        "roll": 55,
+        "name": "Psychological Warfare",
+        "condition": "Score 1 Victory Point if any enemy unit failed a Panic test this turn. Score D3 Victory Points if 3 or more enemy units failed a Panic test this turn."
+      },
+      {
+        "roll": 56,
+        "name": "Harness the Warp",
+        "condition": "Score 1 Victory Point if you successfully pass a Psychic test this turn. Score D3 Victory Points if you pass 3 or more Psychic tests this turn."
+      },
+      {
+        "roll": 61,
+        "name": "Kingslayer",
+        "condition": "Score D3 Victory Points if your opponent's Warlord was slain this turn or a previous turn."
+      },
+      {
+        "roll": 62,
+        "name": "Witch Hunter",
+        "condition": "Score 1 Victory Point if at least 1 enemy unit with Psyker (x) was destroyed at the end of your turn."
+      },
+      {
+        "roll": 63,
+        "name": "Scour the Skies",
+        "condition": "Score 1 Victory Point if at least 1 enemy unit with Fly was destroyed at the end of your turn."
+      },
+      {
+        "roll": 64,
+        "name": "Assassinate",
+        "condition": "Score 1 Victory Point if at least 1 enemy unit with Character was destroyed at the end of your turn."
+      },
+      {
+        "roll": 65,
+        "name": "Demolitions",
+        "condition": "Score 1 Victory Point if at least 1 enemy unit with Fortification type was destroyed at the end of your turn."
+      },
+      {
+        "roll": 66,
+        "name": "Big Game Hunter",
+        "condition": "Score 1 Victory Point if at least 1 enemy unit with Vehicle/Knight/Walker/Monster/Titan/Aircraft type was destroyed at the end of your turn."
+      }
+    ],
+    "missions": [
+      {
+        "id": "mw-1",
+        "number": 1,
+        "name": "Maelstrom of War",
+        "fluff": "The chaos of the battlefield is unbound in open war. To the victor, be the skill to triumph amid madness.",
+        "attackerDefender": "Red Player deploys first, Blue Player deploys second. Roll off for first turn.",
+        "deployment": "6 Objective markers (1 through 6) placed alternately >6\" from edges and >12\" apart. Opposing deployment zones across the battlefield.",
+        "victoryConditions": [
+          "At start of each player turn, generate Primary Objectives per the Variable Primary Objectives D66 table (up to 3 active).",
+          "At end of each player turn, you may discard 1 active Objective.",
+          "Tactical Disruption: Spend 1 VP of your own to force opponent to discard an objective upon generation and immediately generate another.",
+          "At end of Battle Round 5, player with the most VP remaining is the winner.",
+          "Players may score additional VP by fulfilling Secondary Objectives."
+        ],
+        "specialRules": [
+          "Prepared Defence",
+          "Secondary Objectives",
+          "Variable Primary Objectives"
+        ],
+        "layoutDescription": "Opposing long-edge deployment zones with 6 tactical objectives distributed across the open theater."
+      }
+    ]
+  },
+  {
+    "id": "bp-crucible",
+    "name": "Crucible Battle Pack",
+    "version": "v5.0",
+    "description": "In the darkest hours, as the lines of battle blur and enemies close in from every side, the true crucible of battle is formed. Multi-player climactic free-for-all scenarios supporting 2 to 8 players.",
+    "pointsTiers": [
+      {
+        "size": "Small",
+        "points": 1000,
+        "notes": "Lords of War permitted in any game 1,000pts and above! Variation +/- 250 or 500pts."
+      },
+      {
+        "size": "Average",
+        "points": 1500,
+        "notes": "Lords of War permitted. Variation +/- 250 or 500pts."
+      },
+      {
+        "size": "Large",
+        "points": 2000,
+        "notes": "Lords of War permitted. Variation +/- 250 or 500pts."
+      }
+    ],
+    "forceOrg": {
+      "crucible": {
+        "HQ": {
+          "min": 1,
+          "max": 3,
+          "compulsory": 1,
+          "label": "HQ"
+        },
+        "Troops": {
+          "min": 2,
+          "max": 6,
+          "compulsory": 2,
+          "label": "Troops"
+        },
+        "Elite": {
+          "min": 0,
+          "max": 4,
+          "compulsory": 0,
+          "label": "Elite"
+        },
+        "Fast Attack": {
+          "min": 0,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Fast Attack"
+        },
+        "Heavy Support": {
+          "min": 0,
+          "max": 3,
+          "compulsory": 0,
+          "label": "Heavy Support"
+        },
+        "Flyer": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Flyer"
+        },
+        "Fortification": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Fortification"
+        },
+        "Lord of War": {
+          "min": 0,
+          "max": 1,
+          "compulsory": 0,
+          "label": "Lord of War (1000+ pts)"
+        }
+      },
+      "allied": {
+        "HQ": {
+          "min": 0,
+          "max": 0,
+          "compulsory": 0,
+          "label": "No Allied Detachments in Crucible"
+        }
+      }
+    },
+    "missionSpecialRules": [
+      {
+        "name": "Prepared Defence",
+        "rules": "Player going second may set every unit to an eligible reaction before turn 1 begins."
+      },
+      {
+        "name": "Low Ammo",
+        "rules": "Supplies are exhausted. All units gain the Ammo (2) special rule on all Shooting weapons they are equipped with."
+      },
+      {
+        "name": "Treachery Abound",
+        "rules": "At the start of each player's turn, select 1 other player to be your enemy and 1 other player to be your ally. Allies' models count as friendly units; enemy models are treated as enemy models. You may only target the models of your chosen enemy for attacks and charges."
+      },
+      {
+        "name": "Apocalypse Unbound",
+        "rules": "At the start of each player's Shooting phase, the active player selects 1 spot on the battlefield. All models within 3\" of that spot take 1 Strength 12, AP1 hit."
+      },
+      {
+        "name": "No Retreat, No Surrender",
+        "rules": "Units do not make Panic tests and automatically pass all Panic tests."
+      }
+    ],
+    "missions": [
+      {
+        "id": "cb-1",
+        "number": 1,
+        "name": "Desperate Crux",
+        "fluff": "Forces clash in one desperate last action with exhausted supplies, scavenged ammo, and brutal melee carnage.",
+        "attackerDefender": "Multi-player scenario (up to 6 players). All players roll off: deploy in order of highest to lowest roll. Player who deployed first takes first turn.",
+        "deployment": "Table divided into 6 player deployment sectors (Player 1 to Player 6).",
+        "victoryConditions": [
+          "Low Ammo: Supplies are exhausted. All units gain the Ammo (2) special rule on all equipped Shooting weapons.",
+          "Attacker scores 1VP for each unit ending game in Defender zone or moved off board from it.",
+          "Defender scores 1VP for each Attacker unit slain and removed from play.",
+          "Player with the highest number of Victory Points at end of game is the winner."
+        ],
+        "specialRules": [
+          "Low Ammo",
+          "Prepared Defence"
+        ],
+        "layoutDescription": "Grid divided into 6 distinct multi-player deployment sectors."
+      },
+      {
+        "id": "cb-2",
+        "number": 2,
+        "name": "Triumph & Treachery",
+        "fluff": "Allies and allegiance shift from moment to moment as warring commanders align or betray one another in a chaotic multi-sided battle.",
+        "attackerDefender": "Multi-player scenario (up to 8 players). All players roll off: deploy in order of highest to lowest roll. Player deploying first takes first turn.",
+        "deployment": "Table divided into 8 player deployment sectors (Player 1 to Player 8).",
+        "victoryConditions": [
+          "Treachery Abound: At start of each player turn, choose 1 player to be your ally (their models count as friendly) and 1 player to be your enemy (may only attack/charge chosen enemy).",
+          "Each player scores 1 VP for each enemy unit that is slain, wrecked, or flees.",
+          "A player loses 1 VP if their Warlord is slain.",
+          "Player with the most VP at the end of the game is the winner."
+        ],
+        "specialRules": [
+          "Treachery Abound",
+          "Prepared Defence"
+        ],
+        "layoutDescription": "Multi-player layout featuring 8 peripheral and interior deployment quadrants."
+      },
+      {
+        "id": "cb-3",
+        "number": 3,
+        "name": "Exterminatus",
+        "fluff": "Apocalyptic starship orbital bombardment rains down upon the battlefield while remaining armies duel to the mutual death of their hated foes.",
+        "attackerDefender": "Multi-player scenario (up to 8 players). All players roll off: deploy in order of highest to lowest roll. First turn follows deployment order.",
+        "deployment": "Table divided into 8 player deployment sectors across the apocalyptic wasteland.",
+        "victoryConditions": [
+          "Apocalypse Unbound: At the start of each player's Shooting phase, the active player selects 1 spot on the battlefield. All models within 3\" take 1 Strength 12, AP1 hit!",
+          "No Retreat, No Surrender: Units do not make Panic tests and automatically pass all Panic tests.",
+          "Victory: At the end of the battle, calculate the total points value of surviving models from your army (including summoned units). Player with highest surviving points value wins!",
+          "Player with the highest surviving army points value is the winner."
+        ],
+        "specialRules": [
+          "Apocalypse Unbound",
+          "No Retreat, No Surrender",
+          "Prepared Defence"
+        ],
+        "layoutDescription": "Cataclysmic 8-player warzone subject to devastating turn-by-turn orbital strikes."
+      }
+    ]
+  }
+]

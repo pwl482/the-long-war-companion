@@ -1,0 +1,6 @@
+{
+  "name": "The Long War - 40k Companion",
+  "description": "Tactical companion app for the Warhammer 40k fan ruleset The Long War, featuring comprehensive searchable rules, Dark Eldar, Necron Dynasties, T'au Empire, Tyranids, Chaos Space Marines, Chaos Daemons, and Renegades & Heretics codices, interactive army builder, mission tracker, and battle flow reference.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

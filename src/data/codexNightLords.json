@@ -1,0 +1,543 @@
+{
+  "id": "codex-csm-night-lords",
+  "name": "Codex Supplement: Night Lords",
+  "version": "5.0",
+  "faction": "Night Lords",
+  "unitIdPrefix": "nl",
+  "baseCodexId": "codex-csm",
+  "description": "VIII Traitor Legion — Midnight-clad terror raiders, raptor talons, and Nostraman mercenaries.",
+  "lore": "Born in the lightless underhives of Nostramo and shaped by Konrad Curze's philosophy of paralyzing dread, the Night Lords shun dark devotion in favour of calculated atrocity. Under First Claw or Krieg Acerbus, they strike only when the foe is already broken in terror.",
+  "allegiances": [],
+  "replacePlaceholderFactionName": "Night Lords",
+  "baseUnitIds": [
+    "unit-csm-daemon-prince",
+    "unit-csm-chaos-lord",
+    "unit-csm-chaos-champion",
+    "unit-csm-inductii-squad",
+    "unit-csm-legionnaire-squad",
+    "unit-csm-chosen",
+    "unit-csm-possessed",
+    "unit-csm-castraferrum-dreadnought",
+    "unit-csm-contemptor-dreadnought",
+    "unit-csm-venom-crawler",
+    "unit-csm-rhino-apc",
+    "unit-csm-land-raider",
+    "unit-csm-dreadclaw-drop-pod",
+    "unit-csm-kharybdis-assault-claw",
+    "unit-csm-termite-assault-drill",
+    "unit-csm-heldrake",
+    "unit-csm-hell-blade",
+    "unit-csm-hell-talon",
+    "unit-csm-xiphon-interceptor",
+    "unit-csm-storm-eagle-gunship",
+    "unit-csm-chaos-bike-squad",
+    "unit-csm-warp-talons",
+    "unit-csm-chaos-spawn",
+    "unit-csm-proteus-land-speeder",
+    "unit-csm-javelin-attack-speeder",
+    "unit-csm-sabre-strike-tank",
+    "unit-csm-rapier-battery",
+    "unit-csm-fiend-pack",
+    "unit-csm-defiler",
+    "unit-csm-predator-mbt",
+    "unit-csm-vindicator-siege-tank",
+    "unit-csm-arquitor-bombard",
+    "unit-csm-deredeo-dreadnought",
+    "unit-csm-fire-raptor-gunship",
+    "unit-csm-vindicator-laser-destroyer",
+    "unit-csm-sicaran-heavy-tank",
+    "unit-csm-kratos-super-heavy-tank",
+    "unit-csm-leviathan-dreadnought",
+    "unit-csm-spartan-assault-tank",
+    "unit-csm-cerberus",
+    "unit-csm-falchion",
+    "unit-csm-fellblade",
+    "unit-csm-mastodon",
+    "unit-csm-typhon-siege-tank",
+    "unit-csm-thunderhawk-gunship",
+    "unit-csm-hammerfall-bunker",
+    "unit-csm-noctolith-crown"
+  ],
+  "removeGlobalMarkOptions": ["khorne", "nurgle", "slaanesh", "tzeentch"],
+  "inheritBaseWeapons": true,
+  "inheritBaseWargear": true,
+  "inheritBaseArmours": true,
+  "inheritBaseRelics": false,
+  "inheritBaseWarlordTraits": false,
+  "inheritBaseRitesOfWarIds": [
+    "row-daemonkin-host",
+    "row-engine-horde",
+    "row-chosen-host"
+  ],
+  "inheritBasePsychicPowers": true,
+  "inheritBaseMachineRites": true,
+  "inheritBasePrayers": true,
+  "armySpecialRules": [
+    {
+      "name": "Allegiance: Night Lords",
+      "description": "All units with the Night Lords keyword gain In Midnight Clad and Marauding Cowards.",
+      "detail": "In Midnight Clad: All Night Lords units gain Fear (1) (cumulative +1 from Daemon or Mark of Chaos Undivided up to Fear (4)) and Night Vision. Marauding Cowards: Roll 3D6 for Pinning and Panic tests; move +1\" when Falling Back; may not take Marks of Chaos unless Mark of Chaos Undivided."
+    },
+    {
+      "name": "In Midnight Clad",
+      "description": "All Night Lords units gain Fear (1) (+1 from Daemon or Mark of Chaos Undivided, max Fear (4)) and Night Vision."
+    },
+    {
+      "name": "Marauding Cowards",
+      "description": "Night Lords units roll 3D6 for Pinning and Panic tests, move +1\" when Falling Back, and may only take Mark of Chaos Undivided."
+    }
+  ],
+  "globalUnitPatches": [
+    {
+      "addKeywords": ["Night Lords"],
+      "addSpecialRules": ["Allegiance: Night Lords", "In Midnight Clad", "Marauding Cowards", "Fear (1)", "Night Vision"],
+      "removeOptionPatterns": ["Daemon Weapon of (?:Khorne|Nurgle|Slaanesh|Tzeentch)"]
+    },
+    {
+      "when": {
+        "isCharacter": true
+      },
+      "addOptions": [
+        { "id": "opt-nl-{unit}-trophies-of-judgement", "name": "Take Trophies of Judgement (Terror) for 15pts.", "cost": 15, "type": "purchase_wargear", "maxCount": 1 }
+      ]
+    },
+    {
+      "when": {
+        "unitTypeIncludes": ["Aircraft"]
+      },
+      "addOptions": [
+        { "id": "opt-nl-{unit}-anguish-engine", "name": "Take Anguish Engine (-1 enemy Ld within 18\") for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 }
+      ]
+    },
+    {
+      "when": {
+        "unitIds": ["unit-csm-chaos-lord", "unit-csm-chaos-champion"]
+      },
+      "addOptions": [
+        { "id": "opt-nl-{unit}-chainblade", "name": "Exchange Power Sword for Chainblade", "cost": 2, "type": "exchange_weapon" },
+        { "id": "opt-nl-{unit}-flay-whip", "name": "Exchange Power Lance for Flay-Whip", "cost": 2, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "optionsNameIncludes": ["Missile Launcher"]
+      },
+      "addOptions": [
+        { "id": "opt-nl-{unit}-nostromon-ml", "name": "Exchange Missile Launcher for Nostromon Missile Launcher", "cost": 10, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Missile Launcher"]
+      },
+      "addOptions": [
+        { "id": "opt-nl-{unit}-nostromon-ml", "name": "Exchange Missile Launcher for Nostromon Missile Launcher", "cost": 10, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "unitTypeIncludes": ["Infantry"],
+        "isCharacter": false
+      },
+      "addOptions": [
+        { "id": "opt-nl-{unit}-claw-trophies", "name": "Night Lords 'Claw' Company (10+ models): Trophies of Judgement for 15pts.", "cost": 15, "type": "purchase_wargear", "maxCount": 1 }
+      ]
+    },
+    {
+      "when": {
+        "unitTypeIncludes": ["Infantry"],
+        "excludeUnitIds": ["unit-csm-inductii-squad", "unit-csm-chaos-lord"]
+      },
+      "addOptions": [
+        { "id": "opt-nl-{unit}-remnants-nostromo-nobility", "name": "Remnants of Old Nostromo: Purchase Nostromo Nobility for 25pts.", "cost": 25, "type": "purchase_wargear", "maxCount": 1 }
+      ]
+    }
+  ],
+  "unitOverrides": [
+    {
+      "baseUnitId": "unit-csm-chaos-lord",
+      "addOptions": [
+        { "id": "opt-nl-lord-nostromo-nobility", "name": "Nostromo Nobility (+1 Ld, Prey on the Weak, no 3D6 Pinning/Panic, join Contekar) for 25pts.", "cost": 25, "type": "upgrade_character", "maxCount": 1 },
+        { "id": "opt-nl-lord-escaton-claw", "name": "Exchange Power Fist for Escaton Power Claw", "cost": 5, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "baseUnitId": "unit-csm-contemptor-dreadnought",
+      "addOptions": [
+        { "id": "opt-nl-contemptor-remnants-trophies", "name": "Remnants of Old Nostromo: Take Trophies of Judgement for 15pts.", "cost": 15, "type": "purchase_wargear", "maxCount": 1 }
+      ]
+    },
+    {
+      "baseUnitId": "unit-csm-hammerfall-bunker",
+      "pointsOverride": 145
+    }
+  ],
+  "addedWargear": [
+    {
+      "name": "Nostromo Nobility",
+      "description": "Chaos Lord (or eligible Remnants of Old Nostromo unit) gains +1 Ld, Prey on the Weak, ignores the 3D6 Pinning/Panic penalty, and may join Contekar Terminators.",
+      "category": "Specialist Upgrades"
+    },
+    {
+      "name": "Anguish Engine",
+      "description": "Aircraft upgrade: All enemy units within 18\" suffer -1 to their Leadership (Ld) characteristic.",
+      "category": "Aircraft Wargear"
+    },
+    {
+      "name": "Trophies of Judgement",
+      "description": "Grants the Terror special rule.",
+      "category": "Night Lords Wargear"
+    },
+    {
+      "name": "Cloak of Flayed Skin",
+      "description": "Enemy units within 3\" do not gain the benefit of the Stubborn special rule.",
+      "category": "Unique Wargear"
+    }
+  ],
+  "addedWeapons": {
+    "Melee": [
+      { "name": "Chainblade", "type": "Melee", "range": "Melee", "strength": "User", "ap": 3, "rules": ["Shred"] },
+      { "name": "Chain Glaive", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 3, "rules": ["Shred", "Two-Handed"] },
+      { "name": "Flay-Whip", "type": "Melee", "range": "Melee", "strength": "User", "ap": 3, "rules": ["Shred", "Reach", "Swift Strike"] },
+      { "name": "Escaton Power Claw", "type": "Melee", "range": "Melee", "strength": "x2", "ap": 2, "rules": ["Shred", "Unwieldy"] },
+      { "name": "Headsmen Axe", "type": "Melee", "range": "Melee", "strength": "+2", "ap": 2, "rules": ["Murderous Strike (6+)"] },
+      { "name": "Aurum", "type": "Melee", "range": "Melee", "strength": "User", "ap": 3, "rules": ["Master-Crafted", "Swift Strike", "Rending (6+)"] }
+    ],
+    "Ranged": [
+      { "name": "Nostromon Missile Launcher (Frag)", "type": "Heavy 1", "range": "48\"", "strength": 4, "ap": 5, "rules": ["Blast (Small)", "Variable"] },
+      { "name": "Nostromon Missile Launcher (Krak)", "type": "Heavy 1", "range": "48\"", "strength": 8, "ap": 3, "rules": ["Variable"] },
+      { "name": "Nostromon Missile Launcher (Flak)", "type": "Heavy 1", "range": "48\"", "strength": 8, "ap": 3, "rules": ["Skyfire", "Variable"] },
+      { "name": "Nostromon Missile Launcher (Dread)", "type": "Heavy 1", "range": "48\"", "strength": 5, "ap": 4, "rules": ["Blast (Small)", "Pinning", "Variable"] },
+      { "name": "Volkite Cavitor", "type": "Heavy 3", "range": "15\"", "strength": 6, "ap": 6, "rules": ["Deflagrate"] }
+    ]
+  },
+  "addedPsychicPowers": [
+    {
+      "name": "Prophet of Night",
+      "discipline": "VIII Legion",
+      "cost": 0,
+      "description": "Select one effect until next Shooting Phase for Psyker and attached unit: re-roll failed Hit rolls (but must re-roll successful Wound rolls), OR re-roll failed Armour saves (but must re-roll successful Hit rolls)."
+    }
+  ],
+  "relics": [
+    {
+      "name": "The Stormbolt Plate",
+      "cost": 25,
+      "description": "Character without Unique keyword. Grants 2+ Armour Save; bearer and any attached unit gain Infiltrate and Skirmisher."
+    },
+    {
+      "name": "The Claws of the Black Hunt",
+      "cost": 10,
+      "description": "Character without Unique keyword. Exchange 2 Lightning Claws for The Claws of the Black Hunt (Melee, +1 S, AP3, Master-Crafted, Shred, Rending (6+)).",
+      "weapon": { "name": "The Claws of the Black Hunt", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 3, "rules": ["Master-Crafted", "Shred", "Rending (6+)"] }
+    },
+    {
+      "name": "Curze's Orb",
+      "cost": 15,
+      "description": "Character without Unique keyword. Bearer and attached unit re-roll Hit rolls of 1, and may re-deploy after deployment before First Turn begins."
+    },
+    {
+      "name": "Scourging Chains",
+      "cost": 10,
+      "description": "Character without Unique keyword. Grants Hammer of Wrath (1) (or +1 to existing HoW); all Hammer of Wrath attacks gain Shred."
+    },
+    {
+      "name": "Vox Daemonicus",
+      "cost": 5,
+      "description": "Character without Unique keyword. Grants Fear (1); if unit already has Fear (x), all enemy units within 24\" are affected by Fear (x)."
+    },
+    {
+      "name": "Talons of the Night Terror",
+      "cost": 5,
+      "description": "Character without Unique keyword. Grants Hammer of Wrath (+D3) (or increases existing Hammer of Wrath (x) to x+D3)."
+    },
+    {
+      "name": "Claw of the Stygian Count",
+      "cost": 10,
+      "description": "Character without Unique keyword. Exchange 1 Lightning Claw for Claw of the Stygian Count (Melee, User S, AP3, Master-Crafted, Bane (Infantry)).",
+      "weapon": { "name": "Claw of the Stygian Count", "type": "Melee", "range": "Melee", "strength": "User", "ap": 3, "rules": ["Master-Crafted", "Bane (Infantry)"] }
+    },
+    {
+      "name": "Misery of the Meek",
+      "cost": 25,
+      "description": "Character without Unique keyword. Once per game at the end of your turn, the unit may immediately take another turn (Movement, Shooting, Charge, and Combat)."
+    }
+  ],
+  "warlordTraits": [
+    {
+      "id": "wt-nl-night-haunters-curse",
+      "category": "Night Lords",
+      "name": "Night Haunter's Curse",
+      "lore": "Some Night Lords warlords share the same curse of foresight that plagued their Primarch.",
+      "effect": "Warlord may always Set to Overwatch even if it shot in the Shooting Phase, and re-rolls 1 failed Save per phase."
+    },
+    {
+      "id": "wt-nl-one-piece-at-a-time",
+      "category": "Night Lords",
+      "name": "One Piece at a Time",
+      "lore": "This warlord prefers to toy with his prey, striking hard and fast before slipping back into the dark.",
+      "effect": "Warlord gains Hit & Run and Furious Charge."
+    },
+    {
+      "id": "wt-nl-dirty-fighter",
+      "category": "Night Lords",
+      "name": "Dirty Fighter",
+      "lore": "To this warlord, the very notion of fighting fair is alien.",
+      "effect": "Warlord and attached unit gain Prey on the Weak; Combat Phase attacks against them suffer Gets Hot!."
+    },
+    {
+      "id": "wt-nl-the-axemaster",
+      "category": "Preset",
+      "name": "The Axemaster",
+      "lore": "The former Axe Master of the VIII Legion fears neither man nor daemon.",
+      "effect": "Krieg Acerbus ignores the 3D6 Pinning/Panic penalty, gains Preferred Enemy (Characters / Night Lords), and Master-Crafted on Headsmen Axe.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-nl-daemonic-strength",
+      "category": "Preset",
+      "name": "Daemonic Strength",
+      "lore": "When Vandred unleashes the daemon bound in his flesh, none can withstand the blow.",
+      "effect": "Once per game in Combat Phase, Vandred Anrathi is treated as Strength 8 until end of Phase.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-nl-the-soul-hunter",
+      "category": "Preset",
+      "name": "The Soul Hunter",
+      "lore": "Commander of First Claw, relentless hunter of the Imperium's champions.",
+      "effect": "All friendly units gain Hatred (Imperium); Talos and attached unit gain Crusader.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-nl-prophet-of-the-8th",
+      "category": "Preset",
+      "name": "Prophet of the 8th Legion",
+      "lore": "Bearing the gene-seed of Talos Valcoran, Decimus rallies the scattered warbands of the Eighth.",
+      "effect": "All friendly Night Lords units in your army may re-roll failed Pinning and Panic tests.",
+      "isPresetOnly": true
+    }
+  ],
+  "ritesOfWar": [
+    {
+      "id": "row-nl-claw-company",
+      "name": "Night Lords 'Claw' Company",
+      "lore": "Full 10-strong Night Lords strike claws hunting under artificial midnight.",
+      "restrictions": [
+        "Your army must include at least 1 Chaos Lord.",
+        "Each non-Character Infantry unit must contain at least 10 models.",
+        "Your army must contain more Infantry units than Vehicle units."
+      ],
+      "benefits": [
+        "Night Fighting is automatically in effect (you choose Dawn or Dusk; roll off if opponent forces it).",
+        "Night Raptors may be fielded as Troops choices.",
+        "Gain +1 Flyer Slot per 1,000pts.",
+        "Any Infantry unit with 10+ models may purchase Trophies of Judgement for 15pts."
+      ]
+    },
+    {
+      "id": "row-nl-remnants-of-old-nostromo",
+      "name": "Remnants of Old Nostromo",
+      "lore": "Arrogant Nostraman noble Terminator cadres unburdened by lesser legion rabble.",
+      "restrictions": [
+        "Your army must include at least 1 Chaos Lord upgraded with Nostromo Nobility.",
+        "Your Warlord must have Nostromo Nobility.",
+        "Your army may not include units with the Unique keyword.",
+        "Your army must include at least 2 units of Contekar Terminators."
+      ],
+      "benefits": [
+        "Contekar Terminators may be fielded as Troops choices.",
+        "Any unit except Inductii may purchase Nostromo Nobility for 25pts.",
+        "Contemptor Dreadnoughts may purchase Trophies of Judgement for 15pts."
+      ]
+    },
+    {
+      "id": "row-nl-first-claw",
+      "name": "The First Claw",
+      "lore": "The notorious 10th Company Talon led by The Exalted or Talos the Soul Hunter.",
+      "restrictions": [
+        "Must include either Vandred Anrathi, the Exalted OR Talos Valcoran, The Soul Hunter.",
+        "May not include Krieg Acerbus or Decimus, Prophet of the 8th Legion.",
+        "Your army must include at least 1 unit of Atramentar Terminators."
+      ],
+      "benefits": [
+        "Units with Deep Strike may re-roll arrival and scatter dice.",
+        "Storm Eagle Gunships may be fielded as Dedicated Transports.",
+        "May field 1 Atramentar unit without taking a Force Org slot or counting toward Limit: 1 per Detachment."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-nl-krieg-acerbus",
+      "name": "Krieg Acerbus",
+      "role": "HQ",
+      "points": 210,
+      "modelsCount": 1,
+      "unitType": "Monster",
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "The Axemaster",
+      "stats": {
+        "Krieg Acerbus": { "M": "8\"", "WS": 7, "BS": 6, "S": 6, "T": 6, "W": 5, "I": 5, "A": 6, "Ld": 10, "Sv": "3+", "Inv": "5+" }
+      },
+      "defaultWargear": ["1 Malefic Talon", "Headsmen Axe", "Power Armour", "Warp Bolter", "Mark of Chaos Undivided"],
+      "specialRules": ["Allegiance: Night Lords", "In Midnight Clad", "Marauding Cowards", "Fear (1)", "Night Vision", "Daemon", "Lord of Damnation", "Deep Strike", "Regeneration", "Move Through Cover", "Hammer of Wrath (1)", "Furious Charge", "Terror", "Character", "Limit: 1 per Army", "Preset Warlord Trait: The Axemaster"],
+      "keywords": ["Chaos", "Daemon", "Daemon Prince", "Night Lords", "Krieg Acerbus", "Unique"],
+      "options": []
+    },
+    {
+      "id": "unit-nl-vandred-anrathi",
+      "name": "Vandred Anrathi, the Exalted",
+      "role": "HQ",
+      "points": 120,
+      "modelsCount": 1,
+      "unitType": "Infantry",
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Daemonic Strength",
+      "stats": {
+        "Vandred Anrathi, the Exalted": { "M": "6\"", "WS": 6, "BS": 5, "S": 5, "T": 4, "W": 4, "I": 4, "A": 5, "Ld": 10, "Sv": "2+", "Inv": "3+" }
+      },
+      "defaultWargear": ["Warp Armour", "Chaos Sigil", "Hideous Mutations", "Jump Pack", "Bolt Pistol", "Chainblade", "Frag Grenades", "Krak Grenades", "Mark of Tzeentch"],
+      "specialRules": ["Allegiance: Night Lords", "Let the Galaxy Burn", "In Midnight Clad", "Marauding Cowards", "Fear (1)", "Night Vision", "Daemon", "Lord of Damnation", "Shadow of Self", "Disregard of the Primarch's Vision", "Deep Strike", "Hammer of Wrath (1)", "Bulky (2)", "Fly", "Character", "Limit: 1 per Army", "Preset Warlord Trait: Daemonic Strength"],
+      "keywords": ["Chaos", "Chaos Space Marines", "Night Lords", "Chaos Lord", "Vandred Anrathi, The Exalted", "Unique", "M31"],
+      "options": []
+    },
+    {
+      "id": "unit-nl-talos-valcoran",
+      "name": "Talos Valcoran, The Soul Hunter",
+      "role": "HQ",
+      "points": 110,
+      "modelsCount": 1,
+      "unitType": "Infantry",
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "The Soul Hunter",
+      "stats": {
+        "Talos Valcoran, The Soul Hunter": { "M": "6\"", "WS": 6, "BS": 5, "S": 4, "T": 4, "W": 4, "I": 4, "A": 5, "Ld": 10, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Warp Armour", "Chaos Sigil", "Bolt Pistol", "Storm Bolter", "Aurum", "Frag Grenades", "Krak Grenades"],
+      "specialRules": ["Allegiance: Night Lords", "Let the Galaxy Burn", "In Midnight Clad", "Marauding Cowards", "Fear (1)", "Night Vision", "Lord of Damnation", "Psyker (1)", "Prophet of Night", "Former Apothecary", "Character", "Limit: 1 per Army", "Preset Warlord Trait: The Soul Hunter"],
+      "keywords": ["Chaos", "Chaos Space Marines", "Night Lords", "Chaos Lord", "Talos Valcoran, the Soul Hunter", "Unique", "M31"],
+      "options": [
+        { "id": "opt-nl-talos-prophet-of-night", "name": "Psychic Power: Prophet of Night (Only Power Castable)", "cost": 0, "type": "psychic_power", "maxCount": 1 }
+      ]
+    },
+    {
+      "id": "unit-nl-decimus",
+      "name": "Decimus, Prophet of the 8th Legion",
+      "role": "HQ",
+      "points": 120,
+      "modelsCount": 1,
+      "unitType": "Infantry",
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Prophet of the 8th Legion",
+      "stats": {
+        "Decimus, Prophet of the 8th Legion": { "M": "6\"", "WS": 6, "BS": 5, "S": 4, "T": 4, "W": 4, "I": 4, "A": 5, "Ld": 10, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Warp Armour", "Chaos Sigil", "Bolt Pistol", "Storm Bolter", "Aurum", "Trophies of Judgement", "Cloak of Flayed Skin", "Frag Grenades", "Krak Grenades"],
+      "specialRules": ["Allegiance: Night Lords", "Let the Galaxy Burn", "In Midnight Clad", "Marauding Cowards", "Fear (1)", "Night Vision", "Terror", "Lord of Damnation", "Psyker (1)", "Prophet of Night", "Character", "Limit: 1 per Army", "Preset Warlord Trait: Prophet of the 8th Legion"],
+      "keywords": ["Chaos", "Chaos Space Marines", "Night Lords", "Chaos Lord", "Decimus, Prophet of the 8th Legion", "Unique", "M31"],
+      "options": [
+        { "id": "opt-nl-decimus-prophet-of-night", "name": "Psychic Power: Prophet of Night (Only Power Castable)", "cost": 0, "type": "psychic_power", "maxCount": 1 }
+      ]
+    },
+    {
+      "id": "unit-nl-contekar-terminators",
+      "name": "Contekar Terminators",
+      "role": "Elite",
+      "points": 205,
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 39,
+      "unitType": "Infantry",
+      "stats": {
+        "Contekar Terminator": { "M": "6\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 2, "A": 4, "Ld": 9, "Sv": "2+", "Inv": "5+" }
+      },
+      "defaultWargear": ["Heavy Flamer", "Chainblade", "Tartaros Terminator Armour"],
+      "specialRules": ["Allegiance: Night Lords", "Let the Galaxy Burn", "In Midnight Clad", "Marauding Cowards", "Fear (1)", "Night Vision", "Mercenary Lords", "Prey on the Weak", "Relentless", "Sprint (1)", "Bulky (2)"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Night Lords", "Contekar Terminators", "Veterans", "Terminators", "M31"],
+      "options": [
+        { "id": "opt-nl-contekar-add", "name": "Include up to 5 additional Contekar Terminators for 39pts each.", "cost": 39, "type": "add_model", "maxCount": 5 },
+        { "id": "opt-nl-contekar-cavitor", "name": "Exchange Heavy Flamer for Volkite Cavitor", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-nl-contekar-glaive", "name": "Exchange Chainblade for Chain Glaive", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-nl-contekar-escaton", "name": "1 in 5: Exchange Chainblade for Escaton Power Claw", "cost": 20, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "id": "unit-nl-atramentar-terminators",
+      "name": "Atramentar Terminators",
+      "role": "Elite",
+      "points": 150,
+      "modelsCount": 3,
+      "maxModelsCount": 9,
+      "perModelCost": 37,
+      "unitType": "Infantry",
+      "limitPerDetachment": 1,
+      "stats": {
+        "Atramentar Terminator": { "M": "5\"", "WS": 5, "BS": 5, "S": 4, "T": 4, "W": 2, "I": 2, "A": 4, "Ld": 10, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Combi-Bolter", "Power Sword", "Cataphractii Terminator Armour"],
+      "specialRules": ["Allegiance: Night Lords", "Let the Galaxy Burn", "In Midnight Clad", "Marauding Cowards", "Fear (1)", "Night Vision", "Terror", "Stubborn", "Relentless", "Slow & Purposeful", "Bulky (2)", "Limit: 1 per Detachment"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Night Lords", "Atramentar Terminators", "Veterans", "Terminators", "M31"],
+      "options": [
+        { "id": "opt-nl-atramentar-add", "name": "Include up to 6 additional Atramentar Terminators for 37pts each.", "cost": 37, "type": "add_model", "maxCount": 6 },
+        { "id": "opt-nl-atramentar-combi-flamer", "name": "Exchange Combi-Bolter for Combi-Flamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-nl-atramentar-combi-plasma", "name": "Exchange Combi-Bolter for Combi-Plasma", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-nl-atramentar-combi-melta", "name": "Exchange Combi-Bolter for Combi-Melta", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-nl-atramentar-lclaw-r", "name": "Exchange Combi-Bolter for Lightning Claw", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-nl-atramentar-paxe", "name": "Exchange Power Sword for Power Axe", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-nl-atramentar-plance", "name": "Exchange Power Sword for Power Lance", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-nl-atramentar-chainblade", "name": "Exchange Power Sword for Chainblade", "cost": 2, "type": "exchange_weapon" },
+        { "id": "opt-nl-atramentar-chainglaive", "name": "Exchange Power Sword for Chain Glaive", "cost": 8, "type": "exchange_weapon" },
+        { "id": "opt-nl-atramentar-pmaul", "name": "Exchange Power Sword for Power Maul", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-nl-atramentar-lclaw-m", "name": "Exchange Power Sword for Lightning Claw", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-nl-atramentar-pfist", "name": "Exchange Power Sword for Power Fist", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-nl-atramentar-escaton", "name": "Exchange Power Sword for Escaton Power Claw", "cost": 20, "type": "exchange_weapon" },
+        { "id": "opt-nl-atramentar-reaper", "name": "1 in 3: Exchange Combi-Bolter for Reaper Autocannon", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-nl-atramentar-heavy-flamer", "name": "1 in 3: Exchange Combi-Bolter for Heavy Flamer", "cost": 5, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "id": "unit-nl-night-raptors",
+      "name": "Night Raptors",
+      "role": "Fast Attack",
+      "points": 100,
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 18,
+      "unitType": "Infantry",
+      "stats": {
+        "Night Raptor": { "M": "12\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 1, "I": 1, "A": 4, "Ld": 7, "Sv": "3+" },
+        "Aspiring Night Champion": { "M": "12\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 1, "I": 2, "A": 4, "Ld": 8, "Sv": "3+" }
+      },
+      "modelLayouts": [
+        { "name": "Aspiring Night Champion", "count": 1, "isLeader": true, "statsKey": "Aspiring Night Champion", "wargear": ["Chainsword", "Bolt Pistol", "Power Armour", "Frag Grenades", "Krak Grenades", "Jump Pack"] },
+        { "name": "Night Raptor", "count": 4, "canAddMore": true, "statsKey": "Night Raptor", "wargear": ["Chainsword", "Bolt Pistol", "Power Armour", "Frag Grenades", "Krak Grenades", "Jump Pack"] }
+      ],
+      "defaultWargear": ["Chainsword", "Bolt Pistol", "Power Armour", "Frag Grenades", "Krak Grenades", "Jump Pack"],
+      "specialRules": ["Allegiance: Night Lords", "Let the Galaxy Burn", "In Midnight Clad", "Marauding Cowards", "Fear (1)", "Night Vision", "Hammer of Wrath (1)", "Bulky (2)", "Fly", "Deep Strike", "Hit & Run"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Ravager", "Night Lords", "Night Raptors", "Veterans", "M31"],
+      "options": [
+        { "id": "opt-nl-nraptors-add", "name": "Include up to 5 more Night Raptor models for 18pts each.", "cost": 18, "type": "add_model", "maxCount": 5 },
+        { "id": "opt-nl-nraptors-flamer", "name": "2 in 5: Exchange Chainsword and Bolt Pistol for Flamer", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-nl-nraptors-plasma-pistol", "name": "2 in 5: Exchange Bolt Pistol for Plasma Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-nl-nraptors-champ-psword", "name": "Aspiring Champion: Exchange Chainblade for Power Sword", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-nl-nraptors-champ-paxe", "name": "Aspiring Champion: Exchange Chainblade for Power Axe", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-nl-nraptors-champ-pmaul", "name": "Aspiring Champion: Exchange Chainblade for Power Maul", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-nl-nraptors-champ-pfist", "name": "Aspiring Champion: Exchange Chainblade for Power Fist", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-nl-nraptors-champ-thammer", "name": "Aspiring Champion: Exchange Chainblade for Thunder Hammer", "cost": 20, "type": "exchange_weapon" },
+        { "id": "opt-nl-nraptors-champ-escaton", "name": "Aspiring Champion: Exchange Chainblade for Escaton Power Claw", "cost": 20, "type": "exchange_weapon" },
+        { "id": "opt-nl-nraptors-champ-chainglaive", "name": "Aspiring Champion: Exchange Chainblade for Chain Glaive", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-nl-nraptors-champ-plasma-p", "name": "Aspiring Champion: Exchange Bolt Pistol for Plasma Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-nl-nraptors-champ-handflamer", "name": "Aspiring Champion: Exchange Bolt Pistol for Hand Flamer", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-nl-nraptors-champ-gravp", "name": "Aspiring Champion: Exchange Bolt Pistol for Grav Pistol", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-nl-nraptors-champ-volkite", "name": "Aspiring Champion: Exchange Bolt Pistol for Volkite Caliver", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-nl-nraptors-champ-meltabomb", "name": "Aspiring Champion: Take Melta Bomb for 5pts.", "cost": 5, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-nl-nraptors-champ-auspex", "name": "Aspiring Champion: Take Auspex Scanner for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 }
+      ]
+    }
+  ]
+}

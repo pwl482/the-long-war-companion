@@ -1,0 +1,5467 @@
+{
+  "id": "codex-tyranids",
+  "name": "Codex: Tyranids",
+  "version": "v5.0",
+  "edition": "v5.0",
+  "faction": "Tyranids",
+  "description": "An all-consuming extragalactic swarm of bio-engineered horrors linked by the inescapable psychic resonance of the Hive Mind.",
+  "lore": "The Tyranids are a race of alien predators who seek to devour every scrap of life in the galaxy. For aeons they drifted through the intergalactic void, hibernating as they made their long journey. Now awakened, the tendrils of their vast hive fleets reach ever further into populated space, consuming world after world.",
+  "allegiances": [
+    "Behemoth",
+    "Kraken",
+    "Leviathan",
+    "Jormangandr",
+    "Hydra",
+    "Gorgon",
+    "Kronos"
+  ],
+  "armySpecialRules": [
+    {
+      "name": "Synapse",
+      "description": "Friendly Tyranid units within 12\" of a Tyranid unit with this special rule have the Stubborn special rule and change their Leadership (LD) characteristic to 10 unless higher. Friendly Tyranid units within Synapse automatically Rally at the start of their movement phase. Tyranid units not within Synapse range have the Frenzy special rule instead and use their base Leadership. Units with this rule gain the Synapse keyword, Deny the Witch, and Adamantium Will."
+    },
+    {
+      "name": "The Swarm Descends",
+      "description": "Instead of setting to Overwatch, units may set to Counter-charge. At the end of the opponent's Charge Phase, after all charges have been declared and resolved, any unit set to Counter-charge may attempt to charge as if it were your charge phase but with -2 to the Charge roll."
+    },
+    {
+      "name": "Brood Cluster",
+      "description": "During deployment, each model in a unit with this special rule is treated as an individual unit for all purposes."
+    },
+    {
+      "name": "Tail Weapon",
+      "description": "A weapon with this special rule makes 1 Attack at initiative step 0 of the Combat Phase before resolving combat and determining who won combat. Wounds inflicted count for combat resolution."
+    },
+    {
+      "name": "Adaptive Physiology: Adrenal Glands",
+      "description": "A unit with this Adaptation gains the Sprint (1) special rule. Units that already have Sprint (x) increase the value of (x) by 1."
+    },
+    {
+      "name": "Adaptive Physiology: Toxin Sacs",
+      "description": "All units with this Adaptation gain the Poison (4+) special rule on all weapons they are equipped with. If the unit already has Poison (x), this is increased by 1 to a max of Poison (3+)."
+    },
+    {
+      "name": "Adaptive Physiology: Caustic Blood",
+      "description": "When the last model in the unit is removed from play, all enemy units within 6\" take D3+(Wounds) automatic hits at Strength equal to unit Toughness, AP5."
+    }
+  ],
+  "armours": [
+    {
+      "name": "Chitin",
+      "save": "6+",
+      "description": "Tough leathery hides and thin armoured bone plates affording protection against small arms fire. Confers a 6+ save."
+    },
+    {
+      "name": "Reinforced Chitin",
+      "save": "5+",
+      "description": "Plates exuding a constant resin-like substance that hardens into an ablative armour layer. Confers a 5+ save."
+    },
+    {
+      "name": "Hardened Carapace",
+      "save": "4+",
+      "description": "Thicker hardened chitin resistant to high-impact kinetic and energy fire. Confers a 4+ save."
+    },
+    {
+      "name": "Bonded Exoskeleton",
+      "save": "3+",
+      "description": "Bone plates and chitin fused with internal bones into an impenetrable sheath. Confers a 3+ save."
+    },
+    {
+      "name": "Armoured Shell",
+      "save": "2+",
+      "description": "Massive biological plating akin to walking tank armour that absorbs impacts and heat. Confers a 2+ save."
+    }
+  ],
+  "wargear": [
+    {
+      "name": "Desiccator Larva",
+      "category": "Universal Bio-Morph",
+      "description": "Select a unit equipped with Fleshborer or Fleshborer Hive to receive this wargear; it gains the Monster Hunter special rule."
+    },
+    {
+      "name": "Scorch Bugs",
+      "category": "Universal Bio-Morph",
+      "description": "Models with this wargear that have Fleshborers or Fleshborer Hives gain the Rending (6+) special rule."
+    },
+    {
+      "name": "ElectroShock Grubs",
+      "category": "Universal Bio-Morph",
+      "description": "Models with this wargear that have Fleshborers or Fleshborer Hives gain the Haywire (6+) special rule."
+    },
+    {
+      "name": "Flesh Hooks",
+      "category": "Bio-Morph",
+      "description": "If a unit includes 1 or more models equipped with this wargear, the unit ignores the penalties for Charging through Difficult Terrain."
+    },
+    {
+      "name": "Acid Maw",
+      "category": "Bio-Morph",
+      "description": "A model with this wargear gains the Sunder special rule on all Melee type weapons they are equipped with."
+    },
+    {
+      "name": "Bio Plasma",
+      "category": "Bio-Morph",
+      "description": "A model with this wargear makes D3 Hammer of Wrath attacks instead of normal (or D3+1 if base value is greater than 1)."
+    },
+    {
+      "name": "Spine Banks",
+      "category": "Bio-Morph",
+      "description": "The model with this wargear gains +1 to the number of Hammer of Wrath attacks it has."
+    },
+    {
+      "name": "Enhanced Senses",
+      "category": "Bio-Morph",
+      "description": "A model with this wargear gains +1 to its Ballistic Skill (BS) characteristic and the Firing Protocol (All) special rule."
+    },
+    {
+      "name": "Tusks",
+      "category": "Bio-Morph",
+      "description": "A model equipped with Tusks may re-roll Hammer of Wrath attacks."
+    },
+    {
+      "name": "Spore Cysts",
+      "category": "Bio-Morph",
+      "description": "A model with this wargear always gains the benefit of Light Cover; if already benefiting from Light Cover, it gains Heavy Cover instead."
+    },
+    {
+      "name": "Wings",
+      "category": "Mobility",
+      "description": "A model with this wargear increases Movement (M) to 12\" and gains Hammer of Wrath (1), Fly, and Deep Strike special rules."
+    }
+  ],
+  "psychicPowers": [
+    {
+      "name": "Dominion",
+      "cost": 0,
+      "description": "When this power is cast, all Tyranids on the battlefield count as being in Synapse until the start of your next Shooting Phase."
+    },
+    {
+      "name": "Catalyst",
+      "cost": 25,
+      "description": "Select 1 friendly unit within 24\"; it gains Feel No Pain (5+) until the start of your next Shooting Phase."
+    },
+    {
+      "name": "Paroxysm",
+      "cost": 15,
+      "description": "Select 1 enemy unit within 18\"; that unit halves its Initiative (I) characteristic until the start of your next Shooting Phase."
+    },
+    {
+      "name": "Psychic Scream",
+      "cost": 15,
+      "description": "Each enemy unit within 12\" of the Psyker takes D6 Strength User, AP5 Pinning automatic hits."
+    },
+    {
+      "name": "The Horror",
+      "cost": 5,
+      "description": "Select 1 enemy unit within 18\"; that unit immediately makes a Pinning Test with -2 to its Leadership (LD)."
+    },
+    {
+      "name": "Onslaught",
+      "cost": 10,
+      "description": "Select 1 friendly unit within 12\"; it may Advance in Movement and Shoot in Shooting with -1 to hit rolls."
+    }
+  ],
+  "relics": [
+    {
+      "name": "The Resonance Barb",
+      "cost": 15,
+      "description": "Bearer gains Psyker (1) or increases Psyker (x) by +1, and re-rolls 1 D6 on Psychic tests."
+    },
+    {
+      "name": "The Scythes of Tyran",
+      "cost": 10,
+      "description": "Replaces Scything Talons or Monstrous Scything Talons with Melee, Range Melee, Str +2, AP2, Master-Crafted, Sweeping (2).",
+      "weapon": {
+        "name": "The Scythes of Tyran",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+2",
+        "ap": 2,
+        "rules": [
+          "Master-Crafted",
+          "Sweeping (2)"
+        ]
+      }
+    },
+    {
+      "name": "The Norn Crown",
+      "cost": 10,
+      "description": "Bearer gains Synapse, or adds +6\" to Synapse range if already possessing it."
+    },
+    {
+      "name": "The Maw-Claws of Thyrax",
+      "cost": 20,
+      "description": "End of each Combat Phase, if bearer inflicted an unsaved Wound on an enemy model, it Heals 1 Wound."
+    },
+    {
+      "name": "The Miasma Cannon",
+      "cost": 10,
+      "description": "Replaces Venom Cannon or Heavy Venom Cannon. Has Spray (12\" Str 7 AP3) and Glob (18\" Str 7 AP3 Blast Small) firing modes.",
+      "weapon": {
+        "name": "The Miasma Cannon",
+        "type": "Assault 1",
+        "range": "12\" / 18\"",
+        "strength": 7,
+        "ap": 3,
+        "rules": [
+          "Master-Crafted",
+          "Spray",
+          "Blast (Small)",
+          "Variable"
+        ]
+      }
+    },
+    {
+      "name": "Gestation Sac",
+      "cost": 30,
+      "description": "Once per battle, bearer can summon 1 unit of Ripper Swarms anywhere within 3\"."
+    },
+    {
+      "name": "The Reaper of Obliterax",
+      "cost": 15,
+      "description": "Replaces Bone Sword or Monstrous Bone Sword with Melee, Range Melee, Str +1, AP2, Master-Crafted, Murderous Strike (4+).",
+      "weapon": {
+        "name": "The Reaper of Obliterax",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 2,
+        "rules": [
+          "Master-Crafted",
+          "Murderous Strike (4+)"
+        ]
+      }
+    }
+  ],
+  "warlordTraits": [
+    {
+      "id": "wt-tyr-alien-cunning",
+      "category": "Tyranid Warlord Trait",
+      "name": "Alien Cunning",
+      "lore": "This Warlord possesses highly sophisticated neural pathways, allowing it to outwit even the most experienced generals of other races.",
+      "effect": "If your army includes a model with this warlord trait, you can select up to 2 friendly Tyranid units in your army before deployment. They gain the Scout Special rule."
+    },
+    {
+      "id": "wt-tyr-synaptic-linchpin",
+      "category": "Tyranid Warlord Trait",
+      "name": "Synaptic Linchpin",
+      "lore": "This Warlord’s cerebral cortex pulsates with the irresistible power of the Hive Mind, acting as a blazing synaptic beacon to the lesser creatures of the swarm.",
+      "effect": "Extend the range of the Synapse rule a model with this Warlord Trait by +6”. If they do not have the Synapse rule, they gain the Synapse special rule."
+    },
+    {
+      "id": "wt-tyr-heightened-senses",
+      "category": "Tyranid Warlord Trait",
+      "name": "Heightened Senses",
+      "lore": "Whether through rows of bristling antennae or clusters of glistening compound eyes, this Warlord can sense the location of its prey with unerring accuracy.",
+      "effect": "A model with this Warlord trait can always set to Overwatch, even if it makes shooting attacks in the shooting phase. In addition, the unit gains the Night Vision special rule."
+    },
+    {
+      "id": "wt-tyr-horrific-knight",
+      "category": "Tyranid Warlord Trait",
+      "name": "Horrific Knight",
+      "lore": "The Nephilim King's synaptic presence radiates dread and terror across the entire battlefield.",
+      "effect": "Enemy units within 12\" suffer -2 to their Leadership tests, and this unit's Synapse rule affects the entire battlefield.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-tyr-psychic-absorption",
+      "category": "Tyranid Warlord Trait",
+      "name": "Psychic Absorption",
+      "lore": "The Doom of Malan'tai feeds upon the psychic energy of dying minds.",
+      "effect": "Whenever an enemy unit fails a Leadership test within 12\", heals 1 lost Wound and gains +1 Strength. If it slays a Psyker, learns all Psychic Powers known by that Psyker.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-tyr-invisible-stalker",
+      "category": "Tyranid Warlord Trait",
+      "name": "Invisible Stalker",
+      "lore": "Deathleaper cloaks its presence with chameleonic skin and neural dampening fields.",
+      "effect": "Enemy units cannot target Deathleaper with shooting attacks from greater than 18\" away, and all attacks against Deathleaper are made at WS 1 and BS 1.",
+      "isPresetOnly": true
+    }
+  ],
+  "ritesOfWar": [
+    {
+      "id": "row-tyr-vanguard-wave",
+      "name": "Vanguard Wave",
+      "lore": "Infiltration vanguard wave prioritizing stealth organisms.",
+      "description": "Infiltration vanguard wave prioritizing stealth organisms.",
+      "restrictions": [
+        "Must include at least 2 Genestealer Brood units.",
+        "Warlord must be a Broodlord.",
+        "Must include more Vanguard keyword units than Assault or Feeder units."
+      ],
+      "benefits": [
+        "May take Von Ryan's Leapers as Troops choices.",
+        "Genestealer Brood units gain Deep Strike.",
+        "May include 1 Lictor without taking a Force Org slot for each Troops choice."
+      ]
+    },
+    {
+      "id": "row-tyr-assault-wave",
+      "name": "Assault Wave",
+      "lore": "Massed planetary assault wave of endless swarming Gaunts and heavy shock monsters.",
+      "description": "Massed planetary assault wave of endless swarming Gaunts and heavy shock monsters.",
+      "restrictions": [
+        "Must include more Assault keyword units than Feeder units.",
+        "Must include at least 1 Command keyword unit.",
+        "Must include 3 Assault keyword units for every 1000pts."
+      ],
+      "benefits": [
+        "Start of each Movement Phase, Hormagaunt units regain D3 lost models.",
+        "Tyranid Monster units gain Outflank.",
+        "Once per game, summon 1 Spore Mine or Mucolid Spore unit via Deep Strike with no deviation."
+      ]
+    },
+    {
+      "id": "row-tyr-feeder-wave",
+      "name": "Feeder Wave",
+      "lore": "Digestion and reclamation swarms protected by artillery and heavy bio-fortifications.",
+      "description": "Digestion and reclamation swarms protected by artillery and heavy bio-fortifications.",
+      "restrictions": [
+        "Cannot include Vanguard keyword units.",
+        "Must include more Feeder units than Assault units.",
+        "One Zoanthrope unit must upgrade to Neurothrope."
+      ],
+      "benefits": [
+        "1 additional Fortification slot per 1000pts.",
+        "Malanthropes may be fielded as HQ choices.",
+        "Hive Guard may be fielded as Troops choices.",
+        "Sporocysts may deploy outside your deployment zone."
+      ]
+    },
+    {
+      "id": "row-tyr-chitinous-armoured-spearhead",
+      "name": "Chitinous Armoured Spearhead",
+      "lore": "Massed monstrous bioform assault crushing enemy battle lines.",
+      "description": "Massed monstrous bioform assault crushing enemy battle lines.",
+      "restrictions": [
+        "Must include 2 Monster units with Assault keyword for every 1000pts.",
+        "Must include at least 1 Carnifex Brood.",
+        "Warlord must be a Hive Tyrant."
+      ],
+      "benefits": [
+        "Carnifex Broods may be fielded as Troops choices.",
+        "Maleceptors, Toxicrenes, and Haruspexes may be fielded as Elites choices."
+      ]
+    },
+    {
+      "id": "row-tyr-subterranean-attack-wave",
+      "name": "Subterranean Attack wave",
+      "lore": "Tunnelling organisms burrowing beneath enemy lines to strike without warning.",
+      "description": "Tunnelling organisms burrowing beneath enemy lines to strike without warning.",
+      "restrictions": [
+        "Must include at least 2 Ravener units.",
+        "Must include at least 1 Trygon with Trygon Prime upgrade.",
+        "Must include at least 1 Mawloc."
+      ],
+      "benefits": [
+        "Trygon units with Trygon Prime upgrade become HQ choices instead of Fast Attack.",
+        "Trygons may be fielded as Elites choices.",
+        "Trygon, Mawloc, or Ravener units arriving from Deep Strike gain 4+ Cover Save until start of next turn."
+      ]
+    },
+    {
+      "id": "row-tyr-sky-swarm-assault",
+      "name": "Sky Swarm Assault",
+      "lore": "Fast-moving winged aerial assault descending under darkened skies.",
+      "description": "Fast-moving winged aerial assault descending under darkened skies.",
+      "restrictions": [
+        "Must include at least 1 Hive Tyrant with Wings.",
+        "Must include 1 Tyranid Warrior unit with Wings.",
+        "Must include 2 units of Gargoyles.",
+        "Must include more Fly keyword units than units without."
+      ],
+      "benefits": [
+        "Night Fighting rules are automatically in effect (choose Dawn or Dusk).",
+        "Harpy Broods may be fielded as Heavy Support choices.",
+        "Gargoyle Broods may be fielded as Troops choices."
+      ]
+    },
+    {
+      "id": "row-tyr-synaptic-nexus",
+      "name": "Synaptic Nexus",
+      "lore": "Concentrated command element of synaptic node beasts and psychic broods.",
+      "description": "Concentrated command element of synaptic node beasts and psychic broods.",
+      "restrictions": [
+        "Must include 2 Hormagaunt units with Neurogaunt upgrade.",
+        "Must include 1 Neurotyrant as Warlord.",
+        "Must include more Synapse units than units without."
+      ],
+      "benefits": [
+        "Zoanthropes may be fielded as Troops choices.",
+        "Maleceptors may be fielded as Elites choices.",
+        "Neurotyrants gain Warp Blast."
+      ]
+    }
+  ],
+  "weapons": {
+    "Bio-Weapons": [
+      {
+        "name": "Spine Fists",
+        "type": "Pistol X",
+        "range": "12\"",
+        "strength": 3,
+        "ap": "-",
+        "rules": [
+          "Spine Launcher"
+        ]
+      },
+      {
+        "name": "Fleshborer",
+        "type": "Assault 1",
+        "range": "24\"",
+        "strength": 4,
+        "ap": 5,
+        "rules": []
+      },
+      {
+        "name": "Devourer",
+        "type": "Assault 3",
+        "range": "18\"",
+        "strength": 4,
+        "ap": 6,
+        "rules": []
+      },
+      {
+        "name": "Deathspitter",
+        "type": "Assault 2",
+        "range": "36\"",
+        "strength": 6,
+        "ap": 4,
+        "rules": [
+          "Pinning"
+        ]
+      },
+      {
+        "name": "Spike Rifle",
+        "type": "Rapid Fire 1",
+        "range": "24\"",
+        "strength": 3,
+        "ap": "-",
+        "rules": []
+      },
+      {
+        "name": "Shardlauncher",
+        "type": "Heavy 1",
+        "range": "18\"",
+        "strength": 3,
+        "ap": 6,
+        "rules": [
+          "Indirect Fire"
+        ]
+      },
+      {
+        "name": "Deathspitters with Slimer Maggots",
+        "type": "Assault 2",
+        "range": "24\"",
+        "strength": 7,
+        "ap": 4,
+        "rules": [
+          "Pinning",
+          "Rending (5+)"
+        ]
+      },
+      {
+        "name": "Devourers with Brain leech worms",
+        "type": "Assault 3",
+        "range": "12\"",
+        "strength": 4,
+        "ap": 6,
+        "rules": [
+          "Pinning",
+          "Shred",
+          "Linked"
+        ]
+      },
+      {
+        "name": "Stinger Salvo",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 5,
+        "ap": 5,
+        "rules": [
+          "Blast (Small)"
+        ]
+      },
+      {
+        "name": "Barblauncher",
+        "type": "Heavy 3",
+        "range": "24\"",
+        "strength": 4,
+        "ap": 6,
+        "rules": [
+          "Pinning",
+          "Indirect Fire"
+        ]
+      },
+      {
+        "name": "Bio Cannon",
+        "type": "Heavy 2",
+        "range": "48\"",
+        "strength": 10,
+        "ap": 3,
+        "rules": [
+          "Macro"
+        ]
+      },
+      {
+        "name": "Fleshborer Hive",
+        "type": "Rapid Fire 5",
+        "range": "24\"",
+        "strength": 4,
+        "ap": 5,
+        "rules": [
+          "Pinning"
+        ]
+      },
+      {
+        "name": "Impaler Cannons",
+        "type": "Heavy 2",
+        "range": "36\"",
+        "strength": 8,
+        "ap": 4,
+        "rules": [
+          "Indirect Fire",
+          "Ignores Cover"
+        ]
+      },
+      {
+        "name": "Tentaclids",
+        "type": "Assault 4",
+        "range": "36\"",
+        "strength": 5,
+        "ap": "-",
+        "rules": [
+          "Skyfire",
+          "Haywire (4+)"
+        ]
+      },
+      {
+        "name": "Spore Mine Launcher (Ground)",
+        "type": "Heavy 1",
+        "range": "48\"",
+        "strength": 6,
+        "ap": 5,
+        "rules": [
+          "Indirect Fire",
+          "Ignores Cover",
+          "Blast (Small)",
+          "Variable"
+        ]
+      },
+      {
+        "name": "Spore Mine Launcher (Air)",
+        "type": "Heavy 1",
+        "range": "48\"",
+        "strength": 6,
+        "ap": 5,
+        "rules": [
+          "Skyfire",
+          "Ignores Cover",
+          "Variable"
+        ]
+      },
+      {
+        "name": "Spore Mine Launcher",
+        "type": "Heavy 1",
+        "range": "48\"",
+        "strength": 6,
+        "ap": 5,
+        "rules": [
+          "Indirect Fire",
+          "Ignores Cover",
+          "Blast (Small)",
+          "Variable"
+        ]
+      }
+    ],
+    "Bio-Plasma Weapons": [
+      {
+        "name": "Venom Cannon",
+        "type": "Assault 2",
+        "range": "36\"",
+        "strength": 7,
+        "ap": 2,
+        "rules": []
+      },
+      {
+        "name": "Heavy Venom Cannon",
+        "type": "Assault 2",
+        "range": "36\"",
+        "strength": 8,
+        "ap": 2,
+        "rules": []
+      },
+      {
+        "name": "Bio-Plasmic Cannon",
+        "type": "Heavy 1",
+        "range": "36\"",
+        "strength": 7,
+        "ap": 2,
+        "rules": [
+          "Linked",
+          "Blast (Small)"
+        ]
+      },
+      {
+        "name": "Rupture Cannon",
+        "type": "Heavy 2",
+        "range": "48\"",
+        "strength": 10,
+        "ap": 1,
+        "rules": [
+          "Sunder"
+        ]
+      }
+    ],
+    "Strangle Bio Weapons": [
+      {
+        "name": "Stranglewebs",
+        "type": "Assault 1",
+        "range": "24\"",
+        "strength": 2,
+        "ap": "-",
+        "rules": [
+          "Pinning"
+        ]
+      },
+      {
+        "name": "Barbed Strangler",
+        "type": "Assault 1",
+        "range": "36\"",
+        "strength": 6,
+        "ap": 5,
+        "rules": [
+          "Blast (Small)",
+          "Pinning"
+        ]
+      },
+      {
+        "name": "Stranglethorn Cannon",
+        "type": "Assault 1",
+        "range": "48\"",
+        "strength": 7,
+        "ap": 5,
+        "rules": [
+          "Blast (Large)",
+          "Pinning"
+        ]
+      }
+    ],
+    "Acid Bio Weapons": [
+      {
+        "name": "Flamespurt",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 5,
+        "ap": 4,
+        "rules": [
+          "Spray"
+        ]
+      },
+      {
+        "name": "Drool Cannon",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 6,
+        "ap": 4,
+        "rules": [
+          "Spray"
+        ]
+      },
+      {
+        "name": "Acid Spray",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": "User",
+        "ap": 4,
+        "rules": [
+          "Spray",
+          "Linked"
+        ]
+      },
+      {
+        "name": "Bio-Acid Spray",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 7,
+        "ap": 3,
+        "rules": [
+          "Spray",
+          "Linked"
+        ]
+      }
+    ],
+    "Melee Bio Weapons": [
+      {
+        "name": "Close Combat Weapon",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": "-",
+        "rules": []
+      },
+      {
+        "name": "Scything Talons",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Reach"
+        ]
+      },
+      {
+        "name": "Rending Claws",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Rending (6+)"
+        ]
+      },
+      {
+        "name": "Bonesword",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 3,
+        "rules": [
+          "Murderous Strike (6+)"
+        ]
+      },
+      {
+        "name": "Boneswords",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 3,
+        "rules": [
+          "Murderous Strike (6+)"
+        ]
+      },
+      {
+        "name": "Lash Whip",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 6,
+        "rules": [
+          "Swift Strike",
+          "Reach"
+        ]
+      },
+      {
+        "name": "Grasping Talons",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 4,
+        "rules": [
+          "Precision Hits"
+        ]
+      },
+      {
+        "name": "Crushing Claws",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "x2",
+        "ap": 2,
+        "rules": [
+          "Unwieldy",
+          "Crushing (6+)",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Monstrous Scything Talons",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 3,
+        "rules": [
+          "Reach"
+        ]
+      },
+      {
+        "name": "Monstrous Crushing Claws",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "x2",
+        "ap": 1,
+        "rules": [
+          "Unwieldy",
+          "Crushing (5+)",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Monstrous Bonesword",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 2,
+        "rules": [
+          "Murderous Strike (5+)"
+        ]
+      },
+      {
+        "name": "Monstrous Boneswords",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 2,
+        "rules": [
+          "Murderous Strike (5+)"
+        ]
+      },
+      {
+        "name": "Monstrous Rending Claws",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 4,
+        "rules": [
+          "Rending (5+)"
+        ]
+      },
+      {
+        "name": "Ravenous Maw",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 1,
+        "rules": [
+          "Master-Crafted",
+          "Unwieldy",
+          "Cumbersome",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Shovelling Claws",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+2",
+        "ap": 2,
+        "rules": [
+          "Unwieldy",
+          "Sweeping (2)",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Grasping Tongue",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 4,
+        "rules": [
+          "Reach",
+          "Precision Hits",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Hierodule Scything Talons",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+2",
+        "ap": 2,
+        "rules": [
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Bone Sabres",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+2",
+        "ap": 1,
+        "rules": [
+          "Master-Crafted",
+          "Parry"
+        ]
+      },
+      {
+        "name": "Powerful Limbs",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": []
+      },
+      {
+        "name": "Scything Wings",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 4,
+        "rules": []
+      },
+      {
+        "name": "Distensible Jaw",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "x2",
+        "ap": 3,
+        "rules": [
+          "Sunder"
+        ]
+      },
+      {
+        "name": "Wrecker Claws & Bio Flail",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "x2",
+        "ap": 3,
+        "rules": [
+          "Crushing (5+)",
+          "Sweeping (2)"
+        ]
+      },
+      {
+        "name": "Spine Maw",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 3,
+        "rules": [
+          "Instant Death"
+        ]
+      },
+      {
+        "name": "Impaling Tendrils",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 6,
+        "rules": [
+          "Sweeping (6)"
+        ]
+      }
+    ],
+    "Tail Bio Weapons": [
+      {
+        "name": "Prehensile Tail",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 6,
+        "rules": [
+          "Tail Weapon"
+        ]
+      },
+      {
+        "name": "Grasping Tail",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 5,
+        "rules": [
+          "Poison (3+)",
+          "Shred",
+          "Tail Weapon"
+        ]
+      },
+      {
+        "name": "Wicked Spur",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": 8,
+        "ap": 3,
+        "rules": [
+          "Tail Weapon"
+        ]
+      },
+      {
+        "name": "Toxin Spike",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": 1,
+        "ap": 6,
+        "rules": [
+          "Poison (2+)",
+          "Tail Weapon"
+        ]
+      },
+      {
+        "name": "Bio Static Rattle",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Arcing (6+)",
+          "Tail Weapon"
+        ]
+      },
+      {
+        "name": "Bone Mace",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 3,
+        "rules": [
+          "Crushing (5+)",
+          "Tail Weapon"
+        ]
+      },
+      {
+        "name": "Thresher Scythe",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Sweeping (2)",
+          "Tail Weapon"
+        ]
+      },
+      {
+        "name": "Reaper Scythe",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Tail Weapon",
+          "Sweeping (2)"
+        ]
+      },
+      {
+        "name": "Injector Tail",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 6,
+        "rules": [
+          "Bane (Infantry)",
+          "Tail Weapon"
+        ]
+      }
+    ],
+    "Bio Electric Weapons": [
+      {
+        "name": "Shock Cannons",
+        "type": "Assault 1",
+        "range": "24\"",
+        "strength": 7,
+        "ap": 5,
+        "rules": [
+          "Haywire (3+)"
+        ]
+      },
+      {
+        "name": "Shock Cannon",
+        "type": "Assault 1",
+        "range": "24\"",
+        "strength": 7,
+        "ap": 5,
+        "rules": [
+          "Haywire (3+)"
+        ]
+      },
+      {
+        "name": "Bio Electric Pulse",
+        "type": "Assault 6",
+        "range": "12\"",
+        "strength": 5,
+        "ap": 6,
+        "rules": [
+          "Arcing (5+)"
+        ]
+      }
+    ],
+    "Bio Toxin Weapons": [
+      {
+        "name": "Toxic Lashes (Shooting)",
+        "type": "Pistol 6",
+        "range": "6\"",
+        "strength": "User",
+        "ap": 6,
+        "rules": [
+          "Poison (4+)"
+        ]
+      },
+      {
+        "name": "Toxic Lashes (Melee)",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 6,
+        "rules": [
+          "Poison (4+)",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Toxic Lashes",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 6,
+        "rules": [
+          "Poison (4+)",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Choking Spores",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 3,
+        "ap": 6,
+        "rules": [
+          "Blast (Small)",
+          "Shred",
+          "Poison (4+)"
+        ]
+      },
+      {
+        "name": "Blinding Venom",
+        "type": "Pistol 1",
+        "range": "6\"",
+        "strength": 1,
+        "ap": "-",
+        "rules": [
+          "Poison (5+)",
+          "Blind"
+        ]
+      },
+      {
+        "name": "Living Explosive",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": 4,
+        "ap": 6,
+        "rules": [
+          "Suicidal Explosion"
+        ]
+      },
+      {
+        "name": "Toxinjector Harpoon (Shooting)",
+        "type": "Pistol 2",
+        "range": "24\"",
+        "strength": 7,
+        "ap": 3,
+        "rules": [
+          "Poison (4+)",
+          "Pinning",
+          "Concussive",
+          "Rending (5+)"
+        ]
+      },
+      {
+        "name": "Toxinjector Harpoon (Melee)",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 2,
+        "rules": [
+          "Poison (4+)",
+          "Crushing (5+)",
+          "Concussive"
+        ]
+      },
+      {
+        "name": "Toxinjector Harpoons",
+        "type": "Pistol 2",
+        "range": "24\"",
+        "strength": 7,
+        "ap": 3,
+        "rules": [
+          "Poison (4+)",
+          "Pinning",
+          "Concussive",
+          "Rending (5+)"
+        ]
+      },
+      {
+        "name": "Warp Blast",
+        "type": "Assault 1",
+        "range": "18\"",
+        "strength": 8,
+        "ap": 2,
+        "rules": [
+          "Lance",
+          "Psychic Weapon"
+        ]
+      },
+      {
+        "name": "Spinemaws",
+        "type": "Pistol 4",
+        "range": "6\"",
+        "strength": 2,
+        "ap": 6,
+        "rules": []
+      }
+    ]
+  },
+  "units": [
+    {
+      "id": "unit-hive-tyrant",
+      "name": "Hive Tyrant",
+      "role": "HQ",
+      "points": 140,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "limitPerDetachment": 1,
+      "stats": {
+        "Hive Tyrant": {
+          "M": "8\"",
+          "WS": 6,
+          "BS": 6,
+          "S": 6,
+          "T": 7,
+          "W": 4,
+          "A": 4,
+          "I": 6,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "2 Monstrous Scything Talons",
+        "Prehensile Tail",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hammer of Wrath (1)",
+        "Move Through Cover",
+        "Regeneration",
+        "Psychic Barrier",
+        "Firing Protocols (2)",
+        "Psyker (1)",
+        "Brood Guard",
+        "Character",
+        "Limit: 1 Per Detachment"
+      ],
+      "options": [
+        {
+          "id": "opt-ht-swarmlord",
+          "name": "Upgrade to Swarmlord (+1 W, +1 A, Battle-Hardened, +1 Psyker, 2 Bone Sabres, Unique)",
+          "cost": 140,
+          "type": "upgrade_character",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-ht-talons-boneswords",
+          "name": "Exchange up to 2 Monstrous Scything Talons for Monstrous Boneswords",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "maxCount": 2,
+          "quotaGroup": "ht_talon_swaps",
+          "quotaMax": 2
+        },
+        {
+          "id": "opt-ht-talons-rending",
+          "name": "Exchange up to 2 Monstrous Scything Talons for Monstrous Rending Claws",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "maxCount": 2,
+          "quotaGroup": "ht_talon_swaps",
+          "quotaMax": 2
+        },
+        {
+          "id": "opt-ht-talons-lash-whip",
+          "name": "Exchange up to 2 Monstrous Scything Talons for Lash Whip and Monstrous Bonesword",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "maxCount": 2,
+          "quotaGroup": "ht_talon_swaps",
+          "quotaMax": 2
+        },
+        {
+          "id": "opt-ht-wings",
+          "name": "Take Wings (M 12\", Fly, Deep Strike)",
+          "cost": 15,
+          "type": "purchase_wargear",
+          "quotaGroup": "ht_talon_swaps",
+          "quotaMax": 2,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-ht-stranglethorn",
+          "name": "Exchange 1 Monstrous Scything Talons for Stranglethorn Cannon",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "quotaGroup": "ht_talon_swaps",
+          "quotaMax": 2,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-ht-heavy-venom",
+          "name": "Exchange 1 Monstrous Scything Talons for Heavy Venom Cannon",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "quotaGroup": "ht_talon_swaps",
+          "quotaMax": 2,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-ht-deathspitters",
+          "name": "Exchange any Monstrous Scything Talons for 2 Deathspitters with Slimer Maggots",
+          "cost": 20,
+          "type": "exchange_weapon",
+          "maxCount": 2,
+          "quotaGroup": "ht_talon_swaps",
+          "quotaMax": 2
+        },
+        {
+          "id": "opt-ht-devourers",
+          "name": "Exchange any Monstrous Scything Talons for 2 Devourers with Brain Leech worms",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "maxCount": 2,
+          "quotaGroup": "ht_talon_swaps",
+          "quotaMax": 2
+        },
+        {
+          "id": "opt-pwr-unit-hive-tyrant-dominion",
+          "name": "Psychic Power: Dominion",
+          "cost": 0,
+          "type": "psychic_power",
+          "description": "When this power is cast, all Tyranids on the battlefield count as being in Synapse until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-hive-tyrant-catalyst",
+          "name": "Psychic Power: Catalyst",
+          "cost": 25,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 24\"; it gains Feel No Pain (5+) until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-hive-tyrant-paroxysm",
+          "name": "Psychic Power: Paroxysm",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit halves its Initiative (I) characteristic until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-hive-tyrant-psychic-scream",
+          "name": "Psychic Power: Psychic Scream",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Each enemy unit within 12\" of the Psyker takes D6 Strength User, AP5 Pinning automatic hits.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-hive-tyrant-the-horror",
+          "name": "Psychic Power: The Horror",
+          "cost": 5,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit immediately makes a Pinning Test with -2 to its Leadership (LD).",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-hive-tyrant-onslaught",
+          "name": "Psychic Power: Onslaught",
+          "cost": 10,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 12\"; it may Advance in Movement and Shoot in Shooting with -1 to hit rolls.",
+          "maxCount": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Psyker",
+        "Command",
+        "Hive Fleet",
+        "Hive Tyrant",
+        "Synapse",
+        "M41"
+      ],
+      "allowedWarlordTraitCategories": [
+        "Tyranid Warlord Trait"
+      ]
+    },
+    {
+      "id": "unit-broodlord",
+      "name": "Broodlord",
+      "role": "HQ",
+      "points": 100,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Broodlord": {
+          "M": "6\"",
+          "WS": 6,
+          "BS": 4,
+          "S": 5,
+          "T": 5,
+          "W": 3,
+          "A": 3,
+          "I": 5,
+          "Ld": 9,
+          "Sv": "4+",
+          "Inv": "5++"
+        }
+      },
+      "defaultWargear": [
+        "Monstrous Rending Claws",
+        "Close Combat Weapons",
+        "Hardened Carapace"
+      ],
+      "specialRules": [
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Move Through Cover",
+        "Bulky (2)",
+        "Lightning-Fast Reaction",
+        "Fleet",
+        "Psyker (1)",
+        "Character",
+        "Brood Telepathy"
+      ],
+      "options": [
+        {
+          "id": "opt-pwr-unit-broodlord-dominion",
+          "name": "Psychic Power: Dominion",
+          "cost": 0,
+          "type": "psychic_power",
+          "description": "When this power is cast, all Tyranids on the battlefield count as being in Synapse until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-broodlord-catalyst",
+          "name": "Psychic Power: Catalyst",
+          "cost": 25,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 24\"; it gains Feel No Pain (5+) until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-broodlord-paroxysm",
+          "name": "Psychic Power: Paroxysm",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit halves its Initiative (I) characteristic until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-broodlord-psychic-scream",
+          "name": "Psychic Power: Psychic Scream",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Each enemy unit within 12\" of the Psyker takes D6 Strength User, AP5 Pinning automatic hits.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-broodlord-the-horror",
+          "name": "Psychic Power: The Horror",
+          "cost": 5,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit immediately makes a Pinning Test with -2 to its Leadership (LD).",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-broodlord-onslaught",
+          "name": "Psychic Power: Onslaught",
+          "cost": 10,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 12\"; it may Advance in Movement and Shoot in Shooting with -1 to hit rolls.",
+          "maxCount": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Psyker",
+        "Command",
+        "Hive Fleet",
+        "Broodlord",
+        "Synapse",
+        "M35"
+      ],
+      "allowedWarlordTraitCategories": [
+        "Tyranid Warlord Trait"
+      ]
+    },
+    {
+      "id": "unit-tervigon",
+      "name": "Tervigon",
+      "role": "HQ",
+      "points": 145,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Tervigon": {
+          "M": "8\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 7,
+          "T": 8,
+          "W": 5,
+          "A": 3,
+          "I": 3,
+          "Ld": 9,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Monstrous Scything Talons",
+        "Stinger Salvo",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hammer of Wrath (1)",
+        "Move Through Cover",
+        "Regeneration",
+        "Psyker (1)",
+        "Brood Progenitor",
+        "Spawn Termagants",
+        "Character",
+        "Support Squad"
+      ],
+      "options": [
+        {
+          "id": "opt-terv-claws",
+          "name": "Exchange Monstrous Scything Talons for Monstrous Crushing Claws",
+          "cost": 20,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-pwr-unit-tervigon-dominion",
+          "name": "Psychic Power: Dominion",
+          "cost": 0,
+          "type": "psychic_power",
+          "description": "When this power is cast, all Tyranids on the battlefield count as being in Synapse until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-tervigon-catalyst",
+          "name": "Psychic Power: Catalyst",
+          "cost": 25,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 24\"; it gains Feel No Pain (5+) until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-tervigon-paroxysm",
+          "name": "Psychic Power: Paroxysm",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit halves its Initiative (I) characteristic until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-tervigon-psychic-scream",
+          "name": "Psychic Power: Psychic Scream",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Each enemy unit within 12\" of the Psyker takes D6 Strength User, AP5 Pinning automatic hits.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-tervigon-the-horror",
+          "name": "Psychic Power: The Horror",
+          "cost": 5,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit immediately makes a Pinning Test with -2 to its Leadership (LD).",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-tervigon-onslaught",
+          "name": "Psychic Power: Onslaught",
+          "cost": 10,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 12\"; it may Advance in Movement and Shoot in Shooting with -1 to hit rolls.",
+          "maxCount": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Psyker",
+        "Command",
+        "Hive Fleet",
+        "Tervigon",
+        "Synapse",
+        "M41"
+      ],
+      "allowedWarlordTraitCategories": [
+        "Tyranid Warlord Trait"
+      ]
+    },
+    {
+      "id": "unit-tyranid-prime",
+      "name": "Tyranid Prime",
+      "role": "HQ",
+      "points": 40,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Tyranid Prime": {
+          "M": "6\"",
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "A": 3,
+          "I": 5,
+          "Ld": 9,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Scything Talons",
+        "Devourer",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Bulky (2)",
+        "Character"
+      ],
+      "options": [
+        {
+          "id": "opt-tp-flesh-hooks",
+          "name": "Take Flesh Hooks",
+          "cost": 5,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-tp-wings",
+          "name": "Take Wings",
+          "cost": 5,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-tp-dev-spinefists",
+          "name": "Exchange Devourer for Spine Fists",
+          "cost": 0,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tp-dev-deathspitter",
+          "name": "Exchange Devourer for Deathspitter",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tp-dev-boneswords",
+          "name": "Exchange Devourer for Boneswords",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tp-dev-bonesword-whip",
+          "name": "Exchange Devourer for Bonesword and Lash Whip",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tp-dev-rending",
+          "name": "Exchange Devourer for Rending Claws",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tp-dev-scything",
+          "name": "Exchange Devourer for Scything Talons",
+          "cost": 0,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tp-dev-barbed",
+          "name": "Exchange Devourer for Barbed Strangler",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tp-dev-venom",
+          "name": "Exchange Devourer for Venom Cannon",
+          "cost": 20,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tp-talons-boneswords",
+          "name": "Exchange Scything Talons for Boneswords",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tp-talons-whip",
+          "name": "Exchange Scything Talons for Bonesword and Lash Whip",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tp-talons-rending",
+          "name": "Exchange Scything Talons for Rending Claws",
+          "cost": 5,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Command",
+        "Hive Fleet",
+        "Tyranid Prime",
+        "Synapse",
+        "M41"
+      ],
+      "allowedWarlordTraitCategories": [
+        "Tyranid Warlord Trait"
+      ]
+    },
+    {
+      "id": "unit-ravener-prime",
+      "name": "Ravener Prime",
+      "role": "HQ",
+      "points": 45,
+      "unitType": "Beast",
+      "modelsCount": 1,
+      "stats": {
+        "Ravener Prime": {
+          "M": "10\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "A": 2,
+          "I": 5,
+          "Ld": 6,
+          "Sv": "4+"
+        }
+      },
+      "defaultWargear": [
+        "2 Scything Talons",
+        "Hardened Carapace"
+      ],
+      "specialRules": [
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Deep Strike",
+        "Move Through Cover",
+        "Hammer of Wrath (1)",
+        "Sprint (2)",
+        "Fleet",
+        "Bulky (2)",
+        "Character",
+        "Support Squad"
+      ],
+      "options": [
+        {
+          "id": "opt-rp-talons-spinefists",
+          "name": "Exchange one Scything Talons for Spine Fists",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "quotaGroup": "rp_talons",
+          "quotaMax": 2,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-rp-talons-devourer",
+          "name": "Exchange one Scything Talons for Devourers",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "quotaGroup": "rp_talons",
+          "quotaMax": 2,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-rp-talons-deathspitter",
+          "name": "Exchange one Scything Talons for Deathspitter",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "quotaGroup": "rp_talons",
+          "quotaMax": 2,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-rp-rending",
+          "name": "Exchange Scything Talons for Rending Claws",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "maxCount": 2,
+          "quotaGroup": "rp_talons",
+          "quotaMax": 2
+        },
+        {
+          "id": "opt-rp-crushing",
+          "name": "Exchange Scything Talons for Crushing Claws",
+          "cost": 35,
+          "type": "exchange_weapon",
+          "maxCount": 2,
+          "quotaGroup": "rp_talons",
+          "quotaMax": 2
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Hive Fleet",
+        "Ravener Prime",
+        "M41"
+      ],
+      "allowedWarlordTraitCategories": [
+        "Tyranid Warlord Trait"
+      ]
+    },
+    {
+      "id": "unit-neurotyrant",
+      "name": "Neurotyrant",
+      "role": "HQ",
+      "points": 110,
+      "unitType": "Infantry",
+      "modelsCount": 3,
+      "stats": {
+        "Neurotyrant": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 5,
+          "T": 5,
+          "W": 3,
+          "A": 3,
+          "I": 4,
+          "Ld": 9,
+          "Sv": "4+",
+          "Inv": "3++"
+        },
+        "Neuroloid": {
+          "M": "6\"",
+          "WS": 1,
+          "BS": 1,
+          "S": 1,
+          "T": 1,
+          "W": 1,
+          "A": 1,
+          "I": 1,
+          "Ld": 1,
+          "Sv": "-",
+          "Inv": "3++"
+        }
+      },
+      "defaultWargear": [
+        "Close Combat Weapon",
+        "Hardened Carapace"
+      ],
+      "specialRules": [
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Psyker (2)",
+        "Synapse Conduit",
+        "Synapse Nodes",
+        "Hyper Warp Field",
+        "Fly",
+        "Character",
+        "Support Squad"
+      ],
+      "options": [
+        {
+          "id": "opt-pwr-unit-neurotyrant-dominion",
+          "name": "Psychic Power: Dominion",
+          "cost": 0,
+          "type": "psychic_power",
+          "description": "When this power is cast, all Tyranids on the battlefield count as being in Synapse until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-neurotyrant-catalyst",
+          "name": "Psychic Power: Catalyst",
+          "cost": 25,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 24\"; it gains Feel No Pain (5+) until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-neurotyrant-paroxysm",
+          "name": "Psychic Power: Paroxysm",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit halves its Initiative (I) characteristic until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-neurotyrant-psychic-scream",
+          "name": "Psychic Power: Psychic Scream",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Each enemy unit within 12\" of the Psyker takes D6 Strength User, AP5 Pinning automatic hits.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-neurotyrant-the-horror",
+          "name": "Psychic Power: The Horror",
+          "cost": 5,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit immediately makes a Pinning Test with -2 to its Leadership (LD).",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-neurotyrant-onslaught",
+          "name": "Psychic Power: Onslaught",
+          "cost": 10,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 12\"; it may Advance in Movement and Shoot in Shooting with -1 to hit rolls.",
+          "maxCount": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Command",
+        "Psyker",
+        "Hive Fleet",
+        "Neurotyrant",
+        "Synapse",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Neurotyrant",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "Close Combat Weapon",
+            "Hardened Carapace"
+          ]
+        },
+        {
+          "name": "Neuroloid",
+          "count": 2,
+          "maxCount": 2,
+          "isLeader": false,
+          "canAddMore": false,
+          "wargear": [
+            "Close Combat Weapon"
+          ]
+        }
+      ],
+      "allowedWarlordTraitCategories": [
+        "Tyranid Warlord Trait"
+      ]
+    },
+    {
+      "id": "unit-nephilim-king",
+      "name": "The Nephilim King",
+      "role": "HQ",
+      "points": 200,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "mandatoryWarlordIfIncluded": true,
+      "presetWarlordTrait": "wt-tyr-horrific-knight",
+      "stats": {
+        "The Nephilim King": {
+          "M": "8\"",
+          "WS": 6,
+          "BS": 6,
+          "S": 6,
+          "T": 7,
+          "W": 5,
+          "A": 5,
+          "I": 6,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Monstrous Boneswords",
+        "Heavy Venom Cannon",
+        "Prehensile Tail",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "Allegiance: Behemoth",
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hammer of Wrath (1)",
+        "Move Through Cover",
+        "Regeneration",
+        "Psychic Barrier",
+        "Psyker (1)",
+        "Brood Guard",
+        "Bio Titan Leader",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [
+        {
+          "id": "opt-pwr-unit-nephilim-king-dominion",
+          "name": "Psychic Power: Dominion",
+          "cost": 0,
+          "type": "psychic_power",
+          "description": "When this power is cast, all Tyranids on the battlefield count as being in Synapse until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-nephilim-king-catalyst",
+          "name": "Psychic Power: Catalyst",
+          "cost": 25,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 24\"; it gains Feel No Pain (5+) until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-nephilim-king-paroxysm",
+          "name": "Psychic Power: Paroxysm",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit halves its Initiative (I) characteristic until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-nephilim-king-psychic-scream",
+          "name": "Psychic Power: Psychic Scream",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Each enemy unit within 12\" of the Psyker takes D6 Strength User, AP5 Pinning automatic hits.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-nephilim-king-the-horror",
+          "name": "Psychic Power: The Horror",
+          "cost": 5,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit immediately makes a Pinning Test with -2 to its Leadership (LD).",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-nephilim-king-onslaught",
+          "name": "Psychic Power: Onslaught",
+          "cost": 10,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 12\"; it may Advance in Movement and Shoot in Shooting with -1 to hit rolls.",
+          "maxCount": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Psyker",
+        "Command",
+        "Behemoth",
+        "Hive Tyrant",
+        "The Nephilim King",
+        "Character",
+        "Synapse",
+        "Unique",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-doom-of-malantai",
+      "name": "The Doom of Malan'tai",
+      "role": "HQ",
+      "points": 125,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "wt-tyr-psychic-absorption",
+      "stats": {
+        "The Doom of Malan'tai": {
+          "M": "6\"",
+          "WS": 5,
+          "BS": 6,
+          "S": 5,
+          "T": 5,
+          "W": 3,
+          "A": 3,
+          "I": 5,
+          "Ld": 10,
+          "Sv": "5+",
+          "Inv": "3++"
+        }
+      },
+      "defaultWargear": [
+        "Close Combat Weapons",
+        "Reinforced Chitin",
+        "Warp Blast"
+      ],
+      "specialRules": [
+        "Allegiance: Behemoth",
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hyper Warp Field",
+        "Psyker (2)",
+        "Spirit leech",
+        "Warp Siphon",
+        "Character",
+        "Fly",
+        "Limit: 1 Per Army"
+      ],
+      "options": [
+        {
+          "id": "opt-pwr-unit-doom-of-malantai-dominion",
+          "name": "Psychic Power: Dominion",
+          "cost": 0,
+          "type": "psychic_power",
+          "description": "When this power is cast, all Tyranids on the battlefield count as being in Synapse until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-doom-of-malantai-catalyst",
+          "name": "Psychic Power: Catalyst",
+          "cost": 25,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 24\"; it gains Feel No Pain (5+) until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-doom-of-malantai-paroxysm",
+          "name": "Psychic Power: Paroxysm",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit halves its Initiative (I) characteristic until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-doom-of-malantai-psychic-scream",
+          "name": "Psychic Power: Psychic Scream",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Each enemy unit within 12\" of the Psyker takes D6 Strength User, AP5 Pinning automatic hits.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-doom-of-malantai-the-horror",
+          "name": "Psychic Power: The Horror",
+          "cost": 5,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit immediately makes a Pinning Test with -2 to its Leadership (LD).",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-doom-of-malantai-onslaught",
+          "name": "Psychic Power: Onslaught",
+          "cost": 10,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 12\"; it may Advance in Movement and Shoot in Shooting with -1 to hit rolls.",
+          "maxCount": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Command",
+        "Psyker",
+        "Behemoth",
+        "Neurothrope",
+        "Doom of Malan'tai",
+        "Synapse",
+        "Unique"
+      ]
+    },
+    {
+      "id": "unit-old-one-eye",
+      "name": "Old One Eye",
+      "role": "HQ",
+      "points": 130,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "stats": {
+        "Old One Eye": {
+          "M": "8\"",
+          "WS": 5,
+          "BS": 3,
+          "S": 6,
+          "T": 7,
+          "W": 5,
+          "A": 5,
+          "I": 4,
+          "Ld": 8,
+          "Sv": "2+"
+        }
+      },
+      "defaultWargear": [
+        "Monstrous Scything Talons",
+        "Monstrous Crushing Claws",
+        "Reaper Scythe",
+        "Armoured Shell"
+      ],
+      "specialRules": [
+        "Allegiance: Behemoth",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hammer of Wrath (3)",
+        "Regeneration",
+        "Move through Cover",
+        "Hatred (Ultramarines)",
+        "Alpha Creature",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Behemoth",
+        "Carnifex",
+        "Old One Eye",
+        "Unique",
+        "M41"
+      ],
+      "allowedWarlordTraitCategories": [
+        "Tyranid Warlord Trait"
+      ]
+    },
+    {
+      "id": "unit-parasite-of-mortrex",
+      "name": "The Parasite of Mortex",
+      "role": "HQ",
+      "points": 95,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "wt-tyr-heightened-senses",
+      "stats": {
+        "Parasite of Mortex": {
+          "M": "12\"",
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "A": 3,
+          "I": 5,
+          "Ld": 8,
+          "Sv": "4+"
+        }
+      },
+      "defaultWargear": [
+        "Scything Talons",
+        "Fleshborer",
+        "Injector Tail",
+        "Hardened Carapace",
+        "Wings"
+      ],
+      "specialRules": [
+        "Allegiance: Kraken",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Fear (3)",
+        "Deep Strike",
+        "Hammer of Wrath (1)",
+        "Fly",
+        "Sprint (3)",
+        "Fleet",
+        "The Parasite",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Kraken",
+        "Parasite of Mortex",
+        "Unique",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-deathleaper",
+      "name": "Deathleaper",
+      "role": "HQ",
+      "points": 120,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "wt-tyr-invisible-stalker",
+      "stats": {
+        "Deathleaper": {
+          "M": "6\"",
+          "WS": 6,
+          "BS": 5,
+          "S": 6,
+          "T": 5,
+          "W": 3,
+          "A": 3,
+          "I": 6,
+          "Ld": 9,
+          "Sv": "5+"
+        }
+      },
+      "defaultWargear": [
+        "Rending Claws",
+        "Grasping talons",
+        "Flesh Hooks",
+        "Reinforced Chitin"
+      ],
+      "specialRules": [
+        "Allegiance: Leviathan",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Infiltrate",
+        "Outflank",
+        "Move Through Cover",
+        "Fear (2)",
+        "Bulky (3)",
+        "Hatred (Infantry)",
+        "Preferred Enemy (Infantry)",
+        "Pheromone Trail",
+        "Chameleonic",
+        "Character",
+        "Limited: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Leviathan",
+        "The Deathleaper",
+        "Unique",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-red-terror",
+      "name": "The Red Terror",
+      "role": "HQ",
+      "points": 105,
+      "unitType": "Beast",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "stats": {
+        "Red Terror": {
+          "M": "10\"",
+          "WS": 6,
+          "BS": 4,
+          "S": 5,
+          "T": 5,
+          "W": 3,
+          "A": 3,
+          "I": 6,
+          "Ld": 9,
+          "Sv": "4+"
+        }
+      },
+      "defaultWargear": [
+        "2 Scything Talons",
+        "Distensible Jaw",
+        "Hardened Carapace"
+      ],
+      "specialRules": [
+        "Allegiance: Kraken",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Deep Strike",
+        "Move Through Cover",
+        "Hammer of Wrath (1)",
+        "Sprint (2)",
+        "Fleet",
+        "Bulky (3)",
+        "Scout",
+        "Swallow Whole",
+        "Terror from the Deep",
+        "Tunnelling Horror",
+        "Character",
+        "Limited: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Kraken",
+        "The Red Terror",
+        "Unique",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-hormagaunts",
+      "name": "Hormagaunt Brood",
+      "role": "Troops",
+      "points": 60,
+      "unitType": "Infantry",
+      "modelsCount": 10,
+      "maxModelsCount": 30,
+      "perModelCost": 6,
+      "stats": {
+        "Hormagaunt": {
+          "M": "6\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 2,
+          "I": 4,
+          "Ld": 6,
+          "Sv": "6+"
+        }
+      },
+      "defaultWargear": [
+        "Scything Talons",
+        "Chitin"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Fleet",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-horm-add-models",
+          "name": "Include additional Hormagaunts models",
+          "cost": 6,
+          "type": "add_model",
+          "maxCount": 20
+        },
+        {
+          "id": "opt-horm-neurogaunts",
+          "name": "Upgrade unit to Neurogaunts (-1 S, -1 T, gains Synapse)",
+          "cost": 5,
+          "type": "upgrade_character"
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Hormagaunts",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Hormagaunt",
+          "count": 10,
+          "maxCount": 30,
+          "canAddMore": true,
+          "wargear": [
+            "Scything Talons",
+            "Chitin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-termagants",
+      "name": "Termagant Brood",
+      "role": "Troops",
+      "points": 70,
+      "unitType": "Infantry",
+      "modelsCount": 10,
+      "maxModelsCount": 30,
+      "perModelCost": 7,
+      "stats": {
+        "Termagant": {
+          "M": "6\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 1,
+          "I": 4,
+          "Ld": 6,
+          "Sv": "6+"
+        }
+      },
+      "defaultWargear": [
+        "Fleshborer",
+        "Close Combat Weapon",
+        "Chitin"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-term-add-models",
+          "name": "Include additional Termagants models",
+          "cost": 7,
+          "type": "add_model",
+          "maxCount": 20
+        },
+        {
+          "id": "opt-term-scorch",
+          "name": "Take Scorch Bugs (2pts per model)",
+          "cost": 2,
+          "type": "purchase_wargear",
+          "isPerModelCost": true,
+          "quotaGroup": "term_biomunition",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-term-desiccator",
+          "name": "Take Desiccator Larva (1pt per model)",
+          "cost": 1,
+          "type": "purchase_wargear",
+          "isPerModelCost": true,
+          "quotaGroup": "term_biomunition",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-term-electroshock",
+          "name": "Take Electroshock Grubs (2pts per model)",
+          "cost": 2,
+          "type": "purchase_wargear",
+          "isPerModelCost": true,
+          "quotaGroup": "term_biomunition",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-term-devourer",
+          "name": "Exchange Fleshborer for Devourer",
+          "cost": 1,
+          "type": "exchange_weapon",
+          "maxCount": 30
+        },
+        {
+          "id": "opt-term-spinefist",
+          "name": "Exchange Fleshborer for Spinefist",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "maxCount": 30
+        },
+        {
+          "id": "opt-term-spikerifle",
+          "name": "Exchange Fleshborer for Spike Rifle",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "maxCount": 30
+        },
+        {
+          "id": "opt-term-strangleweb",
+          "name": "Exchange Fleshborer for Strangleweb",
+          "cost": 1,
+          "type": "exchange_weapon",
+          "maxCount": 30,
+          "quotaGroup": "termagant_special",
+          "quotaPerModels": 10,
+          "quotaAllowance": 1,
+          "minSquadSize": 10
+        },
+        {
+          "id": "opt-term-shardlauncher",
+          "name": "Exchange Fleshborer for Shardlauncher",
+          "cost": 3,
+          "type": "exchange_weapon",
+          "maxCount": 30,
+          "quotaGroup": "termagant_special",
+          "quotaPerModels": 10,
+          "quotaAllowance": 1,
+          "minSquadSize": 10
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Termagants",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Termagant",
+          "count": 10,
+          "maxCount": 30,
+          "canAddMore": true,
+          "wargear": [
+            "Fleshborer",
+            "Close Combat Weapon",
+            "Chitin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-tyranid-warriors",
+      "name": "Tyranid Warriors",
+      "role": "Troops",
+      "points": 75,
+      "unitType": "Infantry",
+      "modelsCount": 3,
+      "maxModelsCount": 9,
+      "perModelCost": 25,
+      "stats": {
+        "Tyranid Warrior": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "A": 2,
+          "I": 4,
+          "Ld": 7,
+          "Sv": "4+"
+        }
+      },
+      "defaultWargear": [
+        "Scything Talons",
+        "Devourer",
+        "Hardened Carapace"
+      ],
+      "specialRules": [
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Bulky (2)"
+      ],
+      "options": [
+        {
+          "id": "opt-tw-add-models",
+          "name": "Include additional Tyranid Warrior models",
+          "cost": 25,
+          "type": "add_model",
+          "maxCount": 6
+        },
+        {
+          "id": "opt-tw-wings",
+          "name": "Upgrade entire unit with Wings (3pts per model)",
+          "cost": 3,
+          "type": "purchase_wargear",
+          "isPerModelCost": true,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-tw-flesh-hooks",
+          "name": "Equip unit with Flesh Hooks",
+          "cost": 5,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-tw-dev-spinefists",
+          "name": "Exchange Devourer for Spine Fists",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "maxCount": 9
+        },
+        {
+          "id": "opt-tw-dev-deathspitter",
+          "name": "Exchange Devourer for Deathspitters",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "maxCount": 9
+        },
+        {
+          "id": "opt-tw-dev-boneswords",
+          "name": "Exchange Devourer for Boneswords",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "maxCount": 9
+        },
+        {
+          "id": "opt-tw-dev-bonesword-whip",
+          "name": "Exchange Devourer for Bonesword and Lash Whip",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "maxCount": 9
+        },
+        {
+          "id": "opt-tw-dev-rending",
+          "name": "Exchange Devourer for Rending Claws",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "maxCount": 9
+        },
+        {
+          "id": "opt-tw-dev-scything",
+          "name": "Exchange Devourer for Scything Talons",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "maxCount": 9
+        },
+        {
+          "id": "opt-tw-talons-boneswords",
+          "name": "Exchange Scything Talons for Boneswords",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "maxCount": 9
+        },
+        {
+          "id": "opt-tw-talons-whip",
+          "name": "Exchange Scything Talons for Bonesword and Lash Whip",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "maxCount": 9
+        },
+        {
+          "id": "opt-tw-talons-rending",
+          "name": "Exchange Scything Talons for Rending Claws",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "maxCount": 9
+        },
+        {
+          "id": "opt-tw-barbed-strangler",
+          "name": "Exchange Devourer for Barbed Strangler (1 in every 3 models)",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "quotaGroup": "tw_heavy_weapon",
+          "quotaPerModels": 3,
+          "quotaAllowance": 1,
+          "minSquadSize": 3
+        },
+        {
+          "id": "opt-tw-venom-cannon",
+          "name": "Exchange Devourer for Venom Cannon (1 in every 3 models)",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "quotaGroup": "tw_heavy_weapon",
+          "quotaPerModels": 3,
+          "quotaAllowance": 1,
+          "minSquadSize": 3
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Tyranid Warriors",
+        "Synapse",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Tyranid Warrior",
+          "count": 3,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Scything Talons",
+            "Devourer",
+            "Hardened Carapace"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-raveners",
+      "name": "Raveners",
+      "role": "Troops",
+      "points": 80,
+      "unitType": "Beast",
+      "modelsCount": 3,
+      "maxModelsCount": 9,
+      "perModelCost": 23,
+      "stats": {
+        "Ravener": {
+          "M": "10\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "A": 2,
+          "I": 4,
+          "Ld": 6,
+          "Sv": "4+"
+        }
+      },
+      "defaultWargear": [
+        "2 Scything Talons",
+        "Hardened Carapace"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Deep Strike",
+        "Move Through Cover",
+        "Hammer of Wrath (1)",
+        "Sprint (2)",
+        "Fleet",
+        "Bulky (2)",
+        "Support Squad"
+      ],
+      "options": [
+        {
+          "id": "opt-rav-add-models",
+          "name": "Include additional Ravener models",
+          "cost": 23,
+          "type": "add_model",
+          "maxCount": 6
+        },
+        {
+          "id": "opt-rav-spinefists",
+          "name": "Exchange one Scything Talons for Spine Fists",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "maxCount": 9,
+          "quotaGroup": "rav_talons",
+          "quotaPerModels": 1,
+          "quotaAllowance": 2
+        },
+        {
+          "id": "opt-rav-devourers",
+          "name": "Exchange one Scything Talons for Devourers",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "maxCount": 9,
+          "quotaGroup": "rav_talons",
+          "quotaPerModels": 1,
+          "quotaAllowance": 2
+        },
+        {
+          "id": "opt-rav-deathspitters",
+          "name": "Exchange one Scything Talons for Deathspitters",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "maxCount": 9,
+          "quotaGroup": "rav_talons",
+          "quotaPerModels": 1,
+          "quotaAllowance": 2
+        },
+        {
+          "id": "opt-rav-rending",
+          "name": "Exchange Scything Talons for Rending Claws",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "maxCount": 18,
+          "quotaGroup": "rav_talons",
+          "quotaPerModels": 1,
+          "quotaAllowance": 2
+        },
+        {
+          "id": "opt-rav-crushing",
+          "name": "Exchange Scything Talons for Crushing Claws",
+          "cost": 30,
+          "type": "exchange_weapon",
+          "maxCount": 18,
+          "quotaGroup": "rav_talons",
+          "quotaPerModels": 1,
+          "quotaAllowance": 2
+        },
+        {
+          "id": "opt-rav-red-terror",
+          "name": "Upgrade one model to be a Red Terror",
+          "cost": 35,
+          "type": "upgrade_character",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-rav-felltalon",
+          "name": "Upgrade model to Felltalon Strain (Poison 4+ on melee)",
+          "cost": 10,
+          "type": "purchase_wargear",
+          "maxCount": 9,
+          "quotaGroup": "rav_strain",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-rav-tremorscythe",
+          "name": "Upgrade model to Tremorscythe Strain (Enemies cannot arrive from reserves within 12\")",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "maxCount": 9,
+          "quotaGroup": "rav_strain",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-rav-wrecker",
+          "name": "Upgrade model to Wrecker Strain (3+ Armor Save)",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "maxCount": 9,
+          "quotaGroup": "rav_strain",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-rav-venomspitter",
+          "name": "Upgrade model to Venomspitter Strain (Choking Spores)",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "maxCount": 9,
+          "quotaGroup": "rav_strain",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Hive Fleet",
+        "Raveners",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Ravener",
+          "count": 3,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "2 Scything Talons",
+            "Hardened Carapace"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-ripper-swarms",
+      "name": "Ripper Swarms",
+      "role": "Troops",
+      "points": 30,
+      "unitType": "Swarm",
+      "modelsCount": 3,
+      "maxModelsCount": 9,
+      "perModelCost": 10,
+      "stats": {
+        "Ripper Swarm": {
+          "M": "8\"",
+          "WS": 2,
+          "BS": 2,
+          "S": 2,
+          "T": 2,
+          "W": 4,
+          "A": 4,
+          "I": 3,
+          "Ld": 4,
+          "Sv": "6+"
+        }
+      },
+      "defaultWargear": [
+        "Close Combat Weapon",
+        "Chitin"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Deep Strike",
+        "Regeneration",
+        "Hit & Run",
+        "Move Through Cover",
+        "Expendable",
+        "Support Squad"
+      ],
+      "options": [
+        {
+          "id": "opt-rip-add-models",
+          "name": "Include additional Ripper Swarm models",
+          "cost": 10,
+          "type": "add_model",
+          "maxCount": 6
+        },
+        {
+          "id": "opt-rip-spinemaws",
+          "name": "Equip entire unit with Spinemaws",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-rip-wings",
+          "name": "Purchase Wings (3pts per model)",
+          "cost": 3,
+          "type": "purchase_wargear",
+          "maxCount": 9,
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Feeder",
+        "Hive Fleet",
+        "Ripper Swarms",
+        "Expendable",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Ripper Swarm",
+          "count": 3,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Close Combat Weapon",
+            "Chitin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-genestealers",
+      "name": "Genestealer Brood",
+      "role": "Troops",
+      "points": 100,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 20,
+      "perModelCost": 14,
+      "stats": {
+        "Genestealer": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "A": 2,
+          "I": 5,
+          "Ld": 8,
+          "Sv": "5+",
+          "Inv": "5++"
+        }
+      },
+      "defaultWargear": [
+        "2 Rending Claws",
+        "Reinforced Chitin"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Infiltrate",
+        "Move Through Cover",
+        "Lightning-Fast Reaction",
+        "Fleet",
+        "Support Squad"
+      ],
+      "options": [
+        {
+          "id": "opt-gs-add-models",
+          "name": "Include additional Genestealer models",
+          "cost": 14,
+          "type": "add_model",
+          "maxCount": 15
+        },
+        {
+          "id": "opt-gs-extended-carapace",
+          "name": "Take Extended Carapace (4+ Armour save, 1pt per model)",
+          "cost": 1,
+          "type": "purchase_wargear",
+          "maxCount": 1,
+          "isPerModelCost": true
+        },
+        {
+          "id": "opt-gs-scything-talons",
+          "name": "Exchange one Rending Claws for Scything Talons",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "maxCount": 20
+        },
+        {
+          "id": "opt-gs-acid-maw",
+          "name": "Take Acid Maw",
+          "cost": 10,
+          "type": "purchase_wargear",
+          "quotaGroup": "gs_unit_upgrade",
+          "quotaPerModels": 5,
+          "quotaAllowance": 1,
+          "minSquadSize": 5,
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-gs-flesh-hooks",
+          "name": "Take Flesh Hooks",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "quotaGroup": "gs_unit_upgrade",
+          "quotaPerModels": 5,
+          "quotaAllowance": 1,
+          "minSquadSize": 5,
+          "quotaMax": 1,
+          "maxCount": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Hive Fleet",
+        "Genestealer Brood",
+        "M35"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Genestealer",
+          "count": 5,
+          "maxCount": 20,
+          "canAddMore": true,
+          "wargear": [
+            "2 Rending Claws",
+            "Reinforced Chitin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-zoanthropes",
+      "name": "Zoanthropes",
+      "role": "Elite",
+      "points": 65,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "maxModelsCount": 8,
+      "perModelCost": 55,
+      "stats": {
+        "Zoanthrope": {
+          "M": "6\"",
+          "WS": 1,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "A": 1,
+          "I": 3,
+          "Ld": 8,
+          "Sv": "5+",
+          "Inv": "3++"
+        }
+      },
+      "defaultWargear": [
+        "Close Combat Weapon",
+        "Reinforced Chitin",
+        "Warp Blast"
+      ],
+      "specialRules": [
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Brood Cluster",
+        "Psyker (1)",
+        "Hyper Warp Field",
+        "Bulky (2)",
+        "Fly"
+      ],
+      "options": [
+        {
+          "id": "opt-zoan-add-models",
+          "name": "Include additional Zoanthrope models",
+          "cost": 55,
+          "type": "add_model",
+          "maxCount": 7
+        },
+        {
+          "id": "opt-zoan-neurothrope",
+          "name": "Upgrade one model to a Neurothrope (+1 S, +1 T, Spirit Leech, Warp Siphon)",
+          "cost": 20,
+          "type": "upgrade_character",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-zoanthropes-dominion",
+          "name": "Psychic Power: Dominion",
+          "cost": 0,
+          "type": "psychic_power",
+          "description": "When this power is cast, all Tyranids on the battlefield count as being in Synapse until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-zoanthropes-catalyst",
+          "name": "Psychic Power: Catalyst",
+          "cost": 25,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 24\"; it gains Feel No Pain (5+) until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-zoanthropes-paroxysm",
+          "name": "Psychic Power: Paroxysm",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit halves its Initiative (I) characteristic until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-zoanthropes-psychic-scream",
+          "name": "Psychic Power: Psychic Scream",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Each enemy unit within 12\" of the Psyker takes D6 Strength User, AP5 Pinning automatic hits.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-zoanthropes-the-horror",
+          "name": "Psychic Power: The Horror",
+          "cost": 5,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit immediately makes a Pinning Test with -2 to its Leadership (LD).",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-zoanthropes-onslaught",
+          "name": "Psychic Power: Onslaught",
+          "cost": 10,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 12\"; it may Advance in Movement and Shoot in Shooting with -1 to hit rolls.",
+          "maxCount": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Command",
+        "Assault",
+        "Fly",
+        "Psyker",
+        "Hive Fleet",
+        "Zoanthropes",
+        "Synapse",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Zoanthrope",
+          "count": 1,
+          "maxCount": 8,
+          "canAddMore": true,
+          "wargear": [
+            "Close Combat Weapon",
+            "Reinforced Chitin",
+            "Warp Blast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-lictor",
+      "name": "Lictor",
+      "role": "Elite",
+      "points": 90,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "maxModelsCount": 3,
+      "perModelCost": 65,
+      "stats": {
+        "Lictor": {
+          "M": "6\"",
+          "WS": 5,
+          "BS": 4,
+          "S": 6,
+          "T": 5,
+          "W": 2,
+          "A": 2,
+          "I": 6,
+          "Ld": 8,
+          "Sv": "5+"
+        }
+      },
+      "defaultWargear": [
+        "Rending Claws",
+        "Grasping talons",
+        "Flesh Hooks",
+        "Reinforced Chitin"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Brood Cluster",
+        "Infiltrate",
+        "Outflank",
+        "Move Through Cover",
+        "Fear (2)",
+        "Bulky (3)",
+        "Hit & Run",
+        "Pheromone Trail",
+        "Chameleonic"
+      ],
+      "options": [
+        {
+          "id": "opt-lictor-add-models",
+          "name": "Include additional Lictor models",
+          "cost": 65,
+          "type": "add_model",
+          "maxCount": 2
+        },
+        {
+          "id": "opt-lictor-neuro-lictor",
+          "name": "Upgrade one model to a Neuro-Lictor (Psyker 1, Deny the Witch, Indomitable Spirit 5+)",
+          "cost": 30,
+          "type": "upgrade_character",
+          "maxCount": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Hive Fleet",
+        "Lictor",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Lictor",
+          "count": 1,
+          "maxCount": 3,
+          "isLeader": false,
+          "canAddMore": true,
+          "wargear": [
+            "Rending Claws",
+            "Grasping talons",
+            "Flesh Hooks",
+            "Reinforced Chitin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-von-ryans-leapers",
+      "name": "Von Ryans Leapers",
+      "role": "Elite",
+      "points": 40,
+      "unitType": "Infantry",
+      "modelsCount": 3,
+      "maxModelsCount": 9,
+      "perModelCost": 14,
+      "stats": {
+        "Von Ryan's Leaper": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "A": 1,
+          "I": 4,
+          "Ld": 7,
+          "Sv": "4+"
+        }
+      },
+      "defaultWargear": [
+        "Scything Talons",
+        "Grasping Talons",
+        "Hardened Carapace"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Bulky (2)",
+        "Sprint (2)",
+        "Infiltrate"
+      ],
+      "options": [
+        {
+          "id": "opt-vrl-add-models",
+          "name": "Include additional Von Ryan's Leaper models",
+          "cost": 14,
+          "type": "add_model",
+          "maxCount": 6
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Hive Fleet",
+        "Von Ryans Leapers",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Von Ryan's Leaper",
+          "count": 3,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Scything Talons",
+            "Grasping Talons",
+            "Hardened Carapace"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-venomthropes",
+      "name": "Venomthropes",
+      "role": "Elite",
+      "points": 50,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "maxModelsCount": 7,
+      "perModelCost": 40,
+      "stats": {
+        "Venomthropes": {
+          "M": "6\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "A": 2,
+          "I": 3,
+          "Ld": 5,
+          "Sv": "5+"
+        }
+      },
+      "defaultWargear": [
+        "Toxic Lashes",
+        "Reinforced Chitin"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Brood Cluster",
+        "Bulky (2)",
+        "Shrouding Spores",
+        "Toxic Miasma",
+        "Fly"
+      ],
+      "options": [
+        {
+          "id": "opt-venom-add-models",
+          "name": "Include additional Venomthrope models",
+          "cost": 40,
+          "type": "add_model",
+          "maxCount": 6
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Fly",
+        "Hive Fleet",
+        "Venomthropes",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Venomthrope",
+          "count": 1,
+          "maxCount": 7,
+          "isLeader": false,
+          "canAddMore": true,
+          "wargear": [
+            "Toxic Lashes",
+            "Reinforced Chitin"
+          ],
+          "statsKey": "Venomthropes"
+        }
+      ]
+    },
+    {
+      "id": "unit-malanthrope",
+      "name": "Malanthrope",
+      "role": "Elite",
+      "points": 50,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Malanthrope": {
+          "M": "6\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 4,
+          "T": 5,
+          "W": 3,
+          "A": 3,
+          "I": 3,
+          "Ld": 5,
+          "Sv": "5+"
+        }
+      },
+      "defaultWargear": [
+        "Grasping Tail",
+        "Reinforced Chitin"
+      ],
+      "specialRules": [
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Preferred Enemy",
+        "Bulky (3)",
+        "Shrouding Spores",
+        "Toxic Miasma",
+        "Fly"
+      ],
+      "options": [],
+      "keywords": [
+        "Tyranids",
+        "Feeder",
+        "Hive Fleet",
+        "Malanthrope",
+        "Synapse",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-psychophage",
+      "name": "Psychophage",
+      "role": "Elite",
+      "points": 85,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "maxModelsCount": 3,
+      "perModelCost": 69,
+      "stats": {
+        "Psychophage": {
+          "M": "8\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 6,
+          "W": 4,
+          "A": 3,
+          "I": 4,
+          "Ld": 5,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Ravenous Maw",
+        "Scything Talons",
+        "Bonded Exoskeleton",
+        "Psychoclastic Torrent"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Brood Cluster",
+        "Hammer of Wrath (1)",
+        "Regeneration",
+        "Move Through Cover",
+        "Preferred Enemy (Psykers)"
+      ],
+      "options": [
+        {
+          "id": "opt-psycho-add-models",
+          "name": "Include additional Psychophage models",
+          "cost": 69,
+          "type": "add_model",
+          "maxCount": 2
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Feeder",
+        "Hive Fleet",
+        "Psychophage",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Psychophage",
+          "count": 1,
+          "maxCount": 3,
+          "isLeader": false,
+          "canAddMore": true,
+          "wargear": [
+            "Ravenous Maw",
+            "Scything Talons",
+            "Bonded Exoskeleton",
+            "Psychoclastic Torrent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-hive-guard",
+      "name": "Hive Guard",
+      "role": "Elite",
+      "points": 100,
+      "unitType": "Infantry",
+      "modelsCount": 3,
+      "maxModelsCount": 9,
+      "perModelCost": 34,
+      "stats": {
+        "Hive Guard": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "A": 2,
+          "I": 4,
+          "Ld": 6,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Close Combat Weapon",
+        "Impaler Cannon",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Slow & Purposeful",
+        "Bulky (2)"
+      ],
+      "options": [
+        {
+          "id": "opt-hg-add-models",
+          "name": "Include additional Hive Guard models",
+          "cost": 34,
+          "type": "add_model",
+          "maxCount": 6
+        },
+        {
+          "id": "opt-hg-shock-cannon",
+          "name": "Exchange Impaler Cannon for Shock Cannon",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "maxCount": 9
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Feeder",
+        "Hive Fleet",
+        "Hive Guard",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Hive Guard",
+          "count": 3,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Close Combat Weapon",
+            "Impaler Cannon",
+            "Bonded Exoskeleton"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-tyrant-guard",
+      "name": "Tyrant Guard",
+      "role": "Elite",
+      "points": 105,
+      "unitType": "Infantry",
+      "modelsCount": 3,
+      "maxModelsCount": 9,
+      "perModelCost": 35,
+      "stats": {
+        "Tyrant Guard": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "A": 2,
+          "I": 4,
+          "Ld": 6,
+          "Sv": "2+"
+        }
+      },
+      "defaultWargear": [
+        "Scything Talons",
+        "Close Combat Weapon",
+        "Armoured Shell"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Slow & Purposeful",
+        "Bulky (2)",
+        "Blind Rampage"
+      ],
+      "options": [
+        {
+          "id": "opt-tg-add-models",
+          "name": "Include additional Tyrant Guard models",
+          "cost": 35,
+          "type": "add_model",
+          "maxCount": 6
+        },
+        {
+          "id": "opt-tg-bonesword-whip",
+          "name": "Exchange Scything Talons for Bonesword and Lash Whip",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "maxCount": 9
+        },
+        {
+          "id": "opt-tg-crushing",
+          "name": "Exchange Scything Talons for Crushing Claws",
+          "cost": 25,
+          "type": "exchange_weapon",
+          "maxCount": 9
+        },
+        {
+          "id": "opt-tg-rending",
+          "name": "Exchange Scything Talons for Rending Claws",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "maxCount": 9
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Tyrant Guard",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Tyrant Guard",
+          "count": 3,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Scything Talons",
+            "Close Combat Weapon",
+            "Armoured Shell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-pyrovores",
+      "name": "Pyrovores",
+      "role": "Elite",
+      "points": 35,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "maxModelsCount": 3,
+      "perModelCost": 33,
+      "stats": {
+        "Pyrovore": {
+          "M": "6\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 5,
+          "T": 5,
+          "W": 2,
+          "A": 1,
+          "I": 4,
+          "Ld": 5,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Acid Maw",
+        "Close Combat Weapon",
+        "Flamespurt",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Brood Cluster",
+        "Adaptive Physiology",
+        "Bulky (3)"
+      ],
+      "options": [
+        {
+          "id": "opt-pyro-add-models",
+          "name": "Include additional Pyrovore models",
+          "cost": 33,
+          "type": "add_model",
+          "maxCount": 2
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Feeder",
+        "Hive Fleet",
+        "Pyrovores",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Pyrovore",
+          "count": 1,
+          "maxCount": 3,
+          "canAddMore": true,
+          "wargear": [
+            "Acid Maw",
+            "Close Combat Weapon",
+            "Flamespurt",
+            "Bonded Exoskeleton"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-biovores",
+      "name": "Biovores",
+      "role": "Elite",
+      "points": 35,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "maxModelsCount": 3,
+      "perModelCost": 33,
+      "stats": {
+        "Biovore": {
+          "M": "6\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 5,
+          "T": 5,
+          "W": 2,
+          "A": 1,
+          "I": 4,
+          "Ld": 5,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Close Combat Weapon",
+        "Spore Mine Launcher",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Brood Cluster",
+        "Bulky (3)"
+      ],
+      "options": [
+        {
+          "id": "opt-bio-add-models",
+          "name": "Include additional Biovore models",
+          "cost": 33,
+          "type": "add_model",
+          "maxCount": 2
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Pyrovores",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Biovore",
+          "count": 1,
+          "maxCount": 3,
+          "canAddMore": true,
+          "wargear": [
+            "Close Combat Weapon",
+            "Spore Mine Launcher",
+            "Bonded Exoskeleton"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-barbgaunts",
+      "name": "Barbgaunt Brood",
+      "role": "Elite",
+      "points": 70,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 14,
+      "stats": {
+        "Barbgaunt": {
+          "M": "6\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "A": 1,
+          "I": 4,
+          "Ld": 6,
+          "Sv": "6+"
+        }
+      },
+      "defaultWargear": [
+        "Barblauncher",
+        "Close Combat Weapon",
+        "Chitin"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology"
+      ],
+      "options": [
+        {
+          "id": "opt-barb-add-models",
+          "name": "Include additional Barbgaunt models",
+          "cost": 14,
+          "type": "add_model",
+          "maxCount": 5
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Barbgaunts",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Barbgaunt",
+          "count": 5,
+          "maxCount": 10,
+          "canAddMore": true,
+          "wargear": [
+            "Barblauncher",
+            "Close Combat Weapon",
+            "Chitin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-tyrannocyte",
+      "name": "Tyrannocyte",
+      "role": "Dedicated Transport",
+      "points": 85,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "transportCapacity": 20,
+      "stats": {
+        "Tyrannocyte": {
+          "M": "8\"",
+          "WS": 2,
+          "BS": 2,
+          "S": 5,
+          "T": 6,
+          "W": 6,
+          "A": 1,
+          "I": 3,
+          "Ld": 5,
+          "Sv": "4+",
+          "Capacity": 20
+        }
+      },
+      "defaultWargear": [
+        "5 Deathspitters",
+        "Hardened Carapace",
+        "Close combat weapons"
+      ],
+      "specialRules": [
+        "Deep Strike",
+        "Transport",
+        "Hammer of Wrath (1)",
+        "Regeneration",
+        "Move Through Cover",
+        "Firing Protocols (5)",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-tyranno-venom",
+          "name": "Exchange 5 Deathspitters for 5 Venom Cannons",
+          "cost": 50,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tyranno-stranglers",
+          "name": "Exchange 5 Deathspitters for 5 Barbed Stranglers",
+          "cost": 35,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Assault",
+        "Fly",
+        "Hive Fleet",
+        "Tyrannocyte",
+        "Transport",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-harpy-brood",
+      "name": "Harpy Brood",
+      "role": "Flyer",
+      "points": 125,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "maxModelsCount": 3,
+      "perModelCost": 74,
+      "stats": {
+        "Harpy Brood": {
+          "M": "12\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 6,
+          "W": 4,
+          "A": 3,
+          "I": 4,
+          "Ld": 5,
+          "Sv": "4+"
+        }
+      },
+      "defaultWargear": [
+        "2 Stranglethorn Cannons",
+        "Stinger Salvo",
+        "Scything Wings",
+        "Hardened Carapace",
+        "Wings"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Brood Cluster",
+        "Deep Strike",
+        "Hammer of Wrath (1)",
+        "Fly",
+        "Regeneration",
+        "Move Through Cover",
+        "Firing Protocols (2)",
+        "Relentless",
+        "Sonic Screech",
+        "Spore Mine Cysts"
+      ],
+      "options": [
+        {
+          "id": "opt-harpy-add-models",
+          "name": "Include additional Harpy models",
+          "cost": 74,
+          "type": "add_model",
+          "maxCount": 2
+        },
+        {
+          "id": "opt-harpy-venom",
+          "name": "Exchange 2 Stranglethorn Cannons for 2 Heavy Venom Cannons",
+          "cost": 20,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Harpy",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Harpy",
+          "count": 1,
+          "maxCount": 3,
+          "canAddMore": true,
+          "wargear": [
+            "2 Stranglethorn Cannons",
+            "Stinger Salvo",
+            "Scything Wings",
+            "Hardened Carapace",
+            "Wings"
+          ],
+          "statsKey": "Harpy Brood"
+        }
+      ]
+    },
+    {
+      "id": "unit-hive-crone-brood",
+      "name": "Hive Crone Brood",
+      "role": "Flyer",
+      "points": 100,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "maxModelsCount": 3,
+      "perModelCost": 74,
+      "stats": {
+        "Hive Crone Brood": {
+          "M": "12\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 6,
+          "W": 4,
+          "A": 3,
+          "I": 4,
+          "Ld": 5,
+          "Sv": "4+"
+        }
+      },
+      "defaultWargear": [
+        "Scything Wings",
+        "Stinger Salvo",
+        "Tentaclids",
+        "Drool Cannon",
+        "Wicked Spur",
+        "Hardened Carapace",
+        "Wings"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Brood Cluster",
+        "Deep Strike",
+        "Hammer of Wrath (1)",
+        "Fly",
+        "Regeneration",
+        "Move Through Cover",
+        "Firing Protocols (2)",
+        "Relentless"
+      ],
+      "options": [
+        {
+          "id": "opt-crone-add-models",
+          "name": "Include additional Hive Crone models",
+          "cost": 74,
+          "type": "add_model",
+          "maxCount": 2
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Hive Crone",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Hive Crone",
+          "count": 1,
+          "maxCount": 3,
+          "canAddMore": true,
+          "wargear": [
+            "Scything Wings",
+            "Stinger Salvo",
+            "Tentaclids",
+            "Drool Cannon",
+            "Wicked Spur",
+            "Hardened Carapace",
+            "Wings"
+          ],
+          "statsKey": "Hive Crone Brood"
+        }
+      ]
+    },
+    {
+      "id": "unit-gargoyles",
+      "name": "Gargoyle Brood",
+      "role": "Fast Attack",
+      "points": 100,
+      "unitType": "Infantry",
+      "modelsCount": 10,
+      "maxModelsCount": 30,
+      "perModelCost": 10,
+      "stats": {
+        "Gargoyle": {
+          "M": "12\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 1,
+          "I": 4,
+          "Ld": 6,
+          "Sv": "6+"
+        }
+      },
+      "defaultWargear": [
+        "Fleshborer",
+        "Blinding Venom",
+        "Close Combat Weapon",
+        "Chitin",
+        "Wings"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Deep Strike",
+        "Hammer of Wrath (1)",
+        "Fly",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-garg-add-models",
+          "name": "Include additional Gargoyle models",
+          "cost": 10,
+          "type": "add_model",
+          "maxCount": 20
+        },
+        {
+          "id": "opt-garg-scorch",
+          "name": "Take Scorch Bugs (2pts per model)",
+          "cost": 2,
+          "type": "purchase_wargear",
+          "isPerModelCost": true,
+          "quotaGroup": "garg_biomunition",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-garg-desiccator",
+          "name": "Take Desiccator Larva (1pt per model)",
+          "cost": 1,
+          "type": "purchase_wargear",
+          "isPerModelCost": true,
+          "quotaGroup": "garg_biomunition",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-garg-electroshock",
+          "name": "Take ElectroShock Grubs (2pts per model)",
+          "cost": 2,
+          "type": "purchase_wargear",
+          "isPerModelCost": true,
+          "quotaGroup": "garg_biomunition",
+          "quotaMax": 1,
+          "maxCount": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Hive Fleet",
+        "Gargoyles",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Gargoyle",
+          "count": 10,
+          "maxCount": 30,
+          "canAddMore": true,
+          "wargear": [
+            "Fleshborer",
+            "Blinding Venom",
+            "Close Combat Weapon",
+            "Chitin",
+            "Wings"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-spore-mines",
+      "name": "Spore Mines",
+      "role": "Fast Attack",
+      "points": 10,
+      "unitType": "Infantry",
+      "modelsCount": 3,
+      "maxModelsCount": 20,
+      "perModelCost": 3,
+      "stats": {
+        "Spore Mines": {
+          "M": "3\"",
+          "WS": 0,
+          "BS": 0,
+          "S": 1,
+          "T": 1,
+          "W": 1,
+          "A": 0,
+          "I": 10,
+          "Ld": 10,
+          "Sv": "-"
+        }
+      },
+      "defaultWargear": [
+        "Living Explosive"
+      ],
+      "specialRules": [
+        "Deep Strike",
+        "Living Ammunition",
+        "Slow & Purposeful",
+        "Fly",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-spore-add-models",
+          "name": "Include additional Spore Mine models",
+          "cost": 3,
+          "type": "add_model",
+          "maxCount": 17
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Hive Fleet",
+        "Spore mine",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Spore Mine",
+          "count": 3,
+          "maxCount": 20,
+          "canAddMore": true,
+          "wargear": [
+            "Living Explosive"
+          ],
+          "statsKey": "Spore Mines"
+        }
+      ]
+    },
+    {
+      "id": "unit-mucolid-spores",
+      "name": "Mucolid Spores",
+      "role": "Fast Attack",
+      "points": 10,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "maxModelsCount": 18,
+      "perModelCost": 6,
+      "stats": {
+        "Mucolid Spores": {
+          "M": "3\"",
+          "WS": 0,
+          "BS": 0,
+          "S": 1,
+          "T": 3,
+          "W": 2,
+          "A": 0,
+          "I": 10,
+          "Ld": 10,
+          "Sv": "6+"
+        }
+      },
+      "defaultWargear": [
+        "Living Explosive",
+        "Chitin"
+      ],
+      "specialRules": [
+        "Deep Strike",
+        "Living Ammunition",
+        "Slow & Purposeful",
+        "Fly",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-mucolid-add-models",
+          "name": "Include additional Mucolid Spore models",
+          "cost": 6,
+          "type": "add_model",
+          "maxCount": 17
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Hive Fleet",
+        "Mucolid Spore",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Mucolid Spore",
+          "count": 1,
+          "maxCount": 18,
+          "canAddMore": true,
+          "wargear": [
+            "Living Explosive",
+            "Chitin"
+          ],
+          "statsKey": "Mucolid Spores"
+        }
+      ]
+    },
+    {
+      "id": "unit-trygon",
+      "name": "Trygon",
+      "role": "Fast Attack",
+      "points": 95,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "maxModelsCount": 3,
+      "perModelCost": 85,
+      "stats": {
+        "Trygon": {
+          "M": "8\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 7,
+          "W": 4,
+          "A": 3,
+          "I": 4,
+          "Ld": 5,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "3 Monstrous Scything Talons",
+        "Toxin Spike",
+        "Bio Electric Pulse",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Brood Cluster",
+        "Hammer of Wrath (1)",
+        "Regeneration",
+        "Move Through Cover",
+        "Deep Strike"
+      ],
+      "options": [
+        {
+          "id": "opt-trygon-prime",
+          "name": "Upgrade one Trygon to Trygon Prime (Synapse, 5+ Invulnerable)",
+          "cost": 20,
+          "type": "upgrade_character",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-trygon-add-models",
+          "name": "Include additional Trygon models",
+          "cost": 85,
+          "type": "add_model",
+          "maxCount": 2
+        },
+        {
+          "id": "opt-trygon-rattle",
+          "name": "Exchange Toxic Spike for Bio Static Rattle",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-trygon-prehensile",
+          "name": "Exchange Toxic Spike for Prehensile Tail",
+          "cost": 0,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Hive Fleet",
+        "Trygon",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Trygon",
+          "count": 1,
+          "maxCount": 3,
+          "isLeader": false,
+          "canAddMore": true,
+          "wargear": [
+            "3 Monstrous Scything Talons",
+            "Toxin Spike",
+            "Bio Electric Pulse",
+            "Bonded Exoskeleton"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-mawloc",
+      "name": "Mawloc",
+      "role": "Fast Attack",
+      "points": 110,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Mawloc": {
+          "M": "8\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 7,
+          "W": 4,
+          "A": 3,
+          "I": 4,
+          "Ld": 5,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "3 Monstrous Scything Talons",
+        "Prehensile tail",
+        "Distensible Jaw",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hammer of Wrath (1)",
+        "Regeneration",
+        "Move Through Cover",
+        "Deep Strike",
+        "Terror from the Deep",
+        "Tunnelling Horror"
+      ],
+      "options": [
+        {
+          "id": "opt-mawloc-rattle",
+          "name": "Exchange Prehensile Tail for Bio Static Rattle",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-mawloc-spike",
+          "name": "Exchange Prehensile Tail for Toxic Spike",
+          "cost": 5,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Hive Fleet",
+        "Mawloc",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-dimachaeron",
+      "name": "Dimachaeron",
+      "role": "Fast Attack",
+      "points": 130,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Dimachaeron": {
+          "M": "8\"",
+          "WS": 4,
+          "BS": 3,
+          "S": 6,
+          "T": 7,
+          "W": 5,
+          "A": 3,
+          "I": 4,
+          "Ld": 7,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Grasping Talons",
+        "Monstrous Rending Claws",
+        "Prehensile tail",
+        "Bonded Exoskeleton",
+        "Spine Maw"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hammer of Wrath (1)",
+        "Regeneration",
+        "Fleet",
+        "Sprint (1)",
+        "Scout",
+        "Move Through Cover",
+        "Preferred Enemy (Characters)"
+      ],
+      "options": [],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Dimachaeron",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-carnifex-brood",
+      "name": "Carnifex Brood",
+      "role": "Heavy Support",
+      "points": 100,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "maxModelsCount": 3,
+      "perModelCost": 100,
+      "stats": {
+        "Carnifex": {
+          "M": "8\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 7,
+          "W": 4,
+          "A": 3,
+          "I": 4,
+          "Ld": 5,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "2 Monstrous Scything Talons",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Brood Cluster",
+        "Hammer of Wrath (1)",
+        "Regeneration",
+        "Move Through Cover"
+      ],
+      "options": [
+        {
+          "id": "opt-carn-add-models",
+          "name": "Include additional Carnifex models",
+          "cost": 100,
+          "type": "add_model",
+          "maxCount": 2
+        },
+        {
+          "id": "opt-carn-thresher",
+          "name": "Take Thresher Scythe",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "maxCount": 3,
+          "quotaGroup": "carn_tail_biomorph",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-carn-bonemace",
+          "name": "Take Bone Mace",
+          "cost": 10,
+          "type": "purchase_wargear",
+          "maxCount": 3,
+          "quotaGroup": "carn_tail_biomorph",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-carn-crushing",
+          "name": "Exchange one Monstrous Scything Talons for Monstrous Crushing Claws",
+          "cost": 20,
+          "type": "exchange_weapon",
+          "maxCount": 3,
+          "quotaGroup": "carn_talon_swaps",
+          "quotaPerModels": 1,
+          "quotaAllowance": 2
+        },
+        {
+          "id": "opt-carn-wrecker",
+          "name": "Exchange both Monstrous Scything Talons for Wrecker Claws & Bio Flail",
+          "cost": 35,
+          "type": "exchange_weapon",
+          "maxCount": 3,
+          "quotaGroup": "carn_talon_swaps",
+          "quotaPerModels": 1,
+          "quotaAllowance": 2
+        },
+        {
+          "id": "opt-carn-deathspitters",
+          "name": "Exchange any Monstrous Scything Talons for 2 Deathspitters with Slimer Maggots",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "maxCount": 6,
+          "quotaGroup": "carn_talon_swaps",
+          "quotaPerModels": 1,
+          "quotaAllowance": 2
+        },
+        {
+          "id": "opt-carn-devourers",
+          "name": "Exchange any Monstrous Scything Talons for 2 Devourers with Brain leech Worms",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "maxCount": 6,
+          "quotaGroup": "carn_talon_swaps",
+          "quotaPerModels": 1,
+          "quotaAllowance": 2
+        },
+        {
+          "id": "opt-carn-stranglethorn",
+          "name": "Exchange any Monstrous Scything Talons for Stranglethorn Cannon",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "maxCount": 3,
+          "quotaGroup": "carn_talon_swaps",
+          "quotaPerModels": 1,
+          "quotaAllowance": 2
+        },
+        {
+          "id": "opt-carn-heavy-venom",
+          "name": "Exchange any Monstrous Scything Talons for Heavy Venom Cannon",
+          "cost": 20,
+          "type": "exchange_weapon",
+          "maxCount": 3,
+          "quotaGroup": "carn_talon_swaps",
+          "quotaPerModels": 1,
+          "quotaAllowance": 2
+        },
+        {
+          "id": "opt-carn-spine-banks",
+          "name": "Take Spine Banks",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "maxCount": 3,
+          "quotaGroup": "carn_carapace_biomorph",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-carn-spore-cysts",
+          "name": "Take Spore Cysts",
+          "cost": 10,
+          "type": "purchase_wargear",
+          "maxCount": 3,
+          "quotaGroup": "carn_carapace_biomorph",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-carn-senses",
+          "name": "Take Enhanced Senses (10pts per model)",
+          "cost": 10,
+          "type": "purchase_wargear",
+          "maxCount": 3,
+          "quotaGroup": "carn_head_biomorph",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-carn-acid-maw",
+          "name": "Take Acid Maw",
+          "cost": 10,
+          "type": "purchase_wargear",
+          "maxCount": 3,
+          "quotaGroup": "carn_head_biomorph",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-carn-bio-plasma",
+          "name": "Take Bio Plasma",
+          "cost": 10,
+          "type": "purchase_wargear",
+          "maxCount": 3,
+          "quotaGroup": "carn_head_biomorph",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-carn-tusks",
+          "name": "Take Tusks (5pts per model)",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "maxCount": 3,
+          "quotaGroup": "carn_head_biomorph",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Carnifex",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Carnifex",
+          "count": 1,
+          "maxCount": 3,
+          "canAddMore": true,
+          "wargear": [
+            "2 Monstrous Scything Talons",
+            "Bonded Exoskeleton"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-exocrine",
+      "name": "Exocrine",
+      "role": "Heavy Support",
+      "points": 115,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Exocrine": {
+          "M": "8\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 7,
+          "W": 5,
+          "A": 3,
+          "I": 4,
+          "Ld": 5,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Powerful Limbs",
+        "Bio-Plasmic Cannon",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hammer of Wrath (1)",
+        "Regeneration",
+        "Move Through Cover",
+        "Slow & Purposeful",
+        "Symbiotic Targeting"
+      ],
+      "options": [],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Exocrine",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-toxicrene",
+      "name": "Toxicrene",
+      "role": "Heavy Support",
+      "points": 90,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Toxicrene": {
+          "M": "8\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 7,
+          "W": 5,
+          "A": 3,
+          "I": 4,
+          "Ld": 5,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Choking Spores",
+        "Toxic Lashes",
+        "Powerful Limbs",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hammer of Wrath (1)",
+        "Regeneration",
+        "Move Through Cover",
+        "Shrouding Spores",
+        "Hyper Toxic Miasma"
+      ],
+      "options": [],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Toxicrene",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-maleceptor",
+      "name": "Maleceptor",
+      "role": "Heavy Support",
+      "points": 120,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Maleceptor": {
+          "M": "8\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 7,
+          "W": 5,
+          "A": 3,
+          "I": 4,
+          "Ld": 7,
+          "Sv": "3+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Monstrous Scything Talons",
+        "Powerful Limbs",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hammer of Wrath (1)",
+        "Regeneration",
+        "Move Through Cover",
+        "Psyker (1)",
+        "Psychic Barrier"
+      ],
+      "options": [
+        {
+          "id": "opt-pwr-unit-maleceptor-dominion",
+          "name": "Psychic Power: Dominion",
+          "cost": 0,
+          "type": "psychic_power",
+          "description": "When this power is cast, all Tyranids on the battlefield count as being in Synapse until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-maleceptor-catalyst",
+          "name": "Psychic Power: Catalyst",
+          "cost": 25,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 24\"; it gains Feel No Pain (5+) until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-maleceptor-paroxysm",
+          "name": "Psychic Power: Paroxysm",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit halves its Initiative (I) characteristic until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-maleceptor-psychic-scream",
+          "name": "Psychic Power: Psychic Scream",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Each enemy unit within 12\" of the Psyker takes D6 Strength User, AP5 Pinning automatic hits.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-maleceptor-the-horror",
+          "name": "Psychic Power: The Horror",
+          "cost": 5,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit immediately makes a Pinning Test with -2 to its Leadership (LD).",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-maleceptor-onslaught",
+          "name": "Psychic Power: Onslaught",
+          "cost": 10,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 12\"; it may Advance in Movement and Shoot in Shooting with -1 to hit rolls.",
+          "maxCount": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Maleceptor",
+        "Psyker",
+        "Synapse",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-haruspex",
+      "name": "Haruspex",
+      "role": "Heavy Support",
+      "points": 125,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Haruspex": {
+          "M": "8\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 7,
+          "W": 5,
+          "A": 3,
+          "I": 4,
+          "Ld": 5,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Grasping Tongue",
+        "Ravenous Maw",
+        "Shovelling Claws",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hammer of Wrath (1)",
+        "Regeneration",
+        "Move Through Cover"
+      ],
+      "options": [],
+      "keywords": [
+        "Tyranids",
+        "Feeder",
+        "Hive Fleet",
+        "Haruspex",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-tyrannofex",
+      "name": "Tyrannofex",
+      "role": "Heavy Support",
+      "points": 115,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Tyrannofex": {
+          "M": "8\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 7,
+          "T": 8,
+          "W": 6,
+          "A": 3,
+          "I": 4,
+          "Ld": 5,
+          "Sv": "2+"
+        }
+      },
+      "defaultWargear": [
+        "Powerful Limbs",
+        "Stinger Salvo",
+        "Acid Spray",
+        "Armoured Shell"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hammer of Wrath (1)",
+        "Regeneration",
+        "Move Through Cover",
+        "Relentless"
+      ],
+      "options": [
+        {
+          "id": "opt-tfex-scorch",
+          "name": "Take Scorch Bugs",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-tfex-desiccator",
+          "name": "Take Desiccator Larva",
+          "cost": 5,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-tfex-electroshock",
+          "name": "Take ElectroShock Grubs",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-tfex-fleshborer-hive",
+          "name": "Exchange Acid Spray for Fleshborer Hive",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tfex-rupture-cannon",
+          "name": "Exchange Acid Spray for Rupture Cannon",
+          "cost": 25,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Tyrannofex",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-norn-emissary",
+      "name": "Norn Emissary",
+      "role": "Lord of War",
+      "points": 235,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "limitPerDetachment": 1,
+      "stats": {
+        "Norn Emissary": {
+          "M": "8\"",
+          "WS": 6,
+          "BS": 6,
+          "S": 7,
+          "T": 7,
+          "W": 6,
+          "A": 6,
+          "I": 6,
+          "Ld": 8,
+          "Sv": "3+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Monstrous Rending Claws",
+        "Monstrous Scything Talons",
+        "Prehensile Tail",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Psychic Barrier",
+        "Psyker (2)",
+        "Will of the Hive Mind",
+        "Singular Purpose",
+        "Hammer of Wrath (1)",
+        "Regeneration",
+        "Move through Cover",
+        "Limit: 1 Per Detachment"
+      ],
+      "options": [
+        {
+          "id": "opt-pwr-unit-norn-emissary-dominion",
+          "name": "Psychic Power: Dominion",
+          "cost": 0,
+          "type": "psychic_power",
+          "description": "When this power is cast, all Tyranids on the battlefield count as being in Synapse until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-norn-emissary-catalyst",
+          "name": "Psychic Power: Catalyst",
+          "cost": 25,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 24\"; it gains Feel No Pain (5+) until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-norn-emissary-paroxysm",
+          "name": "Psychic Power: Paroxysm",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit halves its Initiative (I) characteristic until the start of your next Shooting Phase.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-norn-emissary-psychic-scream",
+          "name": "Psychic Power: Psychic Scream",
+          "cost": 15,
+          "type": "psychic_power",
+          "description": "Each enemy unit within 12\" of the Psyker takes D6 Strength User, AP5 Pinning automatic hits.",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-norn-emissary-the-horror",
+          "name": "Psychic Power: The Horror",
+          "cost": 5,
+          "type": "psychic_power",
+          "description": "Select 1 enemy unit within 18\"; that unit immediately makes a Pinning Test with -2 to its Leadership (LD).",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-pwr-unit-norn-emissary-onslaught",
+          "name": "Psychic Power: Onslaught",
+          "cost": 10,
+          "type": "psychic_power",
+          "description": "Select 1 friendly unit within 12\"; it may Advance in Movement and Shoot in Shooting with -1 to hit rolls.",
+          "maxCount": 1
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Command",
+        "Hive Fleet",
+        "Norn Emissary",
+        "Synapse",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-norn-assimilator",
+      "name": "Norn Assimilator",
+      "role": "Lord of War",
+      "points": 245,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "limitPerDetachment": 1,
+      "stats": {
+        "Norn Assimilator": {
+          "M": "8\"",
+          "WS": 6,
+          "BS": 6,
+          "S": 7,
+          "T": 7,
+          "W": 6,
+          "A": 6,
+          "I": 6,
+          "Ld": 8,
+          "Sv": "3+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Toxinjector Harpoons",
+        "Monstrous Scything Talons",
+        "Flesh Hooks",
+        "Prehensile Tail",
+        "Bonded Exoskeleton"
+      ],
+      "specialRules": [
+        "Synapse",
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Psychic Barrier",
+        "Fleet",
+        "Relentless",
+        "Sudden Strike",
+        "Will of the Hive Mind",
+        "Singular Purpose",
+        "Hammer of Wrath (1)",
+        "Regeneration",
+        "Move through Cover",
+        "Prey Grasp",
+        "Limit: 1 Per Detachment"
+      ],
+      "options": [],
+      "keywords": [
+        "Tyranids",
+        "Command",
+        "Hive Fleet",
+        "Norn Assimilator",
+        "Synapse",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-hierodule",
+      "name": "Hierodule Brood",
+      "role": "Lord of War",
+      "points": 180,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "maxModelsCount": 3,
+      "perModelCost": 180,
+      "stats": {
+        "Hierodule": {
+          "M": "8\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 8,
+          "T": 8,
+          "W": 6,
+          "A": 3,
+          "I": 4,
+          "Ld": 6,
+          "Sv": "2+"
+        }
+      },
+      "defaultWargear": [
+        "Bio Cannon",
+        "Hierodule Scything Talons",
+        "Armoured Shell"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Brood Cluster",
+        "Hammer of Wrath (3)",
+        "Regeneration",
+        "Move through Cover"
+      ],
+      "options": [
+        {
+          "id": "opt-hier-add-models",
+          "name": "Include additional Hierodule models",
+          "cost": 180,
+          "type": "add_model",
+          "maxCount": 2
+        },
+        {
+          "id": "opt-hier-bio-acid",
+          "name": "Exchange Bio-Cannon for Bio-Acid Spray",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "maxCount": 3
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Hierodule",
+        "M41"
+      ],
+      "modelLayouts": [
+        {
+          "name": "Hierodule",
+          "count": 1,
+          "maxCount": 3,
+          "isLeader": false,
+          "canAddMore": true,
+          "wargear": [
+            "Bio Cannon",
+            "Hierodule Scything Talons",
+            "Armoured Shell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-hierophant",
+      "name": "Hierophant Bio-Titan",
+      "role": "Lord of War",
+      "points": 400,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Hierophant Bio-Titan": {
+          "M": "8\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 9,
+          "T": 9,
+          "W": 12,
+          "A": 3,
+          "I": 4,
+          "Ld": 6,
+          "Sv": "2+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "2 Bio Cannons",
+        "Monstrous Scything Talons",
+        "Acid Spray",
+        "Armoured Shell",
+        "Impaling Tendrils"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hammer of Wrath (3)",
+        "Regeneration",
+        "Move through Cover",
+        "Feel no Pain (6+)",
+        "Relentless",
+        "Firing Protocols (2)",
+        "Shrouding Spores",
+        "Psychic Barrier",
+        "Hyper Toxic Miasma",
+        "Titanic Strides",
+        "Soft underbelly",
+        "Gargantuan"
+      ],
+      "options": [],
+      "keywords": [
+        "Tyranids",
+        "Assault",
+        "Hive Fleet",
+        "Hierophant Bio-Titan",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-harridan",
+      "name": "Harridan Bio Titan",
+      "role": "Lord of War",
+      "points": 335,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "transportCapacity": 20,
+      "stats": {
+        "Harridan": {
+          "M": "12\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 9,
+          "T": 9,
+          "W": 12,
+          "A": 3,
+          "I": 4,
+          "Ld": 6,
+          "Sv": "3+",
+          "Capacity": 20
+        }
+      },
+      "defaultWargear": [
+        "2 Bio Cannons",
+        "Monstrous Scything Talons",
+        "Bonded Exoskeleton",
+        "Wings"
+      ],
+      "specialRules": [
+        "The Swarm Descends",
+        "Adaptive Physiology",
+        "Hammer of Wrath (3)",
+        "Fly",
+        "Deep Strike",
+        "Regeneration",
+        "Move through Cover",
+        "Feel no Pain (6+)",
+        "Relentless",
+        "Firing Protocols (2)",
+        "Transport",
+        "Circling Span",
+        "Gargantuan"
+      ],
+      "options": [],
+      "keywords": [
+        "Tyranids",
+        "Vanguard",
+        "Assault",
+        "Hive Fleet",
+        "Harridan",
+        "Transport",
+        "M41"
+      ]
+    },
+    {
+      "id": "unit-sporocyst",
+      "name": "Sporocyst",
+      "role": "Fortification",
+      "points": 85,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Sporocyst": {
+          "M": "0\"",
+          "WS": 2,
+          "BS": 2,
+          "S": 5,
+          "T": 6,
+          "W": 6,
+          "A": 3,
+          "I": 1,
+          "Ld": 5,
+          "Sv": "4+"
+        }
+      },
+      "defaultWargear": [
+        "5 Deathspitters",
+        "1 Spore Mine Launcher",
+        "Hardened Carapace",
+        "Close combat weapons"
+      ],
+      "specialRules": [
+        "Synapse",
+        "Adaptive Physiology",
+        "Burrowed Bio form",
+        "Firing Protocols (5)",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-sporo-venom",
+          "name": "Exchange 5 Deathspitters for 5 Venom Cannons",
+          "cost": 55,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-sporo-stranglers",
+          "name": "Exchange 5 Deathspitters for 5 Barbed Stranglers",
+          "cost": 35,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Tyranids",
+        "Feeder",
+        "Hive Fleet",
+        "Sporocyst",
+        "Synapse",
+        "M41"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3565 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 14857
+>>
+stream
+0.5670000000000001 w
+0 G
+0.06 0.09 0.16 rg
+39.6850393700787407 796.5356692913385359 515.9055118110236435 -56.6929133858267775 re
+f
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0.973 0.98 0.988 rg
+51.0236220472441033 772.4411811023621794 Td
+(THE LONG WAR — BATTLE FLOW & RULES REFERENCE) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0.58 0.639 0.722 rg
+51.0236220472441033 754.0159842519684616 Td
+(Complete Turn Sequence, Phase Rules, Attack Sequences & Dice Cogitator Tables) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.059 0.09 0.165 rg
+39.6850393700787407 722.8348818897637784 Td
+(1. PRE-BATTLE SETUP SEQUENCE \(STEPS 1 – 8\)) Tj
+ET
+BT
+/F3 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+39.6850393700787407 711.4962992125983874 Td
+(Mandatory steps executed prior to Battle Round 1) Tj
+ET
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 700.1577165354329964 90.708661417322844 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 688.3577165354330418 Td
+(Step) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+130.393700787401599 700.1577165354329964 425.2012598425196188 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+135.3937007874015706 688.3577165354330418 Td
+(Instructions & Rules Interactions) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 680.9577165354330646 90.708661417322844 -35.8749999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 669.5827165354330646 Td
+(Step 1) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+58.2643700787401642 660.9577165354330646 Td
+(Agree Points &) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+71.1268700787401684 652.3327165354330646 Td
+(Mission) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 680.9577165354330646 425.2012598425196188 -35.8749999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 669.5827165354330646 Td
+(Agree on Points Limit \(Incursion 1,000 pts, Strike Force 1,750 / 2,000 pts, Onslaught 2,500+ pts\). Select battleplan from Battle) Tj
+T* (Pack \(Crusade, Purge the Alien, Big Guns Never Tire, The Relic\). Note primary and secondary victory point conditions.) Tj
+T* (Confirm Force Organization detachment limits and Support Squad restrictions.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 645.0827165354330646 90.708661417322844 -44.4999999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 633.7077165354330646 Td
+(Step 2) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+60.1018700787401627 625.0827165354330646 Td
+(Terrain & Map) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 645.0827165354330646 425.2012598425196188 -44.4999999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 633.7077165354330646 Td
+(Alternate placing terrain pieces. Agree on terrain categories: Light Cover \(6+ save\), Heavy Cover \(5+ save\), Difficult Terrain) Tj
+T* (\(-2" M\), Dangerous Terrain \(D6 per model, 1 = auto-wound / immobilised\), Breachable ruins, and Impassable terrain.) Tj
+T* (Determine deployment zones \(Dawn of War 12", Hammer & Anvil 24", Vanguard Strike diagonals, or Search & Destroy) Tj
+T* (quarters\).) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 600.5827165354330646 90.708661417322844 -35.8749999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 589.2077165354330646 Td
+(Step 3) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+52.901870078740167 580.5827165354330646 Td
+(Objective Markers) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 600.5827165354330646 425.2012598425196188 -35.8749999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 589.2077165354330646 Td
+(Place Primary Objective markers per mission instructions \(at least 12" from edges and 12" apart unless noted\). Models within) Tj
+T* (3" horizontally and 5" vertically contest objectives. Units with Expendable or Swarm cannot score or contest objectives if) Tj
+T* (enemy units are within 6"!) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 564.7077165354330646 90.708661417322844 -35.8749999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 553.3327165354330646 Td
+(Step 4) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+51.8143700787401684 544.7077165354330646 Td
+(Pre-Game Abilities) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 564.7077165354330646 425.2012598425196188 -35.8749999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 553.3327165354330646 Td
+(Nominate 1 Character model from HQ or Lord of War role as Warlord. Confirm Warlord Trait \(preset or rolled\). Psykers roll or) Tj
+T* (select psychic discipline powers \(opposed by Deny the Witch within 24"\). Faction preparations: roll/assign Combat Drugs,) Tj
+T* (Canticles, or Command Protocols.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 528.8327165354330646 90.708661417322844 -35.8749999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 517.4577165354330646 Td
+(Step 5) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+53.9893700787401656 508.8327165354330646 Td
+(Declare Reserves) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 528.8327165354330646 425.2012598425196188 -35.8749999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 517.4577165354330646 Td
+(No more than 50% of army total points/units may be placed in Reserves. Declare units arriving via Deep Strike or Outflank.) Tj
+T* (Declare units embarking inside Transports or Assault Vehicles \(checking Bulky capacity limits\). Independent Characters attach) Tj
+T* (to friendly 2+ model units.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 492.9577165354331214 90.708661417322844 -35.8749999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 481.5827165354331214 Td
+(Step 6) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+58.8643700787401656 472.9577165354331214 Td
+(Deploy Armies) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 492.9577165354331214 425.2012598425196188 -35.8749999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 481.5827165354331214 Td
+(Players roll off; highest roll chooses deployment zone and begins deploying. Alternate unit-by-unit \(or whole army per) Tj
+T* (mission\). All models must maintain Unit Coherency \(2" horizontal, 6" vertical; Skirmishers 3" horizontal, 9" vertical\).) Tj
+T* (Fortifications deploy wholly within deployment zone.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 457.0827165354331214 90.708661417322844 -35.8749999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 445.7077165354331783 Td
+(Step 7) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+51.4018700787401741 437.0827165354331783 Td
+(Infiltrators & Scout) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 457.0827165354331214 425.2012598425196188 -35.8749999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 445.7077165354331783 Td
+(Alternate deploying units with Infiltrate anywhere outside enemy deployment zone \(>6" from enemy infiltrators\). Units with) Tj
+T* (Scout make a free Normal Move of up to their Movement \(M\)" before round 1 begins \(must end >3" from enemies\).) Tj
+T* (Redeployment relics \(e.g. Bones of the Seer\) resolve now.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 421.2077165354331214 90.708661417322844 -35.8749999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 409.8327165354331783 Td
+(Step 8) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+53.9518700787401571 401.2077165354331783 Td
+(First Turn & Seize) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 421.2077165354331214 425.2012598425196188 -35.8749999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 409.8327165354331783 Td
+(Make Priority Roll \(highest chooses first or second turn; or player who finished deploying first\). The player going second may) Tj
+T* (roll a D6: on an unmodified 6, they Seize the Initiative and take the first turn! Roll 2D6 for Night Fighting if applicable \(2-4) Tj
+T* (Dawn = rounds 1 & 2; Night Vision ignores 18" visibility limit\).) Tj
+ET
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.059 0.09 0.165 rg
+39.6850393700787407 365.4901968503937155 Td
+(2. BATTLE ROUND & MOVEMENT PHASE \(6.0 CORE\)) Tj
+ET
+BT
+/F3 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+39.6850393700787407 354.1516141732283813 Td
+(5 Battle Rounds total. Movement phase resolves first each turn) Tj
+ET
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 342.8130314960629903 90.708661417322844 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 331.0130314960630926 Td
+(Movement Step) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+130.393700787401599 342.8130314960629903 425.2012598425196188 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+135.3937007874015706 331.0130314960630926 Td
+(Execution & Rules Parameters) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 323.6130314960630017 90.708661417322844 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+70.7518700787401684 312.2380314960630585 Td
+(Step 1.1) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+70.4893700787401656 303.6130314960630585 Td
+(Rallying) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 323.6130314960630017 425.2012598425196188 -27.2499999999999964 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 312.2380314960630585 Td
+( F a l l i n g   b a c k   u n i t s   t e s t   2 D 6  "d   L d .   I f   p a s s e d ,   u n i t   i s   r a l l i e d   a n d   m a y   m o v e   u p   t o   I n i t i a t i v e   \( I \) "   a s   a   n o r m a l   m o v e   \( c a n n o t   e m b a r k \) .) Tj
+T* (On fail, unit falls back 2D6" directly toward nearest table edge. Units with Stubborn ignore negative Ld modifiers.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 296.3630314960630017 90.708661417322844 -53.125 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+70.7518700787401684 284.9880314960630585 Td
+(Step 1.2) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+55.6018700787401698 276.3630314960630585 Td
+(Reserves Arrival) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 296.3630314960630017 425.2012598425196188 -53.125 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 284.9880314960630585 Td
+(Battle Round 2+: Roll D6 for each reserved unit. Arrives on 3+. Units in reserve at start of Round 4 are destroyed \(unless in) Tj
+T* (Ongoing Reserves\).) Tj
+T* (• Deep Strike: Arrives >3" from enemy. Roll D6: 1-2 Mishap \(back to reserve\), 3-4 Scatter 5", 5-6 Direct Hit. Eligible to charge) Tj
+T* (on arrival!) Tj
+T* (• Outflank: Arrives wholly within M" of any board edge >6" from enemies.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 243.2380314960630301 90.708661417322844 -87.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+70.7518700787401684 231.8630314960630585 Td
+(Step 1.3) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+58.9018700787401599 223.2380314960630585 Td
+(Declare Action) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 243.2380314960630301 425.2012598425196188 -87.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 231.8630314960630585 Td
+(Pick 1 unit at a time to declare action:) Tj
+T* (• Normal Move: Move up to M". Must finish >3" from enemy units. Fly ignores terrain/models. Aircraft choose Zoom or Hover) Tj
+T* (mode.) Tj
+T* (• Advance: Move up to M + Initiative \(I\)" \(+X" for Sprint\). Cannot shoot or charge this turn \(unless Fleet\). Slow and Purposeful) Tj
+T* (units cannot advance.) Tj
+T* (• Retreat: Units within 1" of enemy retreat up to M" to >3" away. May only fire Snap Shots in shooting phase \(full BS for Fly or) Tj
+T* (Fade & Fire\).) Tj
+T* (• Remain Stationary: Models do not move. Required to fire Heavy weapons at full BS \(unless Relentless\) and Ordnance) Tj
+T* (weapons.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 155.6130314960630017 90.708661417322844 -44.4999999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+70.7518700787401684 144.2380314960630585 Td
+(Step 1.4) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+65.8393700787401599 135.6130314960630585 Td
+(Transports) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 155.6130314960630017 425.2012598425196188 -44.4999999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 144.2380314960630585 Td
+(• Disembark: Move up to M" if Transport remained stationary or moved less than half M. Models inside an Assault Vehicle can) Tj
+T* (shoot and charge after disembarking!) Tj
+T* (• Embark: Move wholly within 3" of transport. Cannot embark and disembark in same turn.) Tj
+T* (• Emergency Disembark: If transport destroyed, place models within 3"; roll D6 per model, 1 is slain.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 111.1130314960630585 90.708661417322844 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+70.7518700787401684 99.7380314960629448 Td
+(Step 1.5) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+46.4518700787401499 91.1130314960629448 Td
+(Hazards & Coherency) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 111.1130314960630585 425.2012598425196188 -27.2499999999999964 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 99.7380314960629448 Td
+(Difficult Terrain: -2" M \(unless Move through Cover\). Dangerous Terrain: roll D6 per model, 1 = 1 auto-wound with no saves) Tj
+T* (\(vehicles become Immobilised\). All units must finish in Unit Coherency \(2" horizontal, 6" vertical; Skirmishers 3"/9"\).) Tj
+ET
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.51 0.549 0.588 rg
+39.6850393700787407 19.8427559055116944 Td
+(The Long War — Battle Flow & Rules Reference) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.51 0.549 0.588 rg
+513.5905511811024553 19.8427559055116944 Td
+(Page 1 of 4) Tj
+ET
+0.82 0.84 0.86 RG
+0.5669291338582678 w
+39.6850393700787407 31.181338582677057 m
+555.5905511811024553 31.181338582677057 l
+S
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 17789
+>>
+stream
+0.5670000000000001 w
+0. G
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.059 0.09 0.165 rg
+39.6850393700787407 796.5356692913385359 Td
+(3. SHOOTING PHASE \(8.0 CORE\)) Tj
+ET
+BT
+/F3 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+39.6850393700787407 785.1970866141732586 Td
+(Active player fires ranged weapons unit-by-unit) Tj
+ET
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 773.8585039370078675 90.708661417322844 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 762.0585039370077993 Td
+(Shooting Step) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+130.393700787401599 773.8585039370078675 425.2012598425196188 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+135.3937007874015706 762.0585039370077993 Td
+(Detailed Sequence) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 754.6585039370079357 90.708661417322844 -44.4999999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 743.2835039370078221 Td
+(Step 1) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+55.151870078740167 734.6585039370078221 Td
+(Unit & Reactions) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 754.6585039370079357 425.2012598425196188 -44.4999999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 743.2835039370078221 Td
+(Select unit that did not Advance, Retreat, or Fall Back. Target unit may declare defensive reactions:) Tj
+T* (• Overwatch: Forfeit shooting now to fire Snap Shots \(BS 1\) when charged.) Tj
+T* (• Smoke: Vehicle/unit gains 4+ Cover save until next movement phase.) Tj
+T* (• Go to Ground: Infantry gains +1 Cover save \(max 4+\) but becomes Pinned.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 710.1585039370078221 90.708661417322844 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 698.7835039370079357 Td
+(Step 2) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+52.5643700787401613 690.1585039370079357 Td
+(Range & Weapons) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 710.1585039370078221 425.2012598425196188 -27.2499999999999964 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 698.7835039370079357 Td
+(Measure base-to-base from firing model to closest visible target. 1 weapon per model unless Firing Protocols \(X\). Heavy) Tj
+T* ( w e a p o n s   f i r e   S n a p   S h o t s   i f   m o v e d   \( u n l e s s   R e l e n t l e s s \) .   P s y k e r s   c a s t   o n   2 D 6  "d   L d .) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 682.9085039370078221 90.708661417322844 -35.8749999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 671.5335039370079357 Td
+(Step 3) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+66.0268700787401599 662.9085039370079357 Td
+(To Hit \(BS\)) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 682.9085039370078221 425.2012598425196188 -35.8749999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 671.5335039370079357 Td
+(Roll D6 vs Ballistic Skill: BS1: 6+, BS2: 5+, BS3: 4+, BS4: 3+, BS5: 2+, BS6+: 2+ re-rolling 1s. Snap Shots resolve at BS 1.) Tj
+T* (Aircraft only hit on unmodified 6s \(unless Skyfire\). Master-Crafted re-rolls 1 hit; Linked re-rolls all failed hits; Gets Hot inflicts) Tj
+T* (wound on 1; Spray auto-hits \(max 5 hits; max 10 if Linked\); Blast scatters on miss.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 647.0335039370078221 90.708661417322844 -61.7499999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 635.6585039370079357 Td
+(Step 4) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+47.2393700787401585 627.0335039370079357 Td
+(To Wound / Penetrate) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 647.0335039370078221 425.2012598425196188 -61.7499999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 635.6585039370079357 Td
+( C o m p a r e   W e a p o n   S t r e n g t h   v s   T a r g e t   T o u g h n e s s   \( S   v s   T \) :   S"e T + 2 :   2 + ,   S = T + 1 :   3 + ,   S = T :   4 + ,   S = T - 1 :   5 + ,   S"d T - 2 :   6 + .   U n m o d i f i e d) Tj
+T* (1 fails, 6 wounds.) Tj
+T* ( •   V e h i c l e   P e n e t r a t i o n :   D 6   +   S t r e n g t h   v s   F r o n t ,   S i d e ,   o r   R e a r   A r m o u r   V a l u e   \( A V \) .   I f  "e   A V ,   s c o r e s   P e n e t r a t i n g   h i t   a n d   r o l l s   o n) Tj
+T* (Vehicle Damage Chart.) Tj
+T* (• Modifiers: Poison wounds on X+; Shred re-rolls failed wounds; Rending X+ resolves at AP2 & +1 Str vs AV; Melta +2 Str at) Tj
+T* (half range; Lance treats AV > 12 as 12; Armourbane rolls 2D6 + S vs AV; Haywire auto-penetrates on X+.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 585.2835039370078221 90.708661417322844 -35.8749999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 573.9085039370079357 Td
+(Step 5) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+45.8893700787401571 565.2835039370079357 Td
+(Saves & Instant Death) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 585.2835039370078221 425.2012598425196188 -35.8749999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 573.9085039370079357 Td
+( T a r g e t   t a k e s   A r m o u r ,   I n v u l n e r a b l e ,   o r   C o v e r   s a v e .   I f   w e a p o n   A P  "d   T a r g e t   S a v e ,   A r m o u r   s a v e   i s   d e n i e d !   I g n o r e s   C o v e r   d e n i e s) Tj
+T* ( C o v e r   s a v e s ;   B a n e   d e n i e s   I n v u l n e r a b l e   s a v e s .   I f   S t r e n g t h  "e   2 x   T o u g h n e s s   o r   c a u s e d   b y   M u r d e r o u s   S t r i k e ,   t a r g e t   s u f f e r s) Tj
+T* (Instant Death \(all remaining wounds lost\). Survived wounds may roll Feel No Pain \(X+\).) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 549.4085039370079357 90.708661417322844 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 538.0335039370079357 Td
+(Step 6) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+56.5768700787401571 529.4085039370079357 Td
+(Panic & Pinning) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 549.4085039370079357 425.2012598425196188 -27.2499999999999964 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 538.0335039370079357 Td
+( I f   2 5 %   o r   m o r e   o f   r e m a i n i n g   m o d e l s   a r e   s l a i n ,   u n i t   m u s t   p a s s   a   P a n i c   t e s t   \( 2 D 6  "d   L d \)   o r   F a l l   B a c k   2 D 6 "   t o w a r d   b o a r d   e d g e .) Tj
+T* (Weapons with Pinning force a Pinning test \(half M, -1 to hit, no reactions\). Stubborn units ignore negative Ld penalties.) Tj
+ET
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.059 0.09 0.165 rg
+39.6850393700787407 502.3159842519685299 Td
+(4. CHARGE PHASE \(11.0 CORE\)) Tj
+ET
+BT
+/F3 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+39.6850393700787407 490.9774015748031957 Td
+(Active player declares and resolves charges) Tj
+ET
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 479.6388188976378615 90.708661417322844 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 467.8388188976377933 Td
+(Charge Step) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+130.393700787401599 479.6388188976378615 425.2012598425196188 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+135.3937007874015706 467.8388188976377933 Td
+(Rules Parameters) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 460.438818897637816 90.708661417322844 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+70.7518700787401684 449.0638188976378729 Td
+(Step 3.1) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+68.3893700787401571 440.4388188976378729 Td
+(Eligibility) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 460.438818897637816 425.2012598425196188 -27.2499999999999964 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 449.0638188976378729 Td
+(Unit did NOT Advance \(unless Fleet\), did NOT Retreat, did NOT Fall Back, and did not fire Heavy or Rapid Fire weapons) Tj
+T* (\(unless Relentless\). Units with Assault weapons, Pistols, or Grenades can freely charge after shooting.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 433.188818897637816 90.708661417322844 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+70.7518700787401684 421.8138188976378729 Td
+(Step 3.2) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+59.8018700787401656 413.1888188976378729 Td
+(Declare Target) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 433.188818897637816 425.2012598425196188 -27.2499999999999964 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 421.8138188976378729 Td
+(Declare 1 or more visible enemy units within 12" as charge target\(s\). Target Restriction: If the unit shot in the Shooting Phase,) Tj
+T* (it MUST declare at least one target that it shot at!) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 405.938818897637816 90.708661417322844 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+70.7518700787401684 394.5638188976378729 Td
+(Step 3.3) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+65.9518700787401571 385.9388188976378729 Td
+(Overwatch) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 405.938818897637816 425.2012598425196188 -27.2499999999999964 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 394.5638188976378729 Td
+(If target set to Overwatch, it fires Snap Shots \(BS 1, hitting on 6s; Spray max 5 hits\) before charge distance is rolled. Slain) Tj
+T* (chargers are removed immediately before rolling distance.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 378.688818897637816 90.708661417322844 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+70.7518700787401684 367.3138188976378729 Td
+(Step 3.4) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+49.2643700787401642 358.6888188976378729 Td
+(Roll Distance \(2D6"\)) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 378.688818897637816 425.2012598425196188 -27.2499999999999964 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 367.3138188976378729 Td
+(Roll 2D6". Add +X" for Sprint. Charging through Difficult Terrain suffers -2" penalty \(unless Move through Cover\).) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 351.438818897637816 90.708661417322844 -53.125 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+70.7518700787401684 340.0638188976378729 Td
+(Step 3.5) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+63.214370078740167 331.438818897637816 Td
+(Move or Fail) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 351.438818897637816 425.2012598425196188 -53.125 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 340.0638188976378729 Td
+(• Successful Charge: First model must finish within 1/2" of target. Remaining models move up to roll, maintaining coherency) Tj
+T* (and base contact. Grants +1 Attack bonus in combat!) Tj
+T* (• Disordered Charge: Charging terrain \(-2"\), multiple targets, or aircraft loses the +1 Attack bonus!) Tj
+T* (• Failed Charge: If roll is insufficient, models may make surge move up to Initiative \(I\)" toward target \(>3" from enemies;) Tj
+T* (cannot fight\).) Tj
+ET
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.059 0.09 0.165 rg
+39.6850393700787407 278.4712992125985238 Td
+(5. COMBAT PHASE & INITIATIVE ORDER \(12.0 CORE\)) Tj
+ET
+BT
+/F3 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+39.6850393700787407 267.1327165354331328 Td
+(Melee combats resolve in descending Initiative order \(Steps 10 to 0\)) Tj
+ET
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 255.7941338582677417 90.708661417322844 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 243.9941338582677872 Td
+(Initiative Step) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+130.393700787401599 255.7941338582677417 425.2012598425196757 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+135.3937007874015706 243.9941338582677872 Td
+(Combat Sequence & Rules Interactions) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 236.5941338582677247 90.708661417322844 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+71.8018700787401656 225.21913385826781 Td
+(Step 10) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+54.1768700787401656 216.59413385826781 Td
+(Hammer of Wrath) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 236.5941338582677247 425.2012598425196757 -27.2499999999999964 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 225.21913385826781 Td
+(Models with Initiative 10 strike here. Charging models with Hammer of Wrath resolve automatic hits at Str User AP6 \(AP2 if) Tj
+T* (W4+ Monster/Vehicle\). Swift Strike weapons also resolve here in the first round of combat.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 209.3441338582677247 90.708661417322844 -96.25 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+64.1143700787401656 197.96913385826781 Td
+(Steps 9 to 2) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+55.9768700787401627 189.34413385826781 Td
+(Natural Initiative) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 209.3441338582677247 425.2012598425196757 -96.25 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 197.96913385826781 Td
+(Models strike at their Initiative characteristic \(tied initiative strikes simultaneously; slain models in that step still strike\).) Tj
+T* (• Pile-In: Each model moves up to 3" towards nearest enemy in melee.) Tj
+T* (• Attacks Count: Base A + 1 \(Charge bonus\) + 1 \(Dual melee or Pistol; unless Two-Handed or Specialist Weapon\). Add) Tj
+T* (Counter Attack \(+1 on turn charged\), Zealot \(+1 on charge\), Frenzy \(+1\), Rage \(+1 A, -1 WS\).) Tj
+T* ( •   T o   H i t   M a t r i x :   C o m p a r e   W S   v s   W S   \( W S"e T + 2 :   2 + ,   W S = T + 1 :   3 + ,   W S = T   o r   T - 1 :   4 + ,   W S"d T - 2 :   5 + ;   m o d i f i e d   b y   P a r r y   o r) Tj
+T* (Preferred Enemy\).) Tj
+T* (• To Wound: S vs T \(Rear AV for vehicles\). Furious Charge \(+1 S\), Piercing \(x2 S on charge\), Rending, Shred, Poison,) Tj
+T* (Murderous Strike.) Tj
+T* (• Saves: Invulnerable saves ONLY! \(NO Cover saves in melee!\). Cancelled if weapon has Bane.) Tj
+T* (• Allocation: Attacker allocates to base contact models \(Precision Strikes allows allocating to specific characters on 6s\).) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 113.0941338582677105 90.708661417322844 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 101.7191338582675826 Td
+(Step 1) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.7643700787401642 93.0941338582675826 Td
+(Unwieldy & Last Stand) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 113.0941338582677105 425.2012598425196757 -27.2499999999999964 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 101.7191338582675826 Td
+(Massive weapons with Unwieldy \(Power Fists, Thunder Hammers\) strike at Step 1. Models with Last Stand that were slain) Tj
+T* (earlier fight here before being removed from play.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 85.8441338582676963 90.708661417322844 -44.4999999999999929 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+73.8643700787401656 74.4691338582675826 Td
+(Step 0) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+61.9768700787401698 65.8441338582675826 Td
+(Resolution &) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+67.6018700787401627 57.2191338582675826 Td
+(Sweeping) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 85.8441338582676963 425.2012598425196757 -44.4999999999999929 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 74.4691338582675826 Td
+(Total unsaved wounds inflicted by each side. Highest wounds wins!) Tj
+T* ( •   H i t   &   R u n :   U n i t s   w i t h   H i t   &   R u n   m a y   t e s t   I n i t i a t i v e   \( D 6  "d   I \)   t o   i m m e d i a t e l y   d i s e n g a g e   3 D 6 " .) Tj
+T* ( •   P a n i c   T e s t :   L o s i n g   u n i t   r o l l s   2 D 6  "d   L d .   O n   f a i l ,   f a l l s   b a c k   2 D 6 "   t o w a r d   t a b l e   e d g e .) Tj
+T* (• Sweeping Advance: Winning unit rolls I + D6" vs fleeing unit's I + D6" \(Crusader rolls extra D6!\). If victor equals or beats) Tj
+ET
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.51 0.549 0.588 rg
+39.6850393700787407 19.8427559055116944 Td
+(The Long War — Battle Flow & Rules Reference) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.51 0.549 0.588 rg
+513.5905511811024553 19.8427559055116944 Td
+(Page 2 of 4) Tj
+ET
+0.82 0.84 0.86 RG
+0.5669291338582678 w
+39.6850393700787407 31.181338582677057 m
+555.5905511811024553 31.181338582677057 l
+S
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 18506
+>>
+stream
+0. w
+0.78 G
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 801.8899999999999864 90.708661417322844 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 790.0900000000000318 Td
+(Initiative Step) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+130.393700787401599 801.8899999999999864 425.2012598425196757 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+135.3937007874015706 790.0900000000000318 Td
+(Combat Sequence & Rules Interactions) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 782.6899999999999409 90.708661417322844 -18.625 re
+B
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 782.6899999999999409 425.2012598425196757 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 771.3149999999999409 Td
+(opponent, fleeing unit suffers automatic casualties \(no saves\) and remains locked in combat!) Tj
+ET
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.059 0.09 0.165 rg
+39.6850393700787407 744.2224803149606487 Td
+(6. VEHICLE DAMAGE CHART \(10.0 CORE\)) Tj
+ET
+BT
+/F3 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+39.6850393700787407 732.8838976377952577 Td
+( R o l l   D 6   o n   c h a r t   w h e n   p e n e t r a t i n g   A r m o u r   V a l u e   \( D 6   +   S  "e   A V \)) Tj
+ET
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 721.5453149606298666 68.031496062992133 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 709.7453149606299121 Td
+(Chart Roll) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+107.7165354330708738 721.5453149606298666 119.0551181102362364 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+112.7165354330708738 709.7453149606299121 Td
+(Result Name) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+226.7716535433071101 721.5453149606298666 328.8233070866140793 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+231.7716535433071101 709.7453149606299121 Td
+(Effect Description) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 702.3453149606299348 68.031496062992133 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+71.6382874015748143 690.9703149606299348 Td
+(1) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+107.7165354330708738 702.3453149606299348 119.0551181102362364 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+112.7165354330708738 690.9703149606299348 Td
+(Superficial Damage) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+226.7716535433071101 702.3453149606299348 328.8233070866140793 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+231.7716535433071101 690.9703149606299348 Td
+(The attack bounces or only inflicts superficial cosmetic damage.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 683.7203149606299348 68.031496062992133 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+65.41328740157482 672.3453149606299348 Td
+(2 – 3) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+107.7165354330708738 683.7203149606299348 119.0551181102362364 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+112.7165354330708738 672.3453149606299348 Td
+(Crew Shaken or Injured) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+226.7716535433071101 683.7203149606299348 328.8233070866140793 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+231.7716535433071101 672.3453149606299348 Td
+(Vehicle is Automatically Pinned \(halves M, -1 to hit, no reactions\).) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 665.0953149606299348 68.031496062992133 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+65.41328740157482 653.7203149606299348 Td
+(4 – 5) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+107.7165354330708738 665.0953149606299348 119.0551181102362364 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+112.7165354330708738 653.7203149606299348 Td
+(Weapon Destroyed) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+226.7716535433071101 665.0953149606299348 328.8233070866140793 -27.2499999999999964 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+231.7716535433071101 653.7203149606299348 Td
+(Primary weapon is destroyed. If none left, Secondary weapons destroyed. If none left, becomes) Tj
+T* (Immobilised.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 637.8453149606299348 68.031496062992133 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+71.6382874015748143 626.4703149606299348 Td
+(6) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+107.7165354330708738 637.8453149606299348 119.0551181102362364 -27.2499999999999964 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+112.7165354330708738 626.4703149606299348 Td
+(Immobilised) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+226.7716535433071101 637.8453149606299348 328.8233070866140793 -27.2499999999999964 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+231.7716535433071101 626.4703149606299348 Td
+(Cannot move, charge, pile-in, or sweeping advance. \(Aircraft explode on Critical hit instead\). If) Tj
+T* (already immobilised = weapon destroyed.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 610.5953149606299348 68.031496062992133 -53.125 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+69.463287401574803 599.2203149606299348 Td
+(7+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+107.7165354330708738 610.5953149606299348 119.0551181102362364 -53.125 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+112.7165354330708738 599.2203149606299348 Td
+(Critical Hit! \(Roll D3\)) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+226.7716535433071101 610.5953149606299348 328.8233070866140793 -53.125 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+231.7716535433071101 599.2203149606299348 Td
+(1: Crippled — Vehicle is a wreck. Remains as Difficult Terrain.) Tj
+T* (2: Explodes! — All models within 5" take 1 S5 AP5 hit. Becomes wreck.) Tj
+T* (3: Out of Control! — Moves D6" in random direction, then explodes 5" S5 AP5 and becomes) Tj
+T* (wreck.) Tj
+T* (\(Super-heavies with Super Heavy rule lose 1 Structure Point instead of destruction\).) Tj
+ET
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 537.6277952755905289 90.708661417322844 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 525.8277952755905744 Td
+(AP Value / Rule) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+130.393700787401599 537.6277952755905289 107.7165354330708738 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+135.3937007874015706 525.8277952755905744 Td
+(Damage Chart Modifier) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+238.1102362204724727 537.6277952755905289 317.4847244094486882 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+243.1102362204724443 525.8277952755905744 Td
+(Combat Rationale) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 518.4277952755905972 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 507.0527952755905972 Td
+(AP "-") Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 518.4277952755905972 107.7165354330708738 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 507.0527952755905972 Td
+(-1 to Chart Roll) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+238.1102362204724727 518.4277952755905972 317.4847244094486882 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+243.1102362204724443 507.0527952755905972 Td
+(Low-penetration weaponry bounces easily.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 499.8027952755905403 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 488.4277952755905972 Td
+(AP 3 – 6) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 499.8027952755905403 107.7165354330708738 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 488.4277952755905972 Td
+(+0 to Chart Roll) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+238.1102362204724727 499.8027952755905403 317.4847244094486882 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+243.1102362204724443 488.4277952755905972 Td
+(Standard armor penetrating ordnance.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 481.1777952755905972 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 469.802795275590654 Td
+(AP 2) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 481.1777952755905972 107.7165354330708738 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 469.802795275590654 Td
+(+1 to Chart Roll) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+238.1102362204724727 481.1777952755905972 317.4847244094486882 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+243.1102362204724443 469.802795275590654 Td
+(Heavy anti-armor ordnance; critical hit on rolls of 6+.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 462.5527952755905972 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 451.177795275590654 Td
+(AP 1) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 462.5527952755905972 107.7165354330708738 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 451.177795275590654 Td
+(+2 to Chart Roll) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+238.1102362204724727 462.5527952755905972 317.4847244094486882 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+243.1102362204724443 451.177795275590654 Td
+(Devastating anti-armor firepower; critical hit on rolls of 5+.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 443.9277952755905972 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 432.552795275590654 Td
+(Tank Hunters) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+130.393700787401599 443.9277952755905972 107.7165354330708738 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+135.3937007874015706 432.552795275590654 Td
+(Roll 2D6 and Pick) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+238.1102362204724727 443.9277952755905972 317.4847244094486882 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+243.1102362204724443 432.552795275590654 Td
+(Tank hunter specialists choose the preferred penetration result.) Tj
+ET
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.059 0.09 0.165 rg
+39.6850393700787407 405.4602755905512481 Td
+(7. QUICK REFERENCE DICE TABLES) Tj
+ET
+BT
+/F3 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+39.6850393700787407 394.1216929133858571 Td
+(All universal cogitator dice tables in The Long War) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.059 0.09 0.165 rg
+39.6850393700787407 382.7831102362205229 Td
+(Perils of the Warp Table \(Double 1 or Double 6 on Psychic Test\)) Tj
+ET
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 374.279173228346508 56.6929133858267775 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 362.4791732283465535 Td
+(Roll D6) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+96.3779527559055254 374.279173228346508 459.2170078740156782 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+101.3779527559055111 362.4791732283465535 Td
+(Peril Effect \(Psychic test double 1 or 6\)) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 355.0791732283464626 56.6929133858267775 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+65.968996062992133 343.7041732283465194 Td
+(1) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+96.3779527559055254 355.0791732283464626 459.2170078740156782 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+101.3779527559055111 343.7041732283465194 Td
+(Nothing happens... For now.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 336.4541732283464626 56.6929133858267775 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+65.968996062992133 325.0791732283465763 Td
+(2) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+96.3779527559055254 336.4541732283464626 459.2170078740156782 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+101.3779527559055111 325.0791732283465763 Td
+(Psyker takes 1 automatic wound with no saves allowed.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 317.8291732283464626 56.6929133858267775 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+65.968996062992133 306.4541732283465763 Td
+(3) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+96.3779527559055254 317.8291732283464626 459.2170078740156782 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+101.3779527559055111 306.4541732283465763 Td
+(Psyker takes D3 automatic wounds with no saves allowed.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 299.2041732283464626 56.6929133858267775 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+65.968996062992133 287.8291732283465763 Td
+(4) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+96.3779527559055254 299.2041732283464626 459.2170078740156782 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+101.3779527559055111 287.8291732283465763 Td
+(Psyker cannot cast any more powers this Shooting Phase.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 280.5791732283464626 56.6929133858267775 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+65.968996062992133 269.2041732283465763 Td
+(5) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+96.3779527559055254 280.5791732283464626 459.2170078740156782 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+101.3779527559055111 269.2041732283465763 Td
+(Empowered! Psyker gains +1 Strength and +1 Toughness until round end.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 261.9541732283465194 56.6929133858267775 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+65.968996062992133 250.5791732283465763 Td
+(6) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+96.3779527559055254 261.9541732283465194 459.2170078740156782 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+101.3779527559055111 250.5791732283465763 Td
+(Dragged into the Warp and slain instantly! Remove model from the battlefield.) Tj
+ET
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.059 0.09 0.165 rg
+39.6850393700787407 223.4866535433071704 Td
+(Deep Strike Arrival Table \(D6\)) Tj
+ET
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 214.9827165354330987 56.6929133858267775 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 203.182716535433201 Td
+(Roll D6) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+96.3779527559055254 214.9827165354330987 107.7165354330708738 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+101.3779527559055111 203.182716535433201 Td
+(Result) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+204.0944881889764133 214.9827165354330987 351.5004724409447476 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+209.0944881889763849 203.182716535433201 Td
+(Landing Resolution) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 195.7827165354330816 56.6929133858267775 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+59.7439960629921387 184.40771653543311 Td
+(1 – 2) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+96.3779527559055254 195.7827165354330816 107.7165354330708738 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+101.3779527559055111 184.40771653543311 Td
+(Mishap!) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+204.0944881889764133 195.7827165354330816 351.5004724409447476 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+209.0944881889763849 184.40771653543311 Td
+(Unit is removed from the battlefield and placed back into ongoing reserve.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 177.1577165354330816 56.6929133858267775 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+59.7439960629921387 165.78271653543311 Td
+(3 – 4) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+96.3779527559055254 177.1577165354330816 107.7165354330708738 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+101.3779527559055111 165.78271653543311 Td
+(Minimal Deviation) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+204.0944881889764133 177.1577165354330816 351.5004724409447476 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+209.0944881889763849 165.78271653543311 Td
+(Opponent scatters the unit within 5" of intended placement point.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 158.53271653543311 56.6929133858267775 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+59.7439960629921387 147.15771653543311 Td
+(5 – 6) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+96.3779527559055254 158.53271653543311 107.7165354330708738 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+101.3779527559055111 147.15771653543311 Td
+(Perfect Landing) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+204.0944881889764133 158.53271653543311 351.5004724409447476 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+209.0944881889763849 147.15771653543311 Td
+(Unit arrives exactly on target without scattering. Eligible to charge!) Tj
+ET
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.059 0.09 0.165 rg
+39.6850393700787407 120.0651968503937042 Td
+(Night Fighting Table \(2D6\)) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.51 0.549 0.588 rg
+39.6850393700787407 19.8427559055116944 Td
+(The Long War — Battle Flow & Rules Reference) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.51 0.549 0.588 rg
+513.5905511811024553 19.8427559055116944 Td
+(Page 3 of 4) Tj
+ET
+0.82 0.84 0.86 RG
+0.5669291338582678 w
+39.6850393700787407 31.181338582677057 m
+555.5905511811024553 31.181338582677057 l
+S
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 17078
+>>
+stream
+0.5670000000000001 w
+0. G
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 796.5356692913385359 56.6929133858267775 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 784.7356692913385814 Td
+(Roll 2D6) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+96.3779527559055254 796.5356692913385359 90.708661417322844 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+101.3779527559055111 784.7356692913385814 Td
+(Time of Day) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+187.0866141732283552 796.5356692913385359 368.5083464566928342 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+192.0866141732283552 784.7356692913385814 Td
+(Effect \(No unit visible > 18" unless firer has Night Vision\)) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 777.3356692913386041 56.6929133858267775 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+59.7439960629921387 765.9606692913386041 Td
+(2 – 4) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+96.3779527559055254 777.3356692913386041 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+101.3779527559055111 765.9606692913386041 Td
+(Dawn) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+187.0866141732283552 777.3356692913386041 368.5083464566928342 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+192.0866141732283552 765.9606692913386041 Td
+(Night Fighting rules apply in Battle Rounds 1 and 2.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 758.7106692913386041 56.6929133858267775 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+59.7439960629921387 747.3356692913386041 Td
+(5 – 9) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+96.3779527559055254 758.7106692913386041 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+101.3779527559055111 747.3356692913386041 Td
+(Day) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+187.0866141732283552 758.7106692913386041 368.5083464566928342 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+192.0866141732283552 747.3356692913386041 Td
+(Clear daylight; Night Fighting rule is not used.) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 740.0856692913386041 56.6929133858267775 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+55.6189960629921316 728.7106692913386041 Td
+(10 – 12) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+96.3779527559055254 740.0856692913386041 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+101.3779527559055111 728.7106692913386041 Td
+(Dusk) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+187.0866141732283552 740.0856692913386041 368.5083464566928342 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+192.0866141732283552 728.7106692913386041 Td
+(Night Fighting rules apply in Battle Rounds 4 and 5.) Tj
+ET
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.059 0.09 0.165 rg
+39.6850393700787407 701.6181496062991982 Td
+(Ballistic Skill \(BS\) Shooting To-Hit Matrix) Tj
+ET
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 693.1142125984251834 85.0393700787401627 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 681.3142125984252289 Td
+(Ballistic Skill) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+124.7244094488189035 693.1142125984251834 90.708661417322844 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+129.7244094488189035 681.3142125984252289 Td
+(Target Roll) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+215.4330708661417475 693.1142125984251834 340.1618897637794134 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+220.4330708661417475 681.3142125984252289 Td
+(Notes & Re-Rolls) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 673.9142125984251379 85.0393700787401627 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 662.5392125984251379 Td
+(BS 1) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+124.7244094488189035 673.9142125984251379 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+129.7244094488189035 662.5392125984251379 Td
+(6+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+215.4330708661417475 673.9142125984251379 340.1618897637794134 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+220.4330708661417475 662.5392125984251379 Td
+(Snap Shots always resolve at BS 1) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 655.2892125984251379 85.0393700787401627 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 643.9142125984251379 Td
+(BS 2) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+124.7244094488189035 655.2892125984251379 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+129.7244094488189035 643.9142125984251379 Td
+(5+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+215.4330708661417475 655.2892125984251379 340.1618897637794134 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+220.4330708661417475 643.9142125984251379 Td
+(Heavy weapons or militia) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 636.6642125984251379 85.0393700787401627 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 625.2892125984251379 Td
+(BS 3) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+124.7244094488189035 636.6642125984251379 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+129.7244094488189035 625.2892125984251379 Td
+(4+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+215.4330708661417475 636.6642125984251379 340.1618897637794134 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+220.4330708661417475 625.2892125984251379 Td
+(Standard infantry line) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 618.0392125984251379 85.0393700787401627 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 606.6642125984251379 Td
+(BS 4) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+124.7244094488189035 618.0392125984251379 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+129.7244094488189035 606.6642125984251379 Td
+(3+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+215.4330708661417475 618.0392125984251379 340.1618897637794134 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+220.4330708661417475 606.6642125984251379 Td
+(Space Marines, Kabalites, Veterans) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 599.4142125984251379 85.0393700787401627 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 588.0392125984252516 Td
+(BS 5) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+124.7244094488189035 599.4142125984251379 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+129.7244094488189035 588.0392125984252516 Td
+(2+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+215.4330708661417475 599.4142125984251379 340.1618897637794134 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+220.4330708661417475 588.0392125984252516 Td
+(Elite marksmen, Archons, Champions) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 580.7892125984251379 85.0393700787401627 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 569.4142125984251379 Td
+(BS 6+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+124.7244094488189035 580.7892125984251379 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+129.7244094488189035 569.4142125984251379 Td
+(2+ \(re-roll 1s\)) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+215.4330708661417475 580.7892125984251379 340.1618897637794134 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+220.4330708661417475 569.4142125984251379 Td
+(BS 6 re-rolls 1s on 6+; BS 7 on 5+; BS 8 on 4+; BS 9 on 3+; BS 10 on 2+) Tj
+ET
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.059 0.09 0.165 rg
+39.6850393700787407 542.3216929133858457 Td
+(Weapon Skill \(WS\) Melee To-Hit Matrix) Tj
+ET
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 533.8177559055118309 141.7322834645669332 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 522.0177559055118763 Td
+(WS Comparison) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+181.4173228346456881 533.8177559055118309 90.708661417322844 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+186.4173228346456881 522.0177559055118763 Td
+(Melee Hit Roll) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+272.1259842519685321 533.8177559055118309 283.4689763779526857 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+277.1259842519685321 522.0177559055118763 Td
+(Combat Condition) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 514.6177559055117854 141.7322834645669332 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 503.2427559055118422 Td
+( W S   A t t a c k e r  "e   W S   D e f e n d e r   +   2) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+181.4173228346456881 514.6177559055117854 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+186.4173228346456881 503.2427559055118422 Td
+(2+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+272.1259842519685321 514.6177559055117854 283.4689763779526857 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+277.1259842519685321 503.2427559055118422 Td
+(Master swordsman or overwhelmed defender) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 495.9927559055118422 141.7322834645669332 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 484.6177559055118422 Td
+(WS Attacker = WS Defender + 1) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+181.4173228346456881 495.9927559055118422 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+186.4173228346456881 484.6177559055118422 Td
+(3+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+272.1259842519685321 495.9927559055118422 283.4689763779526857 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+277.1259842519685321 484.6177559055118422 Td
+(Superior combat training) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 477.3677559055118422 141.7322834645669332 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 465.9927559055118991 Td
+(WS Attacker = WS Defender or -1) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+181.4173228346456881 477.3677559055118422 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+186.4173228346456881 465.9927559055118991 Td
+(4+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+272.1259842519685321 477.3677559055118422 283.4689763779526857 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+277.1259842519685321 465.9927559055118991 Td
+(Evenly matched or slight disadvantage) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 458.7427559055118422 141.7322834645669332 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 447.3677559055118991 Td
+( W S   A t t a c k e r  "d   W S   D e f e n d e r   -   2) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+181.4173228346456881 458.7427559055118422 90.708661417322844 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+186.4173228346456881 447.3677559055118991 Td
+(5+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+272.1259842519685321 458.7427559055118422 283.4689763779526857 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+277.1259842519685321 447.3677559055118991 Td
+(Severely outclassed in close combat) Tj
+ET
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.059 0.09 0.165 rg
+39.6850393700787407 420.2752362204724932 Td
+(Strength vs Toughness \(S vs T\) To-Wound Matrix) Tj
+ET
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+39.6850393700787407 411.7712992125984783 141.7322834645669332 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+44.6850393700787478 399.9712992125985238 Td
+(S vs T Differential) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+181.4173228346456881 411.7712992125984783 102.0472440944882067 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+186.4173228346456881 399.9712992125985238 Td
+(Required Wound Roll) Tj
+ET
+0.06 0.09 0.16 rg
+0.78 G
+0. w
+0.06 0.09 0.16 rg
+283.4645669291338663 411.7712992125984783 272.1303937007872946 -19.1999999999999957 re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+1. g
+288.4645669291338663 399.9712992125985238 Td
+(Damage Classification) Tj
+ET
+0. G
+0.5670000000000001 w
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 392.5712992125984329 141.7322834645669332 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 381.1962992125984897 Td
+( S t r e n g t h  "e   T o u g h n e s s   +   2) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+181.4173228346456881 392.5712992125984329 102.0472440944882067 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+186.4173228346456881 381.1962992125984897 Td
+(2+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+283.4645669291338663 392.5712992125984329 272.1303937007872946 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+288.4645669291338663 381.1962992125984897 Td
+( O v e r w h e l m i n g   p h y s i c a l   f o r c e   \( I n s t a n t   D e a t h   i f   S  "e   2 x T \)) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 373.9462992125984329 141.7322834645669332 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 362.5712992125984897 Td
+(Strength = Toughness + 1) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+181.4173228346456881 373.9462992125984329 102.0472440944882067 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+186.4173228346456881 362.5712992125984897 Td
+(3+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+283.4645669291338663 373.9462992125984329 272.1303937007872946 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+288.4645669291338663 362.5712992125984897 Td
+(Superior weapon potency) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 355.3212992125984329 141.7322834645669332 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 343.9462992125984897 Td
+(Strength = Toughness) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+181.4173228346456881 355.3212992125984329 102.0472440944882067 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+186.4173228346456881 343.9462992125984897 Td
+(4+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+283.4645669291338663 355.3212992125984329 272.1303937007872946 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+288.4645669291338663 343.9462992125984897 Td
+(Even parity of attack power and fortitude) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 336.6962992125984329 141.7322834645669332 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 325.3212992125985465 Td
+(Strength = Toughness - 1) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+181.4173228346456881 336.6962992125984329 102.0472440944882067 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+186.4173228346456881 325.3212992125985465 Td
+(5+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+283.4645669291338663 336.6962992125984329 272.1303937007872946 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+288.4645669291338663 325.3212992125985465 Td
+(Resilient target armor/hide) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+39.6850393700787407 318.0712992125984897 141.7322834645669332 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+44.6850393700787478 306.6962992125985465 Td
+( S t r e n g t h  "d   T o u g h n e s s   -   2) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+181.4173228346456881 318.0712992125984897 102.0472440944882067 -18.625 re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+186.4173228346456881 306.6962992125985465 Td
+(6+) Tj
+ET
+1. g
+0.78 G
+0.2834645669291339 w
+1. g
+283.4645669291338663 318.0712992125984897 272.1303937007872946 -18.625 re
+B
+BT
+/F1 7.5 Tf
+8.625 TL
+0.118 0.161 0.231 rg
+288.4645669291338663 306.6962992125985465 Td
+(Target endurance vastly exceeds weapon caliber) Tj
+ET
+0. G
+0.5670000000000001 w
+0.78 G
+0. w
+0. G
+0.5670000000000001 w
+0. G
+0.5670000000000001 w
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.51 0.549 0.588 rg
+39.6850393700787407 19.8427559055116944 Td
+(The Long War — Battle Flow & Rules Reference) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.51 0.549 0.588 rg
+513.5905511811024553 19.8427559055116944 Td
+(Page 4 of 4) Tj
+ET
+0.82 0.84 0.86 RG
+0.5669291338582678 w
+39.6850393700787407 31.181338582677057 m
+555.5905511811024553 31.181338582677057 l
+S
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R ]
+/Count 4
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 11 0 R
+/F2 12 0 R
+/F3 13 0 R
+/F4 14 0 R
+/F5 15 0 R
+/F6 16 0 R
+/F7 17 0 R
+/F8 18 0 R
+/F9 19 0 R
+/F10 20 0 R
+/F11 21 0 R
+/F12 22 0 R
+/F13 23 0 R
+/F14 24 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+25 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261109150813-00'00')
+>>
+endobj
+26 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 27
+0000000000 65535 f 
+0000069007 00000 n 
+0000070847 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000015062 00000 n 
+0000015199 00000 n 
+0000033041 00000 n 
+0000033178 00000 n 
+0000051737 00000 n 
+0000051875 00000 n 
+0000069082 00000 n 
+0000069208 00000 n 
+0000069339 00000 n 
+0000069473 00000 n 
+0000069611 00000 n 
+0000069735 00000 n 
+0000069864 00000 n 
+0000069996 00000 n 
+0000070132 00000 n 
+0000070260 00000 n 
+0000070387 00000 n 
+0000070516 00000 n 
+0000070649 00000 n 
+0000070751 00000 n 
+0000071100 00000 n 
+0000071186 00000 n 
+trailer
+<<
+/Size 27
+/Root 26 0 R
+/Info 25 0 R
+/ID [ <55FDE1E012B3A230046BF1DE01CD0047> <55FDE1E012B3A230046BF1DE01CD0047> ]
+>>
+startxref
+71290
+%%EOF

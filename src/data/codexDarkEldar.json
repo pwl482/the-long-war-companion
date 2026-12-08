@@ -1,0 +1,5286 @@
+{
+  "id": "codex-dark-eldar",
+  "name": "Codex: Dark Eldar",
+  "version": "v5.0",
+  "faction": "Dark Eldar",
+  "description": "Cruel pirates and soul-reavers from the dark city of Commorragh who feed on the agony of others to stave off She Who Thirsts.",
+  "lore": "The Drukhari are a decadent and sadistic race of ancient Aeldari who survived the Fall by hiding within the Webway city of Commorragh. In order to preserve their souls from the thirst of Slaanesh, they launch lightning raids upon realspace to capture slaves, harvest terror, and revel in exquisite torment.",
+  "allegiances": [],
+  "armySpecialRules": [
+    {
+      "name": "She Who Thirsts",
+      "description": "Eldar units with this special rule have the Hatred (Slaanesh) special rule."
+    },
+    {
+      "name": "Overlords Court",
+      "description": "For every unit with this special rule, you may include 1 Court of the Archon without taking up a force organisation slot."
+    },
+    {
+      "name": "Arena Beasts",
+      "description": "For each Beast Master unit in your army, you may field a unit with this special rule without taking up a Force Organization Slot."
+    },
+    {
+      "name": "Power from Pain",
+      "description": "When any unit (friend or foe) is slain/wrecked, 1 unit with this special rule within 12\" can gain 1 Pain Token, or you can bank it in your pool. At start of Movement phase, allocate banked tokens. Cumulative benefits:\n• 1 Token: Feel no Pain (5+)\n• 2 Tokens: Fleet\n• 3 Tokens: +1 to Attacks (A)\n• 4 Tokens: Stubborn"
+    }
+  ],
+  "wargear": [
+    {
+      "name": "Force Field",
+      "category": "Defensive",
+      "description": "Confers a 4+ Invulnerable save."
+    },
+    {
+      "name": "Clone Field",
+      "category": "Defensive",
+      "description": "Roll D3 at start of each player turn: ignore that many wounds allocated this turn."
+    },
+    {
+      "name": "Shadow Field",
+      "category": "Defensive",
+      "description": "Confers a 2+ Invulnerable save. The first time the bearer fails an Invulnerable save using Shadow Field, it cannot be used for the rest of the game."
+    },
+    {
+      "name": "Soul Trap",
+      "category": "Special",
+      "description": "Gains the Regeneration special rule."
+    },
+    {
+      "name": "Cluster Caltrops",
+      "category": "Tactical",
+      "description": "All charges against a unit with this wargear are treated as Disordered Charges."
+    },
+    {
+      "name": "Grav Talon",
+      "category": "Tactical",
+      "description": "Gains Haywire (4+) on its Hammer of Wrath attacks."
+    },
+    {
+      "name": "Combat Drugs",
+      "category": "Special",
+      "description": "May opt to gain +1 Strength (S) and Frenzy until start of next Combat Phase."
+    },
+    {
+      "name": "Dark Trophies",
+      "category": "Special",
+      "description": "Bearer gains the Fear (1) special rule."
+    },
+    {
+      "name": "Wings",
+      "category": "Mobility",
+      "description": "Movement becomes 12\". Gains Hammer of Wrath (1), Fly, and Deep Strike."
+    },
+    {
+      "name": "Sky Board",
+      "category": "Mobility",
+      "description": "Movement becomes 12\". Gains Hammer of Wrath (1), Fly, Deep Strike, and equipped with Splinter Pods."
+    },
+    {
+      "name": "Reaver Jetbike",
+      "category": "Mobility",
+      "description": "Becomes Jetbike type, +1 T, +1 W, 4+ Armour save, equipped with Blade Vanes and Splinter Rifle."
+    },
+    {
+      "name": "Enhanced Either Sails",
+      "category": "Vehicle",
+      "description": "Gains +4\" to Movement (M)."
+    },
+    {
+      "name": "Splinter Racks",
+      "category": "Vehicle",
+      "description": "Vehicle and embarked units gain Linked on all Splinter weapons."
+    },
+    {
+      "name": "Retro Fire Jets",
+      "category": "Vehicle",
+      "description": "Grants Deep Strike special rule."
+    },
+    {
+      "name": "Night Shields",
+      "category": "Vehicle",
+      "description": "Cannot be targeted in Shooting Phase if more than 18\" away."
+    },
+    {
+      "name": "Shock Prow",
+      "category": "Vehicle",
+      "description": "Gains +1 to Hammer of Wrath (X)."
+    },
+    {
+      "name": "Chain Snares",
+      "category": "Vehicle",
+      "description": "Gains Furious Charge special rule."
+    },
+    {
+      "name": "Flicker Fields",
+      "category": "Vehicle",
+      "description": "5+ Invulnerable save against Shooting attacks."
+    },
+    {
+      "name": "Grisly Trophies",
+      "category": "Vehicle",
+      "description": "Gains the Fear (2) special rule."
+    },
+    {
+      "name": "The Crystal Heart",
+      "category": "Unique",
+      "description": "Bearer is never affected by Psychic Powers and may not be targeted by attacks from Psychic Weapons."
+    },
+    {
+      "name": "Gyrinx Familiar",
+      "category": "Unique",
+      "description": "Once per Battle Round, when this unit would suffer a Perils of the Warp, treat the result as having rolled a 1."
+    },
+    {
+      "name": "Twilight Shroud",
+      "category": "Unique",
+      "description": "This unit and any attached unit gain Heavy Cover, even if they would not normally gain the benefit of Cover."
+    },
+    {
+      "name": "Bones of the Seer",
+      "category": "Unique",
+      "description": "If in your army, you may re-deploy up to 2 units after deployment has finished and before the first turn begins."
+    },
+    {
+      "name": "Mirage Field",
+      "category": "Fortification",
+      "description": "May not be targeted unless attacking model is within 6\". Friendly Eldar units within 12\" gain Light Cover (or Heavy Cover if already in Light Cover)."
+    }
+  ],
+  "armours": [
+    {
+      "name": "Kabalite Armour",
+      "save": "5+",
+      "description": "Light body suit with segmented plates and barbs. Confers 5+ Armour save."
+    },
+    {
+      "name": "Incubus Warsuit",
+      "save": "3+",
+      "description": "Heavy traditional Warsuit with interlocking plates. Confers 3+ save."
+    },
+    {
+      "name": "Wych Suit",
+      "save": "6+ / 4++ melee",
+      "description": "Confers 6+ Armour save and 4++ Invulnerable save in Combat Phase."
+    },
+    {
+      "name": "Armoured Carapace",
+      "save": "3+",
+      "description": "Finely wrought armoured shells. Confers 3+ Armour save."
+    },
+    {
+      "name": "Gnarled Skin",
+      "save": "6+",
+      "description": "Hardened skin protecting flesh constructs. Confers 6+ save."
+    },
+    {
+      "name": "Light Weight Plating",
+      "save": "3+",
+      "description": "Light weight vehicle plating. Confers 3+ Armour save."
+    },
+    {
+      "name": "Ghost Plate",
+      "save": "4+ / 5++",
+      "description": "High mobility suit conferring 4+ Armour save and 5+ Invulnerable save."
+    },
+    {
+      "name": "Armoured Scales",
+      "save": "4+",
+      "description": "Dense serpentine scales conferring a 4+ Armour save."
+    },
+    {
+      "name": "Runesuit",
+      "save": "4++",
+      "description": "Aeldari spirit-warded suit conferring a 4+ Invulnerable save."
+    },
+    {
+      "name": "Ancient Warsuit",
+      "save": "2+ / 4++",
+      "description": "Relic heavy Incubus warsuit conferring a 2+ Armour save and a 4+ Invulnerable save."
+    },
+    {
+      "name": "Spirit Storm",
+      "save": "3+",
+      "description": "Swirling tempest of Ynnead souls conferring a 3+ Armour save."
+    }
+  ],
+  "relics": [
+    {
+      "name": "The Helm of Spite",
+      "cost": 30,
+      "description": "Character without Unique keyword. Bearer gains Adamantium Will, Deny the Witch, and Indomitable Spirit (2+)."
+    },
+    {
+      "name": "The Djin Blade",
+      "cost": 15,
+      "description": "Exchange Power Sword or Archite Glaive for 15pts. Melee weapon (+2 S, AP 1, Master-Crafted, Soul Leach: opt to leech soul for +1 S and Gets Hot!).",
+      "weapon": {
+        "name": "The Djin Blade",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+2",
+        "ap": "1",
+        "rules": [
+          "Master-Crafted",
+          "Soul Leach"
+        ]
+      }
+    },
+    {
+      "name": "The Archangel of Pain",
+      "cost": 10,
+      "description": "Once per game in Shooting Phase: each enemy unit within 12\" takes D3+3 Strength 5, AP 1 Automatic hits."
+    },
+    {
+      "name": "The Armour of Misery",
+      "cost": 10,
+      "description": "Bearer has 3+ Armour Save. Enemy units within 3\" suffer -2 to Leadership (Ld)."
+    },
+    {
+      "name": "The Animus Vitae",
+      "cost": 15,
+      "description": "Grenade 1, Range 12\", S4, AP2, Master-Crafted, Blast (Small), Ammo (1), Agonizing Thorns (hit unit gains Thorn marker: halves M until end of battle).",
+      "weapon": {
+        "name": "The Animus Vitae",
+        "type": "Grenade 1",
+        "range": "12\"",
+        "strength": 4,
+        "ap": 2,
+        "rules": [
+          "Master-Crafted",
+          "Blast (Small)",
+          "Ammo (1)",
+          "Agonizing Thorns"
+        ]
+      }
+    },
+    {
+      "name": "The Parasites' Kiss",
+      "cost": 5,
+      "description": "Exchange Splinter Pistol for 5pts. Pistol 1, 12\", S1, AP5, Master-Crafted, Poison (2+), Bane (Infantry), Pain Leech (each time enemy unit is hit, bearer heals 1 wound).",
+      "weapon": {
+        "name": "The Parasites' Kiss",
+        "type": "Pistol 1",
+        "range": "12\"",
+        "strength": 1,
+        "ap": 5,
+        "rules": [
+          "Master-Crafted",
+          "Poison (2+)",
+          "Bane (Infantry)",
+          "Pain Leech"
+        ]
+      }
+    }
+  ],
+  "weapons": {
+    "Splinter": [
+      {
+        "name": "Splinter Pistol",
+        "type": "Pistol 1",
+        "range": "12\"",
+        "strength": 1,
+        "ap": 6,
+        "rules": [
+          "Poison (4+)"
+        ]
+      },
+      {
+        "name": "Splinter Rifle",
+        "type": "Rapid Fire 1",
+        "range": "24\"",
+        "strength": 1,
+        "ap": 6,
+        "rules": [
+          "Poison (4+)"
+        ]
+      },
+      {
+        "name": "Splinter Cannon",
+        "type": "Rapid Fire 2",
+        "range": "36\"",
+        "strength": 1,
+        "ap": 6,
+        "rules": [
+          "Poison (4+)",
+          "Pinning"
+        ]
+      },
+      {
+        "name": "Linked Splinter Rifle",
+        "type": "Rapid Fire 1",
+        "range": "24\"",
+        "strength": 1,
+        "ap": 6,
+        "rules": [
+          "Linked",
+          "Poison (4+)"
+        ]
+      },
+      {
+        "name": "Linked Splinter Cannon",
+        "type": "Rapid Fire 2",
+        "range": "36\"",
+        "strength": 1,
+        "ap": 6,
+        "rules": [
+          "Linked",
+          "Poison (4+)",
+          "Pinning"
+        ]
+      },
+      {
+        "name": "Splinter Pods",
+        "type": "Assault 2",
+        "range": "12\"",
+        "strength": 1,
+        "ap": 6,
+        "rules": [
+          "Poison (4+)"
+        ]
+      },
+      {
+        "name": "Shard Carbine",
+        "type": "Assault 3",
+        "range": "18\"",
+        "strength": 1,
+        "ap": 6,
+        "rules": [
+          "Poison (4+)"
+        ]
+      },
+      {
+        "name": "Shredder",
+        "type": "Assault 1",
+        "range": "18\"",
+        "strength": 1,
+        "ap": 6,
+        "rules": [
+          "Blast (Small)",
+          "Shred",
+          "Poison (4+)"
+        ]
+      }
+    ],
+    "Lance": [
+      {
+        "name": "Heat Lance",
+        "type": "Heavy 1",
+        "range": "24\"",
+        "strength": 6,
+        "ap": 1,
+        "rules": [
+          "Melta",
+          "Lance"
+        ]
+      },
+      {
+        "name": "Dark Lance",
+        "type": "Heavy 1",
+        "range": "48\"",
+        "strength": 9,
+        "ap": 2,
+        "rules": [
+          "Lance"
+        ]
+      },
+      {
+        "name": "Void Lance",
+        "type": "Heavy 1",
+        "range": "36\"",
+        "strength": 9,
+        "ap": 2,
+        "rules": [
+          "Lance",
+          "Sunder"
+        ]
+      },
+      {
+        "name": "Blaster Pistol",
+        "type": "Pistol 1",
+        "range": "12\"",
+        "strength": 9,
+        "ap": 2,
+        "rules": []
+      },
+      {
+        "name": "Blaster",
+        "type": "Assault 1",
+        "range": "18\"",
+        "strength": 9,
+        "ap": 2,
+        "rules": []
+      }
+    ],
+    "Missiles": [
+      {
+        "name": "Razorwing Missiles (Monoscythe)",
+        "type": "Heavy 1",
+        "range": "48\"",
+        "strength": 5,
+        "ap": 6,
+        "rules": [
+          "Blast (Small)",
+          "Rending (6+)",
+          "Variable"
+        ]
+      },
+      {
+        "name": "Razorwing Missiles (Necrotoxin)",
+        "type": "Heavy 1",
+        "range": "48\"",
+        "strength": 1,
+        "ap": 6,
+        "rules": [
+          "Blast (Small)",
+          "Poison (4+)",
+          "Variable"
+        ]
+      },
+      {
+        "name": "Razorwing Missiles (Shatterfield)",
+        "type": "Heavy 1",
+        "range": "48\"",
+        "strength": 7,
+        "ap": 4,
+        "rules": [
+          "Blast (Large)",
+          "Variable"
+        ]
+      },
+      {
+        "name": "Void Raven Missiles (Implosion)",
+        "type": "Assault 1",
+        "range": "48\"",
+        "strength": 8,
+        "ap": 3,
+        "rules": [
+          "Variable"
+        ]
+      },
+      {
+        "name": "Void Raven Missiles (Shatterfield)",
+        "type": "Assault 1",
+        "range": "48\"",
+        "strength": 7,
+        "ap": 4,
+        "rules": [
+          "Blast (Large)",
+          "Shred",
+          "Variable"
+        ]
+      },
+      {
+        "name": "Void Mine",
+        "type": "Heavy 1",
+        "range": "Bombing Run",
+        "strength": 10,
+        "ap": 1,
+        "rules": [
+          "Blast (Large)",
+          "Bombing Run"
+        ]
+      }
+    ],
+    "Disintegrator": [
+      {
+        "name": "Disintegrator",
+        "type": "Heavy 3",
+        "range": "36\"",
+        "strength": 5,
+        "ap": 2,
+        "rules": []
+      }
+    ],
+    "Haywire": [
+      {
+        "name": "Haywire Blaster",
+        "type": "Assault 1",
+        "range": "18\"",
+        "strength": 6,
+        "ap": 5,
+        "rules": [
+          "Haywire (4+)"
+        ]
+      },
+      {
+        "name": "Haywire Cannon",
+        "type": "Assault 1",
+        "range": "24\"",
+        "strength": 6,
+        "ap": 4,
+        "rules": [
+          "Haywire (4+)"
+        ]
+      },
+      {
+        "name": "Storm Vortex",
+        "type": "Assault 3",
+        "range": "24\"",
+        "strength": 6,
+        "ap": 4,
+        "rules": [
+          "Haywire (4+)",
+          "Arcing (4+)"
+        ]
+      }
+    ],
+    "Melee": [
+      {
+        "name": "Close Combat Weapon",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": "-",
+        "rules": []
+      },
+      {
+        "name": "Eldar Crew Weapon",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": 3,
+        "ap": "-",
+        "rules": []
+      },
+      {
+        "name": "Venom Blade",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 4,
+        "rules": [
+          "Poison (4+)"
+        ]
+      },
+      {
+        "name": "Blade Vanes",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": 4,
+        "ap": 4,
+        "rules": []
+      },
+      {
+        "name": "Hekatarii Blade",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 6,
+        "rules": [
+          "Parry"
+        ]
+      },
+      {
+        "name": "Hekatarii Blades",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 6,
+        "rules": [
+          "Parry"
+        ]
+      },
+      {
+        "name": "Chain Flail",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 4,
+        "rules": [
+          "Sweeping (2)",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Hydra Gauntlets",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 4,
+        "rules": [
+          "Shred",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Razor Flail",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 4,
+        "rules": [
+          "Sweeping (2)",
+          "Reach",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Shard Net and Impaler",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 5,
+        "rules": [
+          "Precision Hits",
+          "Netted"
+        ]
+      },
+      {
+        "name": "Wrack Blade",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 6,
+        "rules": [
+          "Poison (4+)"
+        ]
+      },
+      {
+        "name": "Cleaver",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 4,
+        "rules": []
+      },
+      {
+        "name": "Hell Glaive",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 5,
+        "rules": [
+          "Two-Handed",
+          "Reach"
+        ]
+      },
+      {
+        "name": "Stun Claw",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 6,
+        "rules": [
+          "Concussive"
+        ]
+      }
+    ],
+    "Power": [
+      {
+        "name": "Power Sword",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 3,
+        "rules": [
+          "Rending (6+)"
+        ]
+      },
+      {
+        "name": "Agonizer",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 2,
+        "rules": [
+          "Reach",
+          "Poison (4+)"
+        ]
+      },
+      {
+        "name": "Archite Glaive",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 3,
+        "rules": [
+          "Two-Handed",
+          "Reach"
+        ]
+      },
+      {
+        "name": "DemiKlaives (Single Blade)",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 2,
+        "rules": [
+          "Two-Handed",
+          "Variable"
+        ]
+      },
+      {
+        "name": "Demiklaives (Double Blade)",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 3,
+        "rules": [
+          "Variable",
+          "Shred"
+        ]
+      },
+      {
+        "name": "Klaive",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 2,
+        "rules": [
+          "Two-Handed"
+        ]
+      }
+    ],
+    "Grenades": [
+      {
+        "name": "Plasma Grenades",
+        "type": "Grenade 1",
+        "range": "12\"",
+        "strength": 4,
+        "ap": 5,
+        "rules": [
+          "Blast (Small)"
+        ]
+      },
+      {
+        "name": "Haywire Grenade",
+        "type": "Grenade 1",
+        "range": "12\"",
+        "strength": 6,
+        "ap": 5,
+        "rules": [
+          "Haywire (4+)"
+        ]
+      },
+      {
+        "name": "Phantasm Grenade",
+        "type": "Grenade 1",
+        "range": "12\"",
+        "strength": "-",
+        "ap": "-",
+        "rules": [
+          "Pinning"
+        ]
+      }
+    ],
+    "Exotic": [
+      {
+        "name": "Dark Scythe",
+        "type": "Heavy 2",
+        "range": "24\"",
+        "strength": 8,
+        "ap": 2,
+        "rules": []
+      },
+      {
+        "name": "Hexrifle",
+        "type": "Heavy 1",
+        "range": "36\"",
+        "strength": 6,
+        "ap": 4,
+        "rules": [
+          "Precision Hits"
+        ]
+      },
+      {
+        "name": "Liquefier Gun",
+        "type": "Assault 1",
+        "range": "8\"",
+        "strength": 4,
+        "ap": 4,
+        "rules": [
+          "Spray"
+        ]
+      },
+      {
+        "name": "Linked Liquefier Gun",
+        "type": "Assault 1",
+        "range": "8\"",
+        "strength": 4,
+        "ap": 4,
+        "rules": [
+          "Spray",
+          "Linked"
+        ]
+      },
+      {
+        "name": "Neuro Disruptor",
+        "type": "Pistol 1",
+        "range": "12\"",
+        "strength": 6,
+        "ap": 3,
+        "rules": [
+          "Bane"
+        ]
+      },
+      {
+        "name": "Ossefactor",
+        "type": "Assault 1",
+        "range": "24\"",
+        "strength": 2,
+        "ap": 3,
+        "rules": [
+          "Poison (2+)"
+        ]
+      },
+      {
+        "name": "Spirit Siphon",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 5,
+        "ap": 4,
+        "rules": [
+          "Spray",
+          "Bane"
+        ]
+      },
+      {
+        "name": "Spirit Vortex",
+        "type": "Assault 1",
+        "range": "18\"",
+        "strength": 5,
+        "ap": 4,
+        "rules": [
+          "Blast (Small)",
+          "Bane"
+        ]
+      },
+      {
+        "name": "Stinger Pod",
+        "type": "Assault 6",
+        "range": "24\"",
+        "strength": 5,
+        "ap": 6,
+        "rules": []
+      },
+      {
+        "name": "Electro Corrosive Whip",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 4,
+        "rules": [
+          "Poison (4+)",
+          "Arcing (6+)",
+          "Reach",
+          "Swift Strike"
+        ]
+      },
+      {
+        "name": "Flesh Gauntlet",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 6,
+        "rules": [
+          "Bane (Infantry)",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Mind Phase Gauntlet",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Rending (5+)",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Scissor Hands",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 4,
+        "rules": [
+          "Shred",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Glimmer Steel Blades",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 3,
+        "rules": []
+      },
+      {
+        "name": "Husk Blade",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 4,
+        "rules": [
+          "Rending (4+)",
+          "Bane"
+        ]
+      },
+      {
+        "name": "Ichor Injector",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 6,
+        "rules": [
+          "Poison (2+)",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Macro-Scalpel",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 4,
+        "rules": [
+          "Rending (5+)"
+        ]
+      },
+      {
+        "name": "Spirit Leech Tentacles",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Arcing (5+)"
+        ]
+      },
+      {
+        "name": "Talos Gauntlet",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Rending (5+)",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Talos Ichor Injector",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 6,
+        "rules": [
+          "Poison (2+)",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Baleblast",
+        "type": "Assault 1",
+        "range": "18\"",
+        "strength": "User",
+        "ap": 3,
+        "rules": []
+      },
+      {
+        "name": "Stinger Pistol",
+        "type": "Pistol 1",
+        "range": "12\"",
+        "strength": 1,
+        "ap": 5,
+        "rules": [
+          "Poison (2+)"
+        ]
+      }
+    ],
+    "Unique & Relic": [
+      {
+        "name": "Obsidian Orbs",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 10,
+        "ap": 3,
+        "rules": [
+          "Blast (Small)"
+        ]
+      },
+      {
+        "name": "Sceptre of the Dark City",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": 6,
+        "ap": 2,
+        "rules": [
+          "Master-Crafted",
+          "Crushing (5+)"
+        ]
+      },
+      {
+        "name": "The Lady's Blade",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+2",
+        "ap": 2,
+        "rules": [
+          "Master-Crafted"
+        ]
+      },
+      {
+        "name": "The Serpent's Bite",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 4,
+        "rules": [
+          "Poison (2+)",
+          "Master-Crafted",
+          "Rending (5+)"
+        ]
+      },
+      {
+        "name": "Decapitator",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+2",
+        "ap": 2,
+        "rules": [
+          "Master-Crafted",
+          "Precision Hits"
+        ]
+      },
+      {
+        "name": "Barbed Hair",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 5,
+        "rules": [
+          "Precision Hits",
+          "Netted"
+        ]
+      },
+      {
+        "name": "Kha-vir, The Sword of Sorrows",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 3,
+        "rules": [
+          "Master-Crafted",
+          "Rending (6+)",
+          "Sorrow"
+        ]
+      },
+      {
+        "name": "Asu-Var, The Sword of Silent Screams",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+2",
+        "ap": 2,
+        "rules": [
+          "Master-Crafted",
+          "Two-Handed",
+          "Silence"
+        ]
+      },
+      {
+        "name": "Vilith-Zar, The Sword of Souls",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 2,
+        "rules": [
+          "Master-Crafted",
+          "Murderous Strike (2+)"
+        ]
+      },
+      {
+        "name": "Gaze of Ynnead",
+        "type": "Assault 1",
+        "range": "18\"",
+        "strength": 9,
+        "ap": 1,
+        "rules": [
+          "Psychic Weapon",
+          "Bane"
+        ]
+      },
+      {
+        "name": "Eye Blast",
+        "type": "Pistol 1",
+        "range": "8\"",
+        "strength": 3,
+        "ap": 1,
+        "rules": [
+          "Spray",
+          "Bane"
+        ]
+      },
+      {
+        "name": "Shaimeshi Blade",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Poison (4+)",
+          "Shred",
+          "Rending (5+)"
+        ]
+      },
+      {
+        "name": "Storm of Whispers",
+        "type": "Assault 6",
+        "range": "12\"",
+        "strength": 3,
+        "ap": 2,
+        "rules": [
+          "Ignores Cover",
+          "Pinning",
+          "Psychic Weapon"
+        ]
+      },
+      {
+        "name": "The Djin Blade",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+2",
+        "ap": 1,
+        "rules": [
+          "Master-Crafted",
+          "Soul Leach"
+        ]
+      },
+      {
+        "name": "The Parasites' Kiss",
+        "type": "Pistol 1",
+        "range": "12\"",
+        "strength": 1,
+        "ap": 5,
+        "rules": [
+          "Master-Crafted",
+          "Poison (2+)",
+          "Bane (Infantry)",
+          "Pain Leech"
+        ]
+      },
+      {
+        "name": "The Animus Vitae",
+        "type": "Grenade 1",
+        "range": "12\"",
+        "strength": 4,
+        "ap": 2,
+        "rules": [
+          "Master-Crafted",
+          "Blast (Small)",
+          "Ammo (1)",
+          "Agonizing Thorns"
+        ]
+      }
+    ]
+  },
+  "warlordTraits": [
+    {
+      "id": "wt-ancient-evil",
+      "category": "Kabal",
+      "name": "Ancient Evil",
+      "lore": "So long has this warlord lived, steeped in horror and cruelty, that their very gaze paralyzes foes.",
+      "effect": "Enemy units within 3\" of the Warlord halve their Leadership (LD) characteristic. This stacks with the effects of Fear (X)."
+    },
+    {
+      "id": "wt-hatred-eternal",
+      "category": "Kabal",
+      "name": "Hatred Eternal",
+      "lore": "Disgusted by the younger races that infest the galaxy.",
+      "effect": "The Warlord and any attached unit gain the Hatred special rule."
+    },
+    {
+      "id": "wt-soul-thirst",
+      "category": "Kabal",
+      "name": "Soul Thirst",
+      "lore": "Plays host to a howling chasm of horror and madness.",
+      "effect": "The Warlord gains the Rage and Furious Charge special rules."
+    },
+    {
+      "id": "wt-quick-silver",
+      "category": "Wych Cult",
+      "name": "Quick Silver Fighter",
+      "lore": "Strikes with preternatural speed before foes even realize the fight has begun.",
+      "effect": "The Warlord gains Sudden Strike and Hit & Run special rules."
+    },
+    {
+      "id": "wt-precision-blows",
+      "category": "Wych Cult",
+      "name": "Precision Blows",
+      "lore": "Every blow placed perfectly to dismember or decapitate.",
+      "effect": "The Warlord gains Precision Hits special rule on all Melee type weapons equipped."
+    },
+    {
+      "id": "wt-stimm-addict",
+      "category": "Wych Cult",
+      "name": "Stimm Addict",
+      "lore": "Addicted to artificial stimulants to boost combat effectiveness.",
+      "effect": "The Warlord gains +1 to Weapon Skill (WS) and Attacks (A) characteristics, but gains the Frenzy special rule."
+    },
+    {
+      "id": "wt-master-regenist",
+      "category": "Coven",
+      "name": "Master Regenist",
+      "lore": "Can rejuvenate even seriously wounded minions with a flick of bladed fingers.",
+      "effect": "The Warlord gains Regeneration and Feel no Pain (5+). May re-roll the dice for Regeneration."
+    },
+    {
+      "id": "wt-master-nemesine",
+      "category": "Coven",
+      "name": "Master Nemesine",
+      "lore": "Knows a variety of ways to kill every realspace species discovered.",
+      "effect": "The Warlord and any attached unit gain the Preferred Enemy special rule."
+    },
+    {
+      "id": "wt-master-artisan",
+      "category": "Coven",
+      "name": "Master Artisan",
+      "lore": "Gifted in fleshcrafting and metallosculpture; their own body bears the greatest hallmarks.",
+      "effect": "Warlord increases Toughness (T) by 2 and gains the Battle-Hardened special rule."
+    },
+    {
+      "id": "wt-lord-rebirth",
+      "category": "Ynnari",
+      "name": "Lord of Rebirth",
+      "lore": "Healing mortal wounds almost as soon as they are inflicted.",
+      "effect": "Model gains Regeneration and Feel no Pain (5+)."
+    },
+    {
+      "id": "wt-master-death",
+      "category": "Ynnari",
+      "name": "Master of Death",
+      "lore": "Expertise in severing the cord that binds body to soul.",
+      "effect": "Model gains Murderous Strike (6+) on all weapons equipped."
+    },
+    {
+      "id": "wt-favoured-ynnead",
+      "category": "Ynnari",
+      "name": "Favoured of Ynnead",
+      "lore": "Energies of the dead seek the Warlord out like a gale.",
+      "effect": "Warlord and attached unit always count as gaining the benefit of Strength from Death."
+    },
+    {
+      "id": "wt-master-of-the-dark-city",
+      "category": "Kabal",
+      "name": "Master of the Dark City",
+      "lore": "Asdrubael Vect's mastery over Commorragh ensures the supreme advantage of striking first.",
+      "effect": "When determining who will take the first turn, you may roll 2D6 and take the highest result. At the start of the First Battle round, before the first turn begins, if you are going second, before the first turn begins, you may roll 2D6. If either dice is a 5 or 6, you may take the first turn instead.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-precognisant",
+      "category": "Kabal",
+      "name": "Precognisant",
+      "lore": "Lady Malys possesses uncanny foresight gifted by strange entities of the webway.",
+      "effect": "This unit has a 4+ Invulnerable save. You may re-deploy 3 units in your army at the start of the game before the first turn begins as if it were the deployment step.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-low-orbit-raid",
+      "category": "Kabal",
+      "name": "Low Orbit Raid",
+      "lore": "Duke Sliscus orchestrates daring aerial landings right atop the enemy lines.",
+      "effect": "Units that Deep Strike may re-roll the result when determining if they arrive.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-diabolical-sooth-sayer",
+      "category": "Coven",
+      "name": "Diabolical Sooth Sayer",
+      "lore": "Urien Rakarth reads the agonized convulsions of his subjects to divine the ebb and flow of battle.",
+      "effect": "Urien may re-roll 1 failed to hit, to wound or save roll per phase.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-leagues-apart",
+      "category": "Wych Cult",
+      "name": "Leagues Apart",
+      "lore": "Lelith Hesperax fights alone, an untouchable artist of slaughter whose skill defies comparison.",
+      "effect": "Gains a number of bonus attacks each Combat Phase equal to the difference between this models Weapon Skill (WS) characteristic and the highest Weapon Skill (WS) characteristic in the target unit.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-lord-hellion",
+      "category": "Wych Cult",
+      "name": "Lord Hellion",
+      "lore": "Baron Sathonyx leads from the skyboard, sweeping his gangs through enemy skies.",
+      "effect": "All Hellion units in your army gain the Stubborn special rule.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-hunter-of-heads",
+      "category": "Mandrakes",
+      "name": "Hunter of Heads",
+      "lore": "Kheradruakh hunts through the shadow realm, collecting the skulls of worthy champions.",
+      "effect": "At the start of the game, select a single enemy unit with the Character special rulel in the enemy army. This unit may re-roll all hit & wound rolls against the designated unit.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-avatar-of-ynnead",
+      "category": "Ynnari",
+      "name": "Avatar of Ynnead",
+      "lore": "The Yncarne embodies the wrath and will of the slumbering God of the Dead.",
+      "effect": "Ynnari Eldar units which can draw visibility to this model may use its Leadership (LD) characteristic instead of their own. In addition, the unit gains the Gaze of Ynnead Psychic Weapon. (Assault 1, 18\" S9 AP 1 Psychic Weapon, Bane)",
+      "isPresetOnly": true
+    }
+  ],
+  "ritesOfWar": [
+    {
+      "id": "row-realspace-raid",
+      "name": "Real Space Raid",
+      "lore": "Dark Eldar unify to strike hard and fast under darkness emerging from hidden Webway portals.",
+      "restrictions": [
+        "Must include at least 2 different Troops choices.",
+        "Must include at least 2 different HQ choices.",
+        "Must include a Webway Gate."
+      ],
+      "benefits": [
+        "Night Fighting is automatically in effect (choose Dawn or Dusk) without rolling.",
+        "Webway Gates cost 0 pts.",
+        "Each HQ unit may generate a Warlord Trait as if they were your Warlord. All HQ units count as your Warlord."
+      ]
+    },
+    {
+      "id": "row-black-heart",
+      "name": "Kabal of the Black Heart",
+      "lore": "Oldest and greatest Kabal under Supreme Overlord Asdrubael Vect.",
+      "restrictions": [
+        "May not include units with the Coven keyword.",
+        "If Asdrubael Vect on Dias of Destruction is in your army, he must be your Warlord.",
+        "Must include at least 1 Archon."
+      ],
+      "benefits": [
+        "Archon units become Limited: 3 per Detachment (instead of 1).",
+        "Kabalite units may include an additional 15 models (max 20 models per unit).",
+        "Gains access to Asdrubael Vect on Dias of Destruction."
+      ],
+      "specialUnits": [
+        "unit-vect"
+      ]
+    },
+    {
+      "id": "row-poisoned-tongue",
+      "name": "Kabal of the Poisoned Tongue",
+      "lore": "Led by Lady Malys, masters of duplicity and venomous intrigue.",
+      "restrictions": [
+        "May only include units with Kabal or Mercenary keywords.",
+        "Must include 1 Archon or Lady Malys.",
+        "May not include regular Kabalite units.",
+        "If Lady Malys is included, she must be your Warlord."
+      ],
+      "benefits": [
+        "May field Kabalite Trueborn as Troops choices.",
+        "Gains access to Lady Malys.",
+        "All weapons with Poison (X) improve value of X by 1 (to a max of 2+)."
+      ],
+      "specialUnits": [
+        "unit-malys"
+      ]
+    },
+    {
+      "id": "row-sky-serpents",
+      "name": "The Sky Serpent Corsairs",
+      "lore": "Dark Eldar Corsairs commanded by Duke Traevelliath Sliscus.",
+      "restrictions": [
+        "Must include Duke Sliscus or an Archon. If Duke Sliscus is included, he must be Warlord.",
+        "Must include at least 2 units with the Aircraft type.",
+        "May only include units with Kabal, Mercenary, or Corsair keywords."
+      ],
+      "benefits": [
+        "Gains access to Duke Sliscus.",
+        "May field Razorwing Jetfighters as Elites choices.",
+        "May field Voidraven Bombers as Heavy Support choices.",
+        "May include units from Codex Supplement Corsairs gaining Dark Eldar keyword and Power from Pain."
+      ],
+      "specialUnits": [
+        "unit-sliscus"
+      ]
+    },
+    {
+      "id": "row-cult-of-strife",
+      "name": "The Cult of Strife",
+      "lore": "Most influential Wych Cult, led by Lelith Hesperax.",
+      "restrictions": [
+        "May only include units with Wych Cult or Mercenary keywords.",
+        "Must include 1 Succubus or Lelith Hesperax (if included, must be Warlord).",
+        "Must include 2 Blood Brides units.",
+        "Wych, Succubus, and Blood Bride units may NOT purchase Combat Drugs."
+      ],
+      "benefits": [
+        "May field Blood Brides as Troops choices.",
+        "Hekatarii Blades gain Rending (6+).",
+        "Blood Bride units may include an additional 15 models (max 20 models per unit)."
+      ]
+    },
+    {
+      "id": "row-prophets-of-flesh",
+      "name": "The Prophets of Flesh",
+      "lore": "Favoured Coven of Urien Rakarth, masters of fleshcrafting and anatomical horror.",
+      "restrictions": [
+        "May only include units with Coven or Mercenary keywords.",
+        "Must include 1 Haemonculus or Urien Rakarth (if included, must be Warlord).",
+        "Must include 2 Wracks units and 1 Grotesque unit."
+      ],
+      "benefits": [
+        "Haemonculus units become Limited: 3 per Detachment.",
+        "Gains access to Urien Rakarth.",
+        "May field Grotesque units as Troops choices (gain Support Squad).",
+        "Any Coven unit may purchase Hardened Chitin for 3pts/model (4+ Armour Save)."
+      ],
+      "specialUnits": [
+        "unit-urien"
+      ]
+    },
+    {
+      "id": "row-ynnari-sect",
+      "name": "Ynnari Sect",
+      "lore": "Followers of Ynnead seeking to awaken the God of Death and eradicate Slaanesh.",
+      "restrictions": [
+        "May not take Relic Wargear.",
+        "May not take Warlord Traits except those granted by this Rite of War.",
+        "May NOT include: Avatar of Khaine, Coven units, Mandrakes, Drazhar, Kheradruakh, Vect, Baron Sathonyx, Duke Sliscus, or Craftworld Phoenix Lords."
+      ],
+      "benefits": [
+        "Primary Detachment may include units from Craftworlds, Dark Eldar, Corsairs & Exodites.",
+        "All units gain Ynnari keyword.",
+        "Replaces Battle Focus and Power from Pain with Strength from Death (+1 S and +1 T whenever any unit dies in a turn).",
+        "Access to Revenant Psychic Discipline and Ynnari Warlord Traits.",
+        "Gains access to Yvraine (140pts), Visarch (120pts), and Yncarne (235pts)."
+      ],
+      "specialUnits": [
+        "unit-yvraine",
+        "unit-visarch",
+        "unit-yncarne"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-archon",
+      "name": "Archon",
+      "role": "HQ",
+      "points": 90,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Archon": {
+          "M": "6\"",
+          "WS": 7,
+          "BS": 7,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "A": 3,
+          "I": 6,
+          "Ld": 10,
+          "Sv": "4+",
+          "Inv": "5++/ 2++*"
+        }
+      },
+      "defaultWargear": [
+        "Ghost Plate",
+        "Close Combat Weapon",
+        "Splinter Pistol",
+        "Power Sword",
+        "Shadow Field",
+        "Plasma Grenades"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Overlords Court",
+        "Character",
+        "Limit: 1 Per Detachment"
+      ],
+      "options": [
+        {
+          "id": "opt-arc-whip",
+          "name": "Exchange Power Sword for Electro Corrosive Whip",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-arc-agonizer",
+          "name": "Exchange Power Sword for Agoniser",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-arc-huskblade",
+          "name": "Exchange Power Sword for Huskblade",
+          "cost": 20,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-arc-venom",
+          "name": "Exchange Power Sword for Venom Blade",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-arc-stinger",
+          "name": "Exchange Splinter Pistol for Stinger Pistol",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-arc-blast",
+          "name": "Exchange Splinter Pistol for Blast Pistol",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-arc-neuro",
+          "name": "Exchange Splinter Pistol for Neuro Disruptor",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-arc-blaster",
+          "name": "Take Blaster",
+          "cost": 15,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-arc-ff",
+          "name": "Take Force Field",
+          "cost": 15,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-arc-soultrap",
+          "name": "Take Soul Trap",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-arc-drugs",
+          "name": "Take Combat Drugs",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-arc-trophies",
+          "name": "Take Dark Trophies",
+          "cost": 5,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-arc-phantasm",
+          "name": "Take Phantasm Grenades",
+          "cost": 5,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Kabal",
+        "Archon"
+      ],
+      "subfactionCategory": "Kabal",
+      "allowedWarlordTraitCategories": [
+        "Kabal"
+      ],
+      "limitPerDetachment": 1
+    },
+    {
+      "id": "unit-succubus",
+      "name": "Succubus",
+      "role": "HQ",
+      "points": 85,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Succubus": {
+          "M": "6\"",
+          "WS": 8,
+          "BS": 6,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "A": 3,
+          "I": 6,
+          "Ld": 10,
+          "Sv": "6+",
+          "Inv": "4++*"
+        }
+      },
+      "defaultWargear": [
+        "Wych Suit",
+        "Close Combat Weapon",
+        "Agoniser",
+        "Archite Glaive",
+        "Haywire Grenades"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Fleet",
+        "Character",
+        "Limit: 1 Per Detachment"
+      ],
+      "options": [
+        {
+          "id": "opt-suc-pistol",
+          "name": "Exchange Agoniser for Splinter Pistol",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "quotaGroup": "succubus_weapon_swap",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-suc-stinger",
+          "name": "Exchange Agoniser for Stinger Pistol",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "succubus_weapon_swap",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-suc-blast",
+          "name": "Exchange Agoniser for Blast Pistol",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "quotaGroup": "succubus_weapon_swap",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-suc-neuro",
+          "name": "Exchange Agoniser for Neuro Disruptor",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "quotaGroup": "succubus_weapon_swap",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-suc-hydra",
+          "name": "Exchange Archite Glaive & Agoniser for 2 Hydra Gauntlets",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "succubus_weapon_swap",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-suc-flail",
+          "name": "Exchange Archite Glaive & Agoniser for 2 Razorflail",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "succubus_weapon_swap",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-suc-shardnet",
+          "name": "Exchange Archite Glaive & Agoniser for Shardnet and Impaler",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "succubus_weapon_swap",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-suc-drugs",
+          "name": "Take Combat Drugs",
+          "cost": 10,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Wych Cult",
+        "Succubus"
+      ],
+      "subfactionCategory": "Wych Cult",
+      "allowedWarlordTraitCategories": [
+        "Wych Cult"
+      ],
+      "limitPerDetachment": 1
+    },
+    {
+      "id": "unit-haemonculus",
+      "name": "Haemonculus",
+      "role": "HQ",
+      "points": 80,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Haemonculus": {
+          "M": "6\"",
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "A": 3,
+          "I": 6,
+          "Ld": 10,
+          "Sv": "6+"
+        }
+      },
+      "defaultWargear": [
+        "Gnarled Skin",
+        "Close Combat Weapon",
+        "Ichor Injector",
+        "Scissor Hand",
+        "Splinter Pistol",
+        "Clone Field",
+        "Phantasm Grenade"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Firing Protocols (2)",
+        "Feel No Pain (5+)",
+        "Character",
+        "Limit: 1 Per Detachment"
+      ],
+      "options": [
+        {
+          "id": "opt-haem-ancient",
+          "name": "Upgrade to Haemonculus Ancient (+1 WS, +1 T, +1 W, +1 A, Battle-Hardened)",
+          "cost": 30,
+          "type": "upgrade_character"
+        },
+        {
+          "id": "opt-haem-stinger",
+          "name": "Exchange Splinter Pistol for Stinger Pistol",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-haem-blast",
+          "name": "Exchange Splinter Pistol for Blast Pistol",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-haem-neuro",
+          "name": "Exchange Splinter Pistol for Neuro Disruptor",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-haem-fleshg",
+          "name": "Exchange Scissor Hand for Flesh Gauntlet",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-haem-mindphase",
+          "name": "Exchange Scissor Hand for Mind Phase Gauntlet",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-haem-scalpel",
+          "name": "Exchange Scissor Hand for Macro Scalpel",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-haem-psword",
+          "name": "Exchange Scissor Hand for Power Sword",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-haem-agonizer",
+          "name": "Exchange Scissor Hand for Agonizer",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-haem-hex",
+          "name": "Exchange Ichor Injector for Hexrifle",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-haem-liq",
+          "name": "Exchange Ichor Injector for Liquifier Gun",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-haem-osse",
+          "name": "Exchange Ichor Injector for Ossefactor",
+          "cost": 5,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Coven",
+        "Haemonculus"
+      ],
+      "subfactionCategory": "Coven",
+      "allowedWarlordTraitCategories": [
+        "Coven"
+      ],
+      "limitPerDetachment": 1
+    },
+    {
+      "id": "unit-lelith",
+      "name": "Lelith Hesperax",
+      "role": "HQ",
+      "points": 105,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Lelith Hesperax": {
+          "M": "6\"",
+          "WS": 9,
+          "BS": 6,
+          "S": 3,
+          "T": 3,
+          "W": 4,
+          "A": 4,
+          "I": 7,
+          "Ld": 10,
+          "Sv": "6+",
+          "Inv": "4++*"
+        }
+      },
+      "defaultWargear": [
+        "Wych Suit",
+        "Close Combat Weapon",
+        "2 Hekatarii Blades",
+        "Barbed Hair",
+        "Plasma Grenades"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Fleet",
+        "Furious Charge",
+        "Deadly Arms",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Wych Cult",
+        "Succubus",
+        "Lelith Hesperax",
+        "Unique"
+      ],
+      "isUnique": true,
+      "presetWarlordTrait": "wt-leagues-apart",
+      "limitPerArmy": 1
+    },
+    {
+      "id": "unit-sathonyx",
+      "name": "Baron Sathonyx",
+      "role": "HQ",
+      "points": 85,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Baron Sathonyx": {
+          "M": "12\"",
+          "WS": 5,
+          "BS": 5,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "A": 3,
+          "I": 5,
+          "Ld": 9,
+          "Sv": "6+",
+          "Inv": "2++*/ 4++*"
+        }
+      },
+      "defaultWargear": [
+        "Wych Suit",
+        "Hell Glaive",
+        "Shadow Field",
+        "Skyboard",
+        "Twilight Shroud",
+        "Bones of the Seer"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Deep Strike",
+        "Hammer of Wrath (1)",
+        "Fly",
+        "Hit & Run",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Baron Sathonyx",
+        "Unique"
+      ],
+      "isUnique": true,
+      "presetWarlordTrait": "wt-lord-hellion",
+      "limitPerArmy": 1
+    },
+    {
+      "id": "unit-kheradruakh",
+      "name": "Kheradruakh 'The Decapitator'",
+      "role": "HQ",
+      "points": 90,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Kheradruakh": {
+          "M": "7\"",
+          "WS": 8,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "A": 3,
+          "I": 6,
+          "Ld": 10,
+          "Sv": "-",
+          "Inv": "5++"
+        }
+      },
+      "defaultWargear": [
+        "Bale Blast",
+        "Decapitator"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Deep Strike",
+        "Infiltrate",
+        "Daemon",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Kheradruakh 'The Decapitator'",
+        "Unique"
+      ],
+      "isUnique": true,
+      "presetWarlordTrait": "wt-hunter-of-heads",
+      "limitPerArmy": 1
+    },
+    {
+      "id": "unit-drazhar",
+      "name": "Drazhar",
+      "role": "HQ",
+      "points": 115,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Drazhar": {
+          "M": "6\"",
+          "WS": 7,
+          "BS": 7,
+          "S": 4,
+          "T": 4,
+          "W": 4,
+          "A": 4,
+          "I": 7,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Incubus Warsuit",
+        "Demi-Klaives"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Feel No Pain (5+)",
+        "Counter Attack",
+        "Furious Charge",
+        "Hit & Run",
+        "Battle-Hardened",
+        "Mercenary Blade",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Drazhar",
+        "Unique"
+      ],
+      "isUnique": true,
+      "cannotBeWarlord": true,
+      "limitPerArmy": 1
+    },
+    {
+      "id": "unit-kabalites",
+      "name": "Kabalites",
+      "role": "Troops",
+      "points": 55,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 11,
+      "stats": {
+        "Kabalite": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 1,
+          "I": 5,
+          "Ld": 7,
+          "Sv": "5+"
+        },
+        "Sybarite": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 2,
+          "I": 5,
+          "Ld": 8,
+          "Sv": "5+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Sybarite",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "Splinter Rifle",
+            "Splinter Pistol",
+            "Close combat weapon",
+            "Kabalite Armour",
+            "Plasma Grenades"
+          ]
+        },
+        {
+          "name": "Kabalite",
+          "count": 4,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Splinter Rifle",
+            "Close combat weapon",
+            "Kabalite Armour",
+            "Plasma Grenades"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Kabalite Armour",
+        "Splinter Rifle",
+        "Close combat weapon",
+        "Plasma Grenades"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision"
+      ],
+      "options": [
+        {
+          "id": "opt-kab-add5",
+          "name": "Add 5 additional Kabalite models",
+          "cost": 55,
+          "type": "add_model"
+        },
+        {
+          "id": "opt-kab-darklance",
+          "name": "Exchange Splinter Rifle for Dark Lance (1 in every 10 models)",
+          "cost": 25,
+          "type": "exchange_weapon",
+          "quotaGroup": "kabalite_heavy",
+          "quotaPerModels": 10,
+          "quotaAllowance": 1,
+          "minSquadSize": 10
+        },
+        {
+          "id": "opt-kab-cannon",
+          "name": "Exchange Splinter Rifle for Splinter Cannon (1 in every 10 models)",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "kabalite_heavy",
+          "quotaPerModels": 10,
+          "quotaAllowance": 1,
+          "minSquadSize": 10
+        },
+        {
+          "id": "opt-kab-blaster",
+          "name": "Exchange Splinter Rifle for Blaster (1 in every 5 models)",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "quotaGroup": "kabalite_special",
+          "quotaPerModels": 5,
+          "quotaAllowance": 1,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-kab-shredder",
+          "name": "Exchange Splinter Rifle for Shredder (1 in every 5 models)",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "quotaGroup": "kabalite_special",
+          "quotaPerModels": 5,
+          "quotaAllowance": 1,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-kab-syb-blast",
+          "name": "Sybarite: Exchange Splinter Pistol for Blast Pistol",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-kab-syb-phantasm",
+          "name": "Sybarite: Take Phantasm Grenade",
+          "cost": 5,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-kab-syb-psword",
+          "name": "Sybarite: Exchange CCW for Power Sword",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-kab-syb-agonizer",
+          "name": "Sybarite: Exchange CCW for Agonizer",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-kab-syb-venom",
+          "name": "Sybarite: Exchange CCW for Venom Blade",
+          "cost": 5,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Kabal",
+        "Kabalites"
+      ]
+    },
+    {
+      "id": "unit-wyches",
+      "name": "Wyches",
+      "role": "Troops",
+      "points": 85,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 15,
+      "stats": {
+        "Wych": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 1,
+          "I": 5,
+          "Ld": 7,
+          "Sv": "6+",
+          "Inv": "4++*"
+        },
+        "Hekatrix": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 2,
+          "I": 5,
+          "Ld": 8,
+          "Sv": "6+",
+          "Inv": "4++*"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Hekatrix",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "Hekatarii Blade",
+            "Splinter Pistol",
+            "Wych Suit",
+            "Plasma Grenades"
+          ]
+        },
+        {
+          "name": "Wych",
+          "count": 4,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Hekatarii Blade",
+            "Splinter Pistol",
+            "Wych Suit",
+            "Plasma Grenades"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Wych Suit",
+        "Hekatarii Blade",
+        "Splinter Pistol",
+        "Plasma Grenades"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Fleet"
+      ],
+      "options": [
+        {
+          "id": "opt-wych-add5",
+          "name": "Add 5 additional Wych models",
+          "cost": 75,
+          "type": "add_model"
+        },
+        {
+          "id": "opt-wych-hydra",
+          "name": "Exchange Blades & Pistol for 2 Hydra Gauntlets (1 in every 5 models)",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "quotaGroup": "wych_cult_weapons",
+          "quotaPerModels": 5,
+          "quotaAllowance": 1,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-wych-flail",
+          "name": "Exchange Blades & Pistol for 2 Razor Flail (1 in every 5 models)",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "wych_cult_weapons",
+          "quotaPerModels": 5,
+          "quotaAllowance": 1,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-wych-net",
+          "name": "Exchange Blades & Pistol for Shard Net & Impaler (1 in every 5 models)",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "wych_cult_weapons",
+          "quotaPerModels": 5,
+          "quotaAllowance": 1,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-wych-hek-blast",
+          "name": "Hekatrix: Exchange Splinter Pistol for Blast Pistol",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-wych-hek-phantasm",
+          "name": "Hekatrix: Take Phantasm Grenade",
+          "cost": 5,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-wych-drugs",
+          "name": "Unit: Take Combat Drugs",
+          "cost": 15,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-wych-hek-psword",
+          "name": "Hekatrix: Exchange Blade for Power Sword",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-wych-hek-agonizer",
+          "name": "Hekatrix: Exchange Blade for Agonizer",
+          "cost": 15,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Wych Cult",
+        "Wyches"
+      ]
+    },
+    {
+      "id": "unit-wracks",
+      "name": "Wracks",
+      "role": "Troops",
+      "points": 50,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 10,
+      "stats": {
+        "Wrack": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 4,
+          "W": 1,
+          "A": 1,
+          "I": 4,
+          "Ld": 7,
+          "Sv": "6+"
+        },
+        "Acothyst": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 4,
+          "W": 1,
+          "A": 2,
+          "I": 4,
+          "Ld": 8,
+          "Sv": "6+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Acothyst",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "2 Wrack Blades",
+            "Gnarled Skin"
+          ]
+        },
+        {
+          "name": "Wrack",
+          "count": 4,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "2 Wrack Blades",
+            "Gnarled Skin"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "2 Wrack Blades",
+        "Gnarled Skin"
+      ],
+      "specialRules": [
+        "Eldar Reflexes",
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Feel No Pain (5+)"
+      ],
+      "options": [
+        {
+          "id": "opt-wrk-add5",
+          "name": "Add 5 additional Wrack models",
+          "cost": 50,
+          "type": "add_model"
+        },
+        {
+          "id": "opt-wrk-liq",
+          "name": "Take Liquefier Gun (1 in every 5 models)",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "wrack_special",
+          "quotaPerModels": 5,
+          "quotaAllowance": 1,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-wrk-osse",
+          "name": "Take Ossefactor (1 in every 5 models)",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "wrack_special",
+          "quotaPerModels": 5,
+          "quotaAllowance": 1,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-wrk-aco-psword",
+          "name": "Acothyst: Exchange 1 Wrack Blade for Power Sword",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-wrk-aco-agonizer",
+          "name": "Acothyst: Exchange 1 Wrack Blade for Agonizer",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-wrk-aco-whip",
+          "name": "Acothyst: Exchange 1 Wrack Blade for Electro Corrosive Whip",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-wrk-aco-scissor",
+          "name": "Acothyst: Exchange 1 Wrack Blade for Scissor Hands",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-wrk-aco-fleshg",
+          "name": "Acothyst: Exchange 1 Wrack Blade for Flesh Gauntlet",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-wrk-aco-mindphase",
+          "name": "Acothyst: Exchange 1 Wrack Blade for Mindphase Gauntlet",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-wrk-aco-liq",
+          "name": "Acothyst: Take Liquefier Gun",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "quotaGroup": "wrack_aco_ranged",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-wrk-aco-osse",
+          "name": "Acothyst: Take Ossefactor",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "quotaGroup": "wrack_aco_ranged",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-wrk-aco-hex",
+          "name": "Acothyst: Take Hex Rifle",
+          "cost": 10,
+          "type": "purchase_wargear",
+          "quotaGroup": "wrack_aco_ranged",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-wrk-aco-stinger",
+          "name": "Acothyst: Take Stinger Pistol",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "quotaGroup": "wrack_aco_ranged",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-wrk-aco-phantasm",
+          "name": "Acothyst: Take Phantasm Grenade",
+          "cost": 5,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Coven",
+        "Wracks"
+      ]
+    },
+    {
+      "id": "unit-trueborn",
+      "name": "Kabalite True Born",
+      "role": "Elite",
+      "points": 100,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 16,
+      "stats": {
+        "Kabalite True Born": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 5,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 2,
+          "I": 5,
+          "Ld": 8,
+          "Sv": "4+",
+          "Inv": "5++"
+        },
+        "Dracon": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 5,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 2,
+          "I": 5,
+          "Ld": 9,
+          "Sv": "4+",
+          "Inv": "5++"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Dracon",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "Ghostplate Armour",
+            "Splinter Rifle",
+            "Close combat weapon",
+            "Splinter Pistol",
+            "Plasma Grenades"
+          ]
+        },
+        {
+          "name": "Kabalite True Born",
+          "count": 4,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Ghostplate Armour",
+            "Splinter Rifle",
+            "Close combat weapon",
+            "Splinter Pistol",
+            "Plasma Grenades"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Ghostplate Armour",
+        "Splinter Rifle",
+        "Close combat weapon",
+        "Splinter Pistol",
+        "Plasma Grenades"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Relentless"
+      ],
+      "options": [
+        {
+          "id": "opt-tb-add5",
+          "name": "Add 5 additional True Born models",
+          "cost": 80,
+          "type": "add_model"
+        },
+        {
+          "id": "opt-tb-carbine",
+          "name": "Exchange Splinter Rifle for Shard Carbine (per model)",
+          "cost": 2,
+          "type": "exchange_weapon",
+          "quotaGroup": "trueborn_carbine",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-tb-darklance",
+          "name": "Exchange Splinter Rifle for Dark Lance (2 in every 5 models)",
+          "cost": 25,
+          "type": "exchange_weapon",
+          "quotaGroup": "trueborn_heavy",
+          "quotaPerModels": 5,
+          "quotaAllowance": 2,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-tb-cannon",
+          "name": "Exchange Splinter Rifle for Splinter Cannon (2 in every 5 models)",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "trueborn_heavy",
+          "quotaPerModels": 5,
+          "quotaAllowance": 2,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-tb-blaster",
+          "name": "Exchange Splinter Rifle for Blaster (2 in every 5 models)",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "quotaGroup": "trueborn_special",
+          "quotaPerModels": 5,
+          "quotaAllowance": 2,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-tb-shredder",
+          "name": "Exchange Splinter Rifle for Shredder (2 in every 5 models)",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "quotaGroup": "trueborn_special",
+          "quotaPerModels": 5,
+          "quotaAllowance": 2,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-tb-dracon-blast",
+          "name": "Dracon: Exchange Splinter Pistol for Blast Pistol",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tb-dracon-phantasm",
+          "name": "Dracon: Take Phantasm Grenade",
+          "cost": 5,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-tb-dracon-psword",
+          "name": "Dracon: Exchange CCW for Power Sword",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tb-dracon-agonizer",
+          "name": "Dracon: Exchange CCW for Agonizer",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tb-dracon-venom",
+          "name": "Dracon: Exchange CCW for Venom Blade",
+          "cost": 5,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Kabal",
+        "Kabalites True Born"
+      ]
+    },
+    {
+      "id": "unit-bloodbrides",
+      "name": "Blood Brides",
+      "role": "Elite",
+      "points": 100,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 17,
+      "stats": {
+        "Blood Bride": {
+          "M": "6\"",
+          "WS": 5,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 2,
+          "I": 5,
+          "Ld": 8,
+          "Sv": "6+",
+          "Inv": "4++*"
+        },
+        "Syren": {
+          "M": "6\"",
+          "WS": 5,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 3,
+          "I": 5,
+          "Ld": 9,
+          "Sv": "6+",
+          "Inv": "4++*"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Syren",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "Wych Suit",
+            "Hekatarii Blade",
+            "Splinter Pistol",
+            "Plasma Grenades"
+          ]
+        },
+        {
+          "name": "Blood Bride",
+          "count": 4,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Wych Suit",
+            "Hekatarii Blade",
+            "Splinter Pistol",
+            "Plasma Grenades"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Wych Suit",
+        "Hekatarii Blade",
+        "Splinter Pistol",
+        "Plasma Grenades"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Fleet",
+        "Sprint (1)"
+      ],
+      "options": [
+        {
+          "id": "opt-bb-add5",
+          "name": "Add 5 additional Blood Bride models",
+          "cost": 85,
+          "type": "add_model"
+        },
+        {
+          "id": "opt-bb-hydra",
+          "name": "Exchange Blades & Pistol for 2 Hydra Gauntlets (2 in every 5 models)",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "quotaGroup": "bloodbrides_weapons",
+          "quotaPerModels": 5,
+          "quotaAllowance": 2,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-bb-flail",
+          "name": "Exchange Blades & Pistol for 2 Razor Flail (2 in every 5 models)",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "bloodbrides_weapons",
+          "quotaPerModels": 5,
+          "quotaAllowance": 2,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-bb-shardnet",
+          "name": "Exchange Blades & Pistol for Shard Net & Impaler (2 in every 5 models)",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "bloodbrides_weapons",
+          "quotaPerModels": 5,
+          "quotaAllowance": 2,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-bb-syren-blast",
+          "name": "Syren: Exchange Splinter Pistol for Blast Pistol",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-bb-syren-phantasm",
+          "name": "Syren: Take Phantasm Grenade",
+          "cost": 5,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-bb-drugs",
+          "name": "Take Combat Drugs",
+          "cost": 15,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-bb-syren-psword",
+          "name": "Syren: Exchange Blade for Power Sword",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-bb-syren-agonizer",
+          "name": "Syren: Exchange Blade for Agonizer",
+          "cost": 15,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Wych Cult",
+        "Blood Brides"
+      ]
+    },
+    {
+      "id": "unit-haemoxytes",
+      "name": "Haemoxytes",
+      "role": "Elite",
+      "points": 85,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 14,
+      "stats": {
+        "Haemoxytes": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 5,
+          "W": 1,
+          "A": 2,
+          "I": 4,
+          "Ld": 8,
+          "Sv": "6+"
+        },
+        "Haemoxytes Acothyst": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 5,
+          "W": 1,
+          "A": 3,
+          "I": 4,
+          "Ld": 9,
+          "Sv": "6+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Haemoxytes Acothyst",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "2 Wrack Blades",
+            "Gnarled Skin"
+          ]
+        },
+        {
+          "name": "Haemoxytes",
+          "count": 4,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "2 Wrack Blades",
+            "Gnarled Skin"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "2 Wrack Blades",
+        "Gnarled Skin"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Feel No Pain (5+)",
+        "Fear (1)"
+      ],
+      "options": [
+        {
+          "id": "opt-hmx-add5",
+          "name": "Add 5 additional Haemoxytes models",
+          "cost": 70,
+          "type": "add_model"
+        },
+        {
+          "id": "opt-hmx-liq",
+          "name": "Take Liquefier Gun (2 in every 5 models)",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "haemoxytes_special",
+          "quotaPerModels": 5,
+          "quotaAllowance": 2,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-hmx-osse",
+          "name": "Take Ossefactor (2 in every 5 models)",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "haemoxytes_special",
+          "quotaPerModels": 5,
+          "quotaAllowance": 2,
+          "minSquadSize": 5
+        },
+        {
+          "id": "opt-hmx-aco-psword",
+          "name": "Acothyst: Exchange 1 Wrack Blade for Power Sword",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-hmx-aco-agonizer",
+          "name": "Acothyst: Exchange 1 Wrack Blade for Agonizer",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-hmx-aco-whip",
+          "name": "Acothyst: Exchange 1 Wrack Blade for Electro Corrosive Whip",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-hmx-aco-scissor",
+          "name": "Acothyst: Exchange 1 Wrack Blade for Scissor Hands",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-hmx-aco-fleshg",
+          "name": "Acothyst: Exchange 1 Wrack Blade for Flesh Gauntlet",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-hmx-aco-mindphase",
+          "name": "Acothyst: Exchange 1 Wrack Blade for Mindphase Gauntlet",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-hmx-aco-liq",
+          "name": "Acothyst: Take Liquefier Gun",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "quotaGroup": "haemoxytes_aco_ranged",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-hmx-aco-osse",
+          "name": "Acothyst: Take Ossefactor",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "quotaGroup": "haemoxytes_aco_ranged",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-hmx-aco-hex",
+          "name": "Acothyst: Take Hex Rifle",
+          "cost": 10,
+          "type": "purchase_wargear",
+          "quotaGroup": "haemoxytes_aco_ranged",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-hmx-aco-stinger",
+          "name": "Acothyst: Take Stinger Pistol",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "quotaGroup": "haemoxytes_aco_ranged",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-hmx-aco-phantasm",
+          "name": "Acothyst: Take Phantasm Grenade",
+          "cost": 5,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Coven",
+        "Haemoxytes"
+      ]
+    },
+    {
+      "id": "unit-incubi",
+      "name": "Incubi",
+      "role": "Elite",
+      "points": 140,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 25,
+      "stats": {
+        "Incubi": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 2,
+          "I": 5,
+          "Ld": 8,
+          "Sv": "3+"
+        },
+        "Klaive": {
+          "M": "6\"",
+          "WS": 5,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "A": 2,
+          "I": 5,
+          "Ld": 9,
+          "Sv": "3+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Klaive leader",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "Demi-Klaives",
+            "Incubi Armour"
+          ],
+          "statsKey": "Klaive"
+        },
+        {
+          "name": "Incubi",
+          "count": 4,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Klaive",
+            "Incubi Armour"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Klaive",
+        "Incubi Armour"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Zealot",
+        "Rage"
+      ],
+      "options": [
+        {
+          "id": "opt-inc-add5",
+          "name": "Add 5 additional Incubi models",
+          "cost": 125,
+          "type": "add_model"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Incubi"
+      ]
+    },
+    {
+      "id": "unit-court",
+      "name": "Court of the Archon",
+      "role": "Elite",
+      "points": 0,
+      "unitType": "Infantry",
+      "modelsCount": 0,
+      "stats": {
+        "Ur-Ghul": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 2,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "A": 2,
+          "I": 4,
+          "Ld": 10,
+          "Sv": "-"
+        },
+        "Sslyth": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "A": 2,
+          "I": 5,
+          "Ld": 8,
+          "Sv": "4+"
+        },
+        "Medusae": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "A": 1,
+          "I": 3,
+          "Ld": 10,
+          "Sv": "5+"
+        },
+        "Lhaemian": {
+          "M": "6\"",
+          "WS": 6,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "A": 2,
+          "I": 5,
+          "Ld": 8,
+          "Sv": "5+"
+        }
+      },
+      "defaultWargear": [
+        "Ur-Ghul: 2 Close Combat Weapons",
+        "Sslyth: Armoured Scales, Shard Carbine, 2 Close Combat Weapons, Splinter Pistol",
+        "Medusae: Eye Blast, Kabalite Armour",
+        "Lhaemian: Kabalite Armour, Splinter Pistol, Shaimeshi Blade"
+      ],
+      "specialRules": [
+        "Killing Beasts",
+        "Bodyguard Muscle",
+        "Limited: 1 Per Archon"
+      ],
+      "options": [
+        {
+          "id": "opt-court-urghul",
+          "name": "Add Ur-Ghul (0-5)",
+          "cost": 13,
+          "type": "custom",
+          "maxCount": 5,
+          "quotaGroup": "court_urghul",
+          "quotaMax": 5,
+          "addsModels": 1
+        },
+        {
+          "id": "opt-court-sslyth",
+          "name": "Add Sslyth (0-5)",
+          "cost": 27,
+          "type": "custom",
+          "maxCount": 5,
+          "quotaGroup": "court_sslyth",
+          "quotaMax": 5,
+          "addsModels": 1
+        },
+        {
+          "id": "opt-court-medusae",
+          "name": "Add Medusae (0-5)",
+          "cost": 38,
+          "type": "custom",
+          "maxCount": 5,
+          "quotaGroup": "court_medusae",
+          "quotaMax": 5,
+          "addsModels": 1
+        },
+        {
+          "id": "opt-court-lhaemian",
+          "name": "Add Lhaemian (0-5)",
+          "cost": 33,
+          "type": "custom",
+          "maxCount": 5,
+          "quotaGroup": "court_lhaemian",
+          "quotaMax": 5,
+          "addsModels": 1
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Court of the Archon"
+      ],
+      "limitPerDetachment": 1
+    },
+    {
+      "id": "unit-beastmaster",
+      "name": "Beast Master",
+      "role": "Elite",
+      "points": 45,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Beast Master": {
+          "M": "12\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "A": 2,
+          "I": 5,
+          "Ld": 9,
+          "Sv": "5+"
+        }
+      },
+      "defaultWargear": [
+        "Agoniser",
+        "Skyboard (Splinter Pods)",
+        "Kabalite Armour"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Hammer of Wrath (1)",
+        "Fly",
+        "Deep Strike",
+        "Beast Tamer",
+        "Driving Lash",
+        "Character",
+        "Limit: 1 Per Detachment"
+      ],
+      "options": [],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Wych Cult",
+        "Beast Master",
+        "Character",
+        "Fly"
+      ],
+      "limitPerDetachment": 1,
+      "allowedWarlordTraitCategories": [
+        "Wych Cult"
+      ]
+    },
+    {
+      "id": "unit-grotesques",
+      "name": "Grotesques",
+      "role": "Elite",
+      "points": 140,
+      "unitType": "Infantry",
+      "modelsCount": 3,
+      "maxModelsCount": 9,
+      "perModelCost": 40,
+      "stats": {
+        "Grotesques": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 5,
+          "T": 5,
+          "W": 3,
+          "A": 2,
+          "I": 4,
+          "Ld": 7,
+          "Sv": "6+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Grotesques",
+          "count": 3,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Gnarled Skin",
+            "Flesh Gauntlets",
+            "Cleavers"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Gnarled Skin",
+        "Flesh Gauntlets",
+        "Cleavers"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Regeneration",
+        "Relentless",
+        "Feel No Pain (5+)"
+      ],
+      "options": [
+        {
+          "id": "opt-grot-add",
+          "name": "Add Grotesque model (up to +6)",
+          "cost": 40,
+          "type": "add_model"
+        },
+        {
+          "id": "opt-grot-liq",
+          "name": "Exchange Cleaver for Liquefier Gun",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "grotesque_liquefier",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Coven",
+        "Grotesques"
+      ]
+    },
+    {
+      "id": "unit-mandrakes",
+      "name": "Mandrakes",
+      "role": "Elite",
+      "points": 150,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 26,
+      "stats": {
+        "Mandrake": {
+          "M": "7\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "A": 2,
+          "I": 5,
+          "Ld": 10,
+          "Sv": "-",
+          "Inv": "5++"
+        },
+        "Nightfiend": {
+          "M": "7\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "A": 3,
+          "I": 5,
+          "Ld": 10,
+          "Sv": "-",
+          "Inv": "5++"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Nightfiend",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "Bale Blast",
+            "Glimmersteel Blade"
+          ]
+        },
+        {
+          "name": "Mandrake",
+          "count": 4,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Bale Blast",
+            "Glimmersteel Blade"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Bale Blast",
+        "Glimmersteel Blade"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Deep Strike",
+        "Infiltrate",
+        "Daemon"
+      ],
+      "options": [
+        {
+          "id": "opt-man-add5",
+          "name": "Add 5 additional Mandrake models",
+          "cost": 130,
+          "type": "add_model"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Mandrakes",
+        "Daemon"
+      ]
+    },
+    {
+      "id": "unit-venom",
+      "name": "Venom",
+      "role": "Dedicated Transport",
+      "points": 40,
+      "unitType": "Jetbike",
+      "modelsCount": 1,
+      "stats": {
+        "Venom": {
+          "M": "14\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "A": 2,
+          "I": 4,
+          "Ld": 7,
+          "Sv": "3+",
+          "Capacity": 6,
+          "Inv": "5++*"
+        }
+      },
+      "transportCapacity": 6,
+      "defaultWargear": [
+        "Lightweight Plating",
+        "2 Linked Splinter Rifles",
+        "1 Splinter Cannon",
+        "Bladevanes",
+        "Flicker Fields",
+        "Eldar Crew Weapons",
+        "Retro Fire Jets"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Night Vision",
+        "Hammer of Wrath (1)",
+        "Outflank",
+        "Fleet",
+        "Fade & Fire",
+        "Relentless",
+        "Firing Protocols (3)",
+        "Fly",
+        "Deep Strike",
+        "Transport (6)",
+        "Assault Vehicle"
+      ],
+      "options": [
+        {
+          "id": "opt-ven-snares",
+          "name": "Purchase Chain Snares",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-ven-trophies",
+          "name": "Purchase Grisly Trophies",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-ven-ex-cannon",
+          "name": "Exchange 2 Linked Splinter Rifles for Splinter Cannon",
+          "cost": 5,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Transport"
+      ]
+    },
+    {
+      "id": "unit-raider",
+      "name": "Raider",
+      "role": "Dedicated Transport",
+      "points": 65,
+      "unitType": "Vehicle",
+      "modelsCount": 1,
+      "stats": {
+        "Raider": {
+          "M": "16\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 6,
+          "Front": 10,
+          "Side": 10,
+          "Rear": 10,
+          "A": 2,
+          "I": 4,
+          "Ld": 7,
+          "Capacity": 12
+        }
+      },
+      "transportCapacity": 12,
+      "defaultWargear": [
+        "Eldar Crew Weapons",
+        "Disintegrator (P)",
+        "Bladevanes",
+        "Enhanced Either Sails",
+        "Retro Fire Jets",
+        "Splinter Racks"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Night Vision",
+        "Hammer of Wrath (1)",
+        "Firing Protocols (All)",
+        "Fly",
+        "Fade & Fire",
+        "Relentless",
+        "Deep Strike",
+        "Transport (12)",
+        "Assault Vehicle"
+      ],
+      "options": [
+        {
+          "id": "opt-rai-snares",
+          "name": "Purchase Chain Snares",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-rai-trophies",
+          "name": "Purchase Grisly Trophies",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-rai-prow",
+          "name": "Purchase Shock Prow",
+          "cost": 5,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-rai-shields",
+          "name": "Purchase Night Shields",
+          "cost": 15,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-rai-phantasm",
+          "name": "Purchase Phantasm Grenade (S)",
+          "cost": 1,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-rai-darklance",
+          "name": "Exchange Disintegrator (P) for Dark Lance (P)",
+          "cost": 10,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Raider",
+        "Transport"
+      ]
+    },
+    {
+      "id": "unit-tantalus",
+      "name": "Tantalus",
+      "role": "Dedicated Transport",
+      "points": 140,
+      "unitType": "Vehicle",
+      "modelsCount": 1,
+      "stats": {
+        "Tantalus": {
+          "M": "16\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 6,
+          "Front": 10,
+          "Side": 10,
+          "Rear": 10,
+          "A": 2,
+          "I": 4,
+          "Ld": 7,
+          "Capacity": 24,
+          "Inv": "5++*"
+        }
+      },
+      "transportCapacity": 24,
+      "defaultWargear": [
+        "Eldar Crew Weapons",
+        "2 Disintegrator Cannon (P)",
+        "Enhanced Either Sails",
+        "Retro Fire Jets",
+        "Splinter Racks",
+        "Flicker Field",
+        "Bladevanes"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Night Vision",
+        "Hammer of Wrath (3)",
+        "Firing Protocols (All)",
+        "Fly",
+        "Fade & Fire",
+        "Relentless",
+        "Deep Strike",
+        "Transport (24)",
+        "Assault Vehicle",
+        "Super Heavy (2)"
+      ],
+      "options": [
+        {
+          "id": "opt-tan-snares",
+          "name": "Purchase Chain Snares",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-tan-trophies",
+          "name": "Purchase Grisly Trophies",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-tan-prow",
+          "name": "Purchase Shock Prow",
+          "cost": 5,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Tantalus",
+        "Transport"
+      ]
+    },
+    {
+      "id": "unit-razorwing-jetfighter",
+      "name": "Razorwing Jetfighter",
+      "role": "Flyer",
+      "points": 135,
+      "unitType": "Aircraft",
+      "modelsCount": 1,
+      "stats": {
+        "Razorwing Jetfighter": {
+          "M": "20-30\"",
+          "WS": 1,
+          "BS": 4,
+          "S": 6,
+          "Front": 10,
+          "Side": 10,
+          "Rear": 10,
+          "A": 0,
+          "I": 4,
+          "Ld": 7
+        }
+      },
+      "defaultWargear": [
+        "2 Disintegrator Cannons (P)",
+        "Linked Splinter Rifle (S)",
+        "Razorwing Missiles (P)",
+        "Night Shields"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Night Vision",
+        "Relentless",
+        "Hammer of Wrath (1)",
+        "Fly",
+        "Outflank",
+        "Fleet",
+        "Firing Protocols (All)",
+        "Winged Hunter"
+      ],
+      "options": [
+        {
+          "id": "opt-rw-darklance",
+          "name": "Exchange 2 Disintegrator Cannons (P) for 2 Dark Lances (P)",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-rw-cannon",
+          "name": "Exchange Linked Splinter Rifle (S) for Splinter Cannon (S)",
+          "cost": 5,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Razorwing Jetfighter"
+      ]
+    },
+    {
+      "id": "unit-voidraven",
+      "name": "Voidraven Bomber",
+      "role": "Flyer",
+      "points": 165,
+      "unitType": "Aircraft",
+      "modelsCount": 1,
+      "stats": {
+        "Voidraven Bomber": {
+          "M": "20-30\"",
+          "WS": 1,
+          "BS": 4,
+          "S": 6,
+          "Front": 11,
+          "Side": 11,
+          "Rear": 11,
+          "A": 0,
+          "I": 4,
+          "Ld": 7
+        }
+      },
+      "defaultWargear": [
+        "2 Void Lances (P)",
+        "Night Shields",
+        "Void Mine"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Night Vision",
+        "Relentless",
+        "Hammer of Wrath (1)",
+        "Fly",
+        "Outflank",
+        "Fleet",
+        "Firing Protocols (All)"
+      ],
+      "options": [
+        {
+          "id": "opt-vr-scythes",
+          "name": "Exchange 2 Void Lances (P) for 2 Dark Scythes (P)",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-vr-missiles",
+          "name": "Take Voidraven Missiles (P)",
+          "cost": 20,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Voidraven Bomber"
+      ]
+    },
+    {
+      "id": "unit-scourges",
+      "name": "Scourges",
+      "role": "Fast Attack",
+      "points": 85,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 15,
+      "stats": {
+        "Scourge": {
+          "M": "12\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 1,
+          "I": 5,
+          "Ld": 7,
+          "Sv": "4+",
+          "Inv": "5++"
+        },
+        "Solarite": {
+          "M": "12\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 2,
+          "I": 5,
+          "Ld": 8,
+          "Sv": "4+",
+          "Inv": "5++"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Solarite",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "Shard Carbine",
+            "Ghostplate Armour",
+            "Close combat weapon",
+            "Wings"
+          ]
+        },
+        {
+          "name": "Scourge",
+          "count": 4,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Shard Carbine",
+            "Ghostplate Armour",
+            "Close combat weapon",
+            "Wings"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Shard Carbine",
+        "Ghostplate Armour",
+        "Close combat weapon",
+        "Wings"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Relentless",
+        "Deep Strike",
+        "Fly",
+        "Hammer of Wrath (1)",
+        "Hit & Run"
+      ],
+      "options": [
+        {
+          "id": "opt-sc-add5",
+          "name": "Add 5 additional Scourge models",
+          "cost": 75,
+          "type": "add_model"
+        },
+        {
+          "id": "opt-sc-blaster",
+          "name": "Exchange Shard Carbine for Blaster",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "quotaGroup": "scourges_heavy",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-sc-darklance",
+          "name": "Exchange Shard Carbine for Dark Lance",
+          "cost": 25,
+          "type": "exchange_weapon",
+          "quotaGroup": "scourges_heavy",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-sc-haywire",
+          "name": "Exchange Shard Carbine for Haywire Cannon",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "quotaGroup": "scourges_heavy",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-sc-heatlance",
+          "name": "Exchange Shard Carbine for Heat Lance",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "quotaGroup": "scourges_heavy",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-sc-shredder",
+          "name": "Exchange Shard Carbine for Shredder",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "quotaGroup": "scourges_heavy",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-sc-cannon",
+          "name": "Exchange Shard Carbine for Splinter Cannon",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "scourges_heavy",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1
+        },
+        {
+          "id": "opt-sc-sol-splinter",
+          "name": "Solarite: Exchange Shard Carbine for Splinter Pistol",
+          "cost": 0,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-sc-sol-blast",
+          "name": "Solarite: Exchange Shard Carbine for Blast Pistol",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-sc-sol-psword",
+          "name": "Solarite: Take Power Sword",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "quotaGroup": "scourge_solarite_melee",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-sc-sol-agonizer",
+          "name": "Solarite: Take Agonizer",
+          "cost": 15,
+          "type": "purchase_wargear",
+          "quotaGroup": "scourge_solarite_melee",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-sc-sol-venom",
+          "name": "Solarite: Take Venom Blade",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "quotaGroup": "scourge_solarite_melee",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-sc-sol-phantasm",
+          "name": "Solarite: Take Phantasm Grenade",
+          "cost": 5,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Scourge"
+      ]
+    },
+    {
+      "id": "unit-reavers",
+      "name": "Reaver Jetbikes",
+      "role": "Fast Attack",
+      "points": 55,
+      "unitType": "Jetbike",
+      "modelsCount": 3,
+      "maxModelsCount": 12,
+      "perModelCost": 15,
+      "stats": {
+        "Reaver": {
+          "M": "14\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 4,
+          "W": 1,
+          "A": 1,
+          "I": 5,
+          "Ld": 7,
+          "Sv": "4+"
+        },
+        "Arena Champion": {
+          "M": "14\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 4,
+          "W": 1,
+          "A": 2,
+          "I": 5,
+          "Ld": 8,
+          "Sv": "4+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Arena Champion",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "Splinter Pistol",
+            "Splinter Rifle",
+            "Blade Vanes",
+            "Close combat weapons"
+          ]
+        },
+        {
+          "name": "Reaver",
+          "count": 2,
+          "maxCount": 11,
+          "canAddMore": true,
+          "wargear": [
+            "Splinter Pistol",
+            "Splinter Rifle",
+            "Blade Vanes",
+            "Close combat weapons"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Splinter Pistol",
+        "Splinter Rifle",
+        "Blade Vanes",
+        "Close combat weapons"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Hammer of Wrath (1)",
+        "Outflank",
+        "Relentless",
+        "Fleet",
+        "Fly",
+        "Skilled Riders"
+      ],
+      "options": [
+        {
+          "id": "opt-rea-add",
+          "name": "Add Reaver model (up to +9)",
+          "cost": 15,
+          "type": "add_model"
+        },
+        {
+          "id": "opt-rea-champ-psword",
+          "name": "Arena Champion: Take Power Sword",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "quotaGroup": "reaver_champ_melee",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-rea-champ-agonizer",
+          "name": "Arena Champion: Take Agonizer",
+          "cost": 15,
+          "type": "purchase_wargear",
+          "quotaGroup": "reaver_champ_melee",
+          "quotaMax": 1,
+          "maxCount": 1
+        },
+        {
+          "id": "opt-rea-blaster",
+          "name": "Exchange Splinter Rifle for Blaster (1 in every 3 models)",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "quotaGroup": "reaver_special",
+          "quotaPerModels": 3,
+          "quotaAllowance": 1,
+          "minSquadSize": 3
+        },
+        {
+          "id": "opt-rea-heatlance",
+          "name": "Exchange Splinter Rifle for Heat Lance (1 in every 3 models)",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "quotaGroup": "reaver_special",
+          "quotaPerModels": 3,
+          "quotaAllowance": 1,
+          "minSquadSize": 3
+        },
+        {
+          "id": "opt-rea-grav",
+          "name": "Take Grav Talons (1 in every 3 models)",
+          "cost": 15,
+          "type": "purchase_wargear",
+          "quotaGroup": "reaver_upgrades",
+          "quotaPerModels": 3,
+          "quotaAllowance": 1,
+          "minSquadSize": 3
+        },
+        {
+          "id": "opt-rea-caltrops",
+          "name": "Take Cluster Caltrops (1 in every 3 models)",
+          "cost": 10,
+          "type": "purchase_wargear",
+          "quotaGroup": "reaver_upgrades",
+          "quotaPerModels": 3,
+          "quotaAllowance": 1,
+          "minSquadSize": 3
+        },
+        {
+          "id": "opt-rea-drugs",
+          "name": "Take Combat Drugs",
+          "cost": 15,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Wych Cult",
+        "Reaver Jetbikes"
+      ]
+    },
+    {
+      "id": "unit-hellions",
+      "name": "Hellions",
+      "role": "Fast Attack",
+      "points": 65,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 20,
+      "perModelCost": 13,
+      "stats": {
+        "Helions": {
+          "M": "12\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "A": 1,
+          "I": 5,
+          "Ld": 7,
+          "Sv": "6+"
+        },
+        "Heliarch": {
+          "M": "12\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "A": 2,
+          "I": 5,
+          "Ld": 8,
+          "Sv": "6+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Heliarch",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "Wych suit",
+            "Hell Glaive",
+            "Skyboard (with Splinter pod)"
+          ]
+        },
+        {
+          "name": "Helions",
+          "count": 4,
+          "maxCount": 19,
+          "canAddMore": true,
+          "wargear": [
+            "Wych suit",
+            "Hell Glaive",
+            "Skyboard (with Splinter pod)"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Wych suit",
+        "Hell Glaive",
+        "Skyboard (with Splinter pod)"
+      ],
+      "specialRules": [
+        "Eldar Reflexes",
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Deep Strike",
+        "Hammer of Wrath (1)",
+        "Fly",
+        "Hit & Run",
+        "Skirmisher"
+      ],
+      "options": [
+        {
+          "id": "opt-hel-add",
+          "name": "Add Hellion model (up to +15)",
+          "cost": 13,
+          "type": "add_model"
+        },
+        {
+          "id": "opt-hel-stunclaw",
+          "name": "Heliarch: Exchange Hell Glaive for Splinter Pistol & Stun Claw",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-hel-psword",
+          "name": "Heliarch: Exchange Hell Glaive for Splinter Pistol & Power Sword",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-hel-agonizer",
+          "name": "Heliarch: Exchange Hell Glaive for Splinter Pistol & Agonizer",
+          "cost": 10,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Wych Cult",
+        "Helions"
+      ]
+    },
+    {
+      "id": "unit-razorwing-flock",
+      "name": "Razorwing Flock",
+      "role": "Fast Attack",
+      "points": 30,
+      "unitType": "Swarm",
+      "modelsCount": 3,
+      "maxModelsCount": 9,
+      "perModelCost": 10,
+      "stats": {
+        "Razorwing Flock": {
+          "M": "12\"",
+          "WS": 2,
+          "BS": 0,
+          "S": 2,
+          "T": 2,
+          "W": 4,
+          "A": 4,
+          "I": 4,
+          "Ld": 4,
+          "Sv": "-"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Razorwing Flock",
+          "count": 3,
+          "maxCount": 9,
+          "canAddMore": true,
+          "wargear": [
+            "Close Combat Weapon",
+            "Wings"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Close Combat Weapon",
+        "Wings"
+      ],
+      "specialRules": [
+        "Arena Beasts",
+        "Regeneration",
+        "Hit & Run",
+        "Move Through Cover",
+        "Deep Strike",
+        "Hammer of Wrath (1)",
+        "Fly"
+      ],
+      "options": [
+        {
+          "id": "opt-rf-add",
+          "name": "Add Razorwing Flock model (up to +6)",
+          "cost": 10,
+          "type": "add_model"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Wych Cult",
+        "Gladiator Beasts",
+        "Razorwing Flock"
+      ]
+    },
+    {
+      "id": "unit-khymerae",
+      "name": "Khymerae Pack",
+      "role": "Fast Attack",
+      "points": 35,
+      "unitType": "Beast",
+      "modelsCount": 2,
+      "maxModelsCount": 8,
+      "perModelCost": 10,
+      "stats": {
+        "Khymerae": {
+          "M": "10\"",
+          "WS": 4,
+          "BS": 0,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "A": 3,
+          "I": 6,
+          "Ld": 5,
+          "Sv": "-",
+          "Inv": "4++"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Khymerae",
+          "count": 2,
+          "maxCount": 8,
+          "canAddMore": true,
+          "wargear": [
+            "Close Combat Weapon"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Close Combat Weapon"
+      ],
+      "specialRules": [
+        "Arena Beasts",
+        "Hammer of Wrath (1)",
+        "Sprint (1)",
+        "Fleet",
+        "Move Through Cover",
+        "Otherworldly (4+ Invulnerable save)"
+      ],
+      "options": [
+        {
+          "id": "opt-khy-add",
+          "name": "Add Khymerae model (up to +6)",
+          "cost": 10,
+          "type": "add_model"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Wych Cult",
+        "Gladiator Beasts",
+        "Kymerae"
+      ]
+    },
+    {
+      "id": "unit-clawed-fiend",
+      "name": "Clawed Fiend Pack",
+      "role": "Fast Attack",
+      "points": 40,
+      "unitType": "Beast",
+      "modelsCount": 2,
+      "maxModelsCount": 8,
+      "perModelCost": 18,
+      "stats": {
+        "Clawed Fiend": {
+          "M": "10\"",
+          "WS": 4,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 2,
+          "A": 2,
+          "I": 4,
+          "Ld": 4,
+          "Sv": "5+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Clawed Fiend",
+          "count": 2,
+          "maxCount": 8,
+          "canAddMore": true,
+          "wargear": [
+            "Close Combat Weapon",
+            "Beast Hide (5+ Armour save)"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Close Combat Weapon",
+        "Beast Hide (5+ Armour save)"
+      ],
+      "specialRules": [
+        "Arena Beasts",
+        "Hammer of Wrath (1)",
+        "Sprint (1)",
+        "Fleet",
+        "Move Through Cover",
+        "Frenzy"
+      ],
+      "options": [
+        {
+          "id": "opt-cf-add",
+          "name": "Add Clawed Fiend model (up to +6)",
+          "cost": 18,
+          "type": "add_model"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Wych Cult",
+        "Gladiator Beast",
+        "Clawed Fiends"
+      ]
+    },
+    {
+      "id": "unit-ravager",
+      "name": "Ravager",
+      "role": "Heavy Support",
+      "points": 125,
+      "unitType": "Vehicle",
+      "modelsCount": 1,
+      "stats": {
+        "Ravager": {
+          "M": "16\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 6,
+          "Front": 11,
+          "Side": 11,
+          "Rear": 10,
+          "A": 4,
+          "I": 4,
+          "Ld": 7
+        }
+      },
+      "defaultWargear": [
+        "Eldar Crew Weapons",
+        "3 Disintegrator Cannon (P)",
+        "Enhanced Either Sails",
+        "Retro Fire Jets"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Night Vision",
+        "Hammer of Wrath (1)",
+        "Relentless",
+        "Firing Protocols (All)",
+        "Fly",
+        "Fade & Fire",
+        "Deep Strike"
+      ],
+      "options": [
+        {
+          "id": "opt-rav-darklance",
+          "name": "Exchange Disintegrator Cannon (P) for Dark Lance (P) (per cannon)",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "ravager_cannons",
+          "quotaMax": 3,
+          "maxCount": 3
+        },
+        {
+          "id": "opt-rav-snares",
+          "name": "Purchase Chain Snares",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-rav-trophies",
+          "name": "Purchase Grisly Trophies",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-rav-prow",
+          "name": "Purchase Shock Prow",
+          "cost": 5,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-rav-shields",
+          "name": "Purchase Night Shields",
+          "cost": 15,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Raider"
+      ]
+    },
+    {
+      "id": "unit-reaper",
+      "name": "Reaper",
+      "role": "Heavy Support",
+      "points": 100,
+      "unitType": "Vehicle",
+      "modelsCount": 1,
+      "stats": {
+        "Reaper": {
+          "M": "16\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 6,
+          "Front": 11,
+          "Side": 11,
+          "Rear": 10,
+          "A": 2,
+          "I": 4,
+          "Ld": 7
+        }
+      },
+      "defaultWargear": [
+        "Eldar Crew Weapons",
+        "1 Storm Vortex (P)",
+        "Enhanced Either Sails",
+        "Retro Fire Jets"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Night Vision",
+        "Hammer of Wrath (1)",
+        "Relentless",
+        "Firing Protocols (All)",
+        "Fly",
+        "Fade & Fire",
+        "Deep Strike"
+      ],
+      "options": [
+        {
+          "id": "opt-rep-snares",
+          "name": "Purchase Chain Snares",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-rep-trophies",
+          "name": "Purchase Grisly Trophies",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-rep-prow",
+          "name": "Purchase Shock Prow",
+          "cost": 5,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-rep-shields",
+          "name": "Purchase Night Shields",
+          "cost": 15,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Reaper"
+      ]
+    },
+    {
+      "id": "unit-talos",
+      "name": "Talos Pain Engine",
+      "role": "Heavy Support",
+      "points": 100,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Talos Pain Engine": {
+          "M": "8\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 6,
+          "T": 7,
+          "W": 4,
+          "A": 3,
+          "I": 4,
+          "Ld": 7,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Armoured Carapace",
+        "2 Splinter Cannons",
+        "2 Macro-Scalpels"
+      ],
+      "specialRules": [
+        "Power from Pain",
+        "Night Vision",
+        "Regeneration",
+        "Move Through Cover",
+        "Hammer of Wrath (1)",
+        "Fly",
+        "Feel No Pain (5+)"
+      ],
+      "options": [
+        {
+          "id": "opt-tal-ichor",
+          "name": "Exchange Macro-Scalpel for Talos Ichor Injector",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "talos_scalpels",
+          "quotaMax": 2,
+          "maxCount": 2
+        },
+        {
+          "id": "opt-tal-liq",
+          "name": "Exchange Macro-Scalpel for Linked Liquefier Gun",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "talos_scalpels",
+          "quotaMax": 2,
+          "maxCount": 2
+        },
+        {
+          "id": "opt-tal-gauntlet",
+          "name": "Exchange Macro-Scalpel for Talos Gauntlet",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "talos_scalpels",
+          "quotaMax": 2,
+          "maxCount": 2
+        },
+        {
+          "id": "opt-tal-flail",
+          "name": "Exchange Macro-Scalpel for Chain Flail",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "quotaGroup": "talos_scalpels",
+          "quotaMax": 2,
+          "maxCount": 2
+        },
+        {
+          "id": "opt-tal-haywire",
+          "name": "Exchange 2 Splinter Cannons for 2 Haywire Blasters",
+          "cost": 20,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tal-heatlance",
+          "name": "Exchange 2 Splinter Cannons for 2 Heat Lances",
+          "cost": 25,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-tal-stinger",
+          "name": "Exchange 2 Splinter Cannons for Stinger Pod",
+          "cost": 0,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Coven",
+        "Talos Pain Engine"
+      ]
+    },
+    {
+      "id": "unit-cronos",
+      "name": "Cronos Parasite Engine",
+      "role": "Heavy Support",
+      "points": 105,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Cronos Parasite Engine": {
+          "M": "8\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 6,
+          "T": 6,
+          "W": 4,
+          "A": 3,
+          "I": 4,
+          "Ld": 7,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Armoured Carapace",
+        "Spirit Siphon",
+        "Spirit Leech tentacles"
+      ],
+      "specialRules": [
+        "Power from Pain",
+        "Night Vision",
+        "Regeneration",
+        "Move Through Cover",
+        "Hammer of Wrath (1)",
+        "Reservoir of Pain",
+        "Parasite Engine",
+        "Fly",
+        "Feel No Pain (5+)"
+      ],
+      "options": [
+        {
+          "id": "opt-cro-vortex",
+          "name": "Exchange Spirit Siphon for Spirit Vortex",
+          "cost": 10,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Coven",
+        "Talos Parasite Engine"
+      ]
+    },
+    {
+      "id": "unit-webway-gate",
+      "name": "Webway Gate",
+      "role": "Fortification",
+      "points": 45,
+      "unitType": "Fortification",
+      "modelsCount": 1,
+      "stats": {
+        "Webway Gate": {
+          "M": "0\"",
+          "WS": 0,
+          "BS": 0,
+          "S": 6,
+          "Front": 10,
+          "Side": 10,
+          "Rear": 10,
+          "A": 0,
+          "I": 0,
+          "Ld": 0
+        }
+      },
+      "defaultWargear": [
+        "Mirage Field"
+      ],
+      "specialRules": [
+        "Hidden Webways",
+        "Linked Gates",
+        "Gate from Beyond"
+      ],
+      "options": [],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Mercenary",
+        "Webway Gate"
+      ]
+    },
+    {
+      "id": "unit-vect",
+      "name": "Asdrubael Vect on Dias of Destruction",
+      "role": "HQ",
+      "points": 280,
+      "unitType": "Vehicle",
+      "modelsCount": 1,
+      "stats": {
+        "Asdrubael Vect on Dias of Destruction": {
+          "M": "14\"",
+          "WS": 7,
+          "BS": 7,
+          "S": 6,
+          "Front": 11,
+          "Side": 11,
+          "Rear": 10,
+          "A": 6,
+          "I": 6,
+          "Ld": 11,
+          "Capacity": 5,
+          "Inv": "2++*"
+        }
+      },
+      "transportCapacity": 5,
+      "defaultWargear": [
+        "Eldar Crew Weapons",
+        "3 Dark Lance (Primary)",
+        "Shadow Field",
+        "Plasma Grenades",
+        "Haywire Grenades",
+        "Obsidian Orbs",
+        "Sceptre of the Dark City",
+        "Enhanced Either Sails",
+        "Retro Fire Jets",
+        "Splinter Racks"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Hammer of Wrath (1)",
+        "Firing Protocols (All)",
+        "Fly",
+        "Fade & Fire",
+        "Relentless",
+        "Deep Strike",
+        "Transport",
+        "Assault Vehicle",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Kabal",
+        "Archon",
+        "Asdrubael Vect on Dias of Destruction",
+        "Unique"
+      ],
+      "isUnique": true,
+      "presetWarlordTrait": "wt-master-of-the-dark-city",
+      "requiredRiteOfWarId": "row-black-heart",
+      "mandatoryWarlordIfIncluded": true,
+      "limitPerArmy": 1
+    },
+    {
+      "id": "unit-malys",
+      "name": "Lady Malys",
+      "role": "HQ",
+      "points": 140,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Lady Malys": {
+          "M": "6\"",
+          "WS": 7,
+          "BS": 7,
+          "S": 3,
+          "T": 3,
+          "W": 4,
+          "A": 4,
+          "I": 6,
+          "Ld": 10,
+          "Sv": "5+",
+          "Inv": "4++*"
+        }
+      },
+      "defaultWargear": [
+        "Kabalite Armour",
+        "Plasma Grenades",
+        "Close Combat Weapon",
+        "The Crystal Heart",
+        "The Lady's Blade"
+      ],
+      "specialRules": [
+        "Eldar Reflexes",
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Overlords Court",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Kabal",
+        "Archon",
+        "Lady Malys",
+        "Unique"
+      ],
+      "isUnique": true,
+      "presetWarlordTrait": "wt-precognisant",
+      "requiredRiteOfWarId": "row-poisoned-tongue",
+      "mandatoryWarlordIfIncluded": true,
+      "limitPerArmy": 1
+    },
+    {
+      "id": "unit-sliscus",
+      "name": "Duke Sliscus",
+      "role": "HQ",
+      "points": 145,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Duke Sliscus": {
+          "M": "6\"",
+          "WS": 8,
+          "BS": 7,
+          "S": 3,
+          "T": 4,
+          "W": 4,
+          "A": 4,
+          "I": 6,
+          "Ld": 10,
+          "Sv": "4+",
+          "Inv": "5++/ 2++*"
+        }
+      },
+      "defaultWargear": [
+        "Ghost Plate",
+        "Blast Pistol",
+        "Shadow Field",
+        "Plasma Grenades",
+        "Combat Drugs",
+        "2 The Serpent's Bite"
+      ],
+      "specialRules": [
+        "Power from Pain",
+        "Night Vision",
+        "Overlords Court",
+        "The Serpent's Venom",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Kabal",
+        "Archon",
+        "Duke Sliscus",
+        "Unique"
+      ],
+      "isUnique": true,
+      "presetWarlordTrait": "wt-low-orbit-raid",
+      "requiredRiteOfWarId": "row-sky-serpents",
+      "mandatoryWarlordIfIncluded": true,
+      "limitPerArmy": 1
+    },
+    {
+      "id": "unit-urien",
+      "name": "Urien Rakarth",
+      "role": "HQ",
+      "points": 145,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Urien Rakarth": {
+          "M": "6\"",
+          "WS": 6,
+          "BS": 6,
+          "S": 4,
+          "T": 5,
+          "W": 4,
+          "A": 4,
+          "I": 6,
+          "Ld": 10,
+          "Sv": "6+"
+        }
+      },
+      "defaultWargear": [
+        "Gnarled Skin",
+        "Close Combat Weapon",
+        "Ichor Injector",
+        "Clone Field"
+      ],
+      "specialRules": [
+        "She Who Thirsts",
+        "Power from Pain",
+        "Night Vision",
+        "Feel No Pain (5+)",
+        "Battle Hardened",
+        "Contempt for Death",
+        "Master of Pain",
+        "Sculptor of Torments",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Eldar",
+        "Dark Eldar",
+        "Coven",
+        "Haemonculus",
+        "Urien Rakarth",
+        "Unique"
+      ],
+      "isUnique": true,
+      "presetWarlordTrait": "wt-diabolical-sooth-sayer",
+      "requiredRiteOfWarId": "row-prophets-of-flesh",
+      "mandatoryWarlordIfIncluded": true,
+      "limitPerArmy": 1
+    },
+    {
+      "id": "unit-yvraine",
+      "name": "Yvraine, Herald of Ynnead",
+      "role": "HQ",
+      "points": 140,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Yvraine": {
+          "M": "6\"",
+          "WS": 7,
+          "BS": 6,
+          "S": 3,
+          "T": 3,
+          "W": 4,
+          "A": 4,
+          "I": 8,
+          "Ld": 10,
+          "Sv": "-",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Runesuit",
+        "Close Combat Weapon",
+        "Kha-vir, the Sword of Sorrows",
+        "Gyrinx Familiar"
+      ],
+      "specialRules": [
+        "Strength From Death",
+        "She Who Thirsts",
+        "Night Vision",
+        "Fleet",
+        "Psyker (1)",
+        "Herald of Ynnead",
+        "Dodge (4+)",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [
+        {
+          "id": "opt-pwr-unit-yvraine-ancestors-grace",
+          "name": "Psychic Power: Ancestors Grace",
+          "cost": 10,
+          "type": "psychic_power",
+          "maxCount": 1,
+          "quotaGroup": "yvraine_psychic_powers",
+          "quotaMax": 1,
+          "description": "Select a single friendly unit within 24\" of the Psyker. That unit counts as gaining the benefit of the Strength from Death special rule until the start of your next Shooting Phase even if no units were slain and removed from play this turn."
+        },
+        {
+          "id": "opt-pwr-unit-yvraine-word-of-the-phoenix",
+          "name": "Psychic Power: Word of the Phoenix",
+          "cost": 10,
+          "type": "psychic_power",
+          "maxCount": 1,
+          "quotaGroup": "yvraine_psychic_powers",
+          "quotaMax": 1,
+          "description": "Select a single friendly Infantry, Automata or Monster unit within 24\" of the Psyker. One model in the target unit heals 1 wound. If the unit has no wounds to be healed, the unit regains 1 lost model with 1 wound remaining."
+        },
+        {
+          "id": "opt-pwr-unit-yvraine-shield-of-ynnead",
+          "name": "Psychic Power: Shield of Ynnead",
+          "cost": 15,
+          "type": "psychic_power",
+          "maxCount": 1,
+          "quotaGroup": "yvraine_psychic_powers",
+          "quotaMax": 1,
+          "description": "The Psyker and any attached unit gain a 4+ Invulnerable save until the start of your next Shooting Phase."
+        },
+        {
+          "id": "opt-pwr-unit-yvraine-storm-of-whispers",
+          "name": "Psychic Power: Storm of Whispers",
+          "cost": 10,
+          "type": "psychic_power",
+          "maxCount": 1,
+          "quotaGroup": "yvraine_psychic_powers",
+          "quotaMax": 1,
+          "description": "Assault 6, 12\", S3, AP2, Ignores Cover, Pinning, Psychic Weapon."
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Ynnari",
+        "Yvraine, Herald of Ynnead",
+        "Psyker",
+        "Unique"
+      ],
+      "isUnique": true,
+      "presetWarlordTrait": "wt-favoured-ynnead",
+      "requiredRiteOfWarId": "row-ynnari-sect",
+      "limitPerArmy": 1
+    },
+    {
+      "id": "unit-visarch",
+      "name": "Visarch",
+      "role": "HQ",
+      "points": 120,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Visarch": {
+          "M": "6\"",
+          "WS": 6,
+          "BS": 6,
+          "S": 3,
+          "T": 3,
+          "W": 4,
+          "A": 4,
+          "I": 6,
+          "Ld": 10,
+          "Sv": "2+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Ancient Warsuit",
+        "Asu-Var, The Sword of Silent Screams"
+      ],
+      "specialRules": [
+        "Strength From Death",
+        "She Who Thirsts",
+        "Night Vision",
+        "Fleet",
+        "Warden of Yvraine",
+        "Furious Charge",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Eldar",
+        "Ynnari",
+        "Visarch",
+        "Character",
+        "Unique"
+      ],
+      "isUnique": true,
+      "presetWarlordTrait": "wt-master-death",
+      "requiredRiteOfWarId": "row-ynnari-sect",
+      "limitPerArmy": 1
+    },
+    {
+      "id": "unit-yncarne",
+      "name": "The Yncarne, Avatar of Ynnead",
+      "role": "Lord of War",
+      "points": 235,
+      "unitType": "Primarch",
+      "modelsCount": 1,
+      "stats": {
+        "The Yncarne, Avatar of Ynnead": {
+          "M": "7\"",
+          "WS": 7,
+          "BS": 8,
+          "S": 6,
+          "T": 6,
+          "W": 5,
+          "A": 6,
+          "I": 10,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "5++"
+        }
+      },
+      "defaultWargear": [
+        "Spirit Storm",
+        "Vilith-Zar, The Sword of Souls"
+      ],
+      "specialRules": [
+        "Strength From Death",
+        "She Who Thirsts",
+        "Bulky (4)",
+        "Relentless",
+        "Regeneration",
+        "Move through Cover",
+        "Battle-Hardened",
+        "Stubborn",
+        "Firing Protocols (3)",
+        "Daemon",
+        "Fear (1)",
+        "Inevitable Death",
+        "Preferred Enemy (Slaanesh)",
+        "Psyker (3)",
+        "Character",
+        "Limited: 1 Per Army"
+      ],
+      "options": [
+        {
+          "id": "opt-pwr-unit-yncarne-ancestors-grace",
+          "name": "Psychic Power: Ancestors Grace",
+          "cost": 10,
+          "type": "psychic_power",
+          "maxCount": 1,
+          "quotaGroup": "yncarne_psychic_powers",
+          "quotaMax": 3,
+          "description": "Select a single friendly unit within 24\" of the Psyker. That unit counts as gaining the benefit of the Strength from Death special rule until the start of your next Shooting Phase even if no units were slain and removed from play this turn."
+        },
+        {
+          "id": "opt-pwr-unit-yncarne-word-of-the-phoenix",
+          "name": "Psychic Power: Word of the Phoenix",
+          "cost": 10,
+          "type": "psychic_power",
+          "maxCount": 1,
+          "quotaGroup": "yncarne_psychic_powers",
+          "quotaMax": 3,
+          "description": "Select a single friendly Infantry, Automata or Monster unit within 24\" of the Psyker. One model in the target unit heals 1 wound. If the unit has no wounds to be healed, the unit regains 1 lost model with 1 wound remaining."
+        },
+        {
+          "id": "opt-pwr-unit-yncarne-shield-of-ynnead",
+          "name": "Psychic Power: Shield of Ynnead",
+          "cost": 15,
+          "type": "psychic_power",
+          "maxCount": 1,
+          "quotaGroup": "yncarne_psychic_powers",
+          "quotaMax": 3,
+          "description": "The Psyker and any attached unit gain a 4+ Invulnerable save until the start of your next Shooting Phase."
+        },
+        {
+          "id": "opt-pwr-unit-yncarne-storm-of-whispers",
+          "name": "Psychic Power: Storm of Whispers",
+          "cost": 10,
+          "type": "psychic_power",
+          "maxCount": 1,
+          "quotaGroup": "yncarne_psychic_powers",
+          "quotaMax": 3,
+          "description": "Assault 6, 12\", S3, AP2, Ignores Cover, Pinning, Psychic Weapon."
+        }
+      ],
+      "keywords": [
+        "Eldar",
+        "Ynnari",
+        "The Yncarne, Avatar of Ynnead",
+        "Psyker",
+        "Daemon",
+        "Character",
+        "Unique"
+      ],
+      "isUnique": true,
+      "presetWarlordTrait": "wt-avatar-of-ynnead",
+      "requiredRiteOfWarId": "row-ynnari-sect",
+      "limitPerArmy": 1
+    }
+  ],
+  "psychicPowers": [
+    {
+      "name": "Ancestors Grace",
+      "cost": 10,
+      "discipline": "Revenant Discipline",
+      "description": "Select a single friendly unit within 24\" of the Psyker. That unit counts as gaining the benefit of the Strength from Death special rule until the start of your next Shooting Phase even if no units were slain and removed from play this turn."
+    },
+    {
+      "name": "Word of the Phoenix",
+      "cost": 10,
+      "discipline": "Revenant Discipline",
+      "description": "Select a single friendly Infantry, Automata or Monster unit within 24\" of the Psyker. One model in the target unit heals 1 wound. If the unit has no wounds to be healed, the unit regains 1 lost model with 1 wound remaining."
+    },
+    {
+      "name": "Shield of Ynnead",
+      "cost": 15,
+      "discipline": "Revenant Discipline",
+      "description": "The Psyker and any attached unit gain a 4+ Invulnerable save until the start of your next Shooting Phase."
+    },
+    {
+      "name": "Storm of Whispers",
+      "cost": 10,
+      "discipline": "Revenant Discipline",
+      "description": "Assault 6, 12\", S3, AP2, Ignores Cover, Pinning, Psychic Weapon."
+    }
+  ]
+}

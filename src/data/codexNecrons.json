@@ -1,0 +1,4884 @@
+{
+  "id": "codex-necrons",
+  "name": "Codex: Necron Dynasties",
+  "version": "v5.0",
+  "faction": "Necron Dynasties",
+  "description": "Ancient mechanical dynastic overlords and immortal warriors awakened from millions of years of slumber to reclaim their galactic empire.",
+  "lore": "The Necrons are an ancient race of mechanical warriors who dominated the galaxy sixty million years ago. Having traded their mortal flesh for bodies of living metal, they slumbered in vast stasis tomb complexes across the stars. Now their tomb worlds are awakening to restore the supreme dominion of the Necron dynasties.",
+  "allegiances": [
+    "Sautekh",
+    "Szarekhan",
+    "Maynarkl",
+    "Mephrit",
+    "Nepherkh",
+    "Nihilakh",
+    "Novokh"
+  ],
+  "armySpecialRules": [
+    {
+      "name": "Command Protocols",
+      "description": "Any Necron Character unit with this special rule and any attached unit ignores the Slow & Purposeful special rule."
+    },
+    {
+      "name": "Quantum Shielding",
+      "description": "All Penetrating Hits against a model with this special rule are resolved with -1 to the Roll when Rolling on the Vehicle Damage Chart to determine the Penetrating Hits result. This is increased to -2 if the unit with this special rule also has the Super Heavy (x) special rule."
+    },
+    {
+      "name": "Destroyer Cult",
+      "description": "Units with this special rule have the Hatred special rule. You may not include more units with Destroyer Cult keyword in your army than units with the Dynasty Keyword. Destroyer Cult units may only be joined by Destroyer Cult Characters."
+    },
+    {
+      "name": "Living Metal",
+      "description": "Each time a Necron model with this special rule suffers a wound or a penetrating hit, roll a D6. On a 6, that Wound or Penetrating Hit is ignored. Living Metal does not stack with the Feel no Pain (x) special rule. If a unit has both Living Metal and Feel no Pain (x), the controlling player determines which is used for the damage mitigation roll."
+    },
+    {
+      "name": "Reanimation Protocols",
+      "description": "Each Necron unit with this special rule gains one of the following benefits:\n• At the start of each of your Movement Phases, a Necron Infantry, Jetbike, Swarm & Cavalry type unit that does not have the Character special rule in your army may return 1 slain model to the unit. The returned model returns with 1 wound remaining if it has a Wounds (W) characteristic of greater than 1. If the unit does not have any Slain models to return, 1 model in the unit may Heal 1 wound if eligible. All returned models must be placed in coherency with models that have not been returned to the unit this Phase.\n• At the start of each of your Movement Phases, Necron units with the Character special rule Heal 1 Wound.\n• Necron Automata and Walker type units gain the Regeneration special rule.\n• Necron Monster type units with this special rule may re-roll the result when rolling for the Regeneration as part of the Regeneration special rule."
+    }
+  ],
+  "wargear": [
+    {
+      "name": "Phase Shifter",
+      "category": "Defensive",
+      "description": "A model with this Wargear gains a 4+ Invulnerable save."
+    },
+    {
+      "name": "Canoptek Control Node",
+      "category": "Special",
+      "description": "A model with this wargear may join Swarm and Cavalry units with the Canoptek Keyword. Canoptek units that are attached to a unit with this special rule have the same Weapon Skill (WS) and Ballistic Skill (BS) characteristic as the model equipped with this wargear."
+    },
+    {
+      "name": "Shadow Loom",
+      "category": "Defensive",
+      "description": "A model with this wargear gains a 5+ Invulnerable save."
+    },
+    {
+      "name": "Fabricator Claw Array",
+      "category": "Special",
+      "description": "At the start of your Movement Phase, select a single friendly Infantry, Swarm, Cavalry or Jetbike unit within 6” of a model equipped with this wargear. 1 model in the target unit may Heal 1 Wound. If there are no eligible models, return 1 slain model to the unit with 1 Wound remaining within coherency of models which have not been returned to the unit this phase."
+    },
+    {
+      "name": "Phylactery",
+      "category": "Defensive",
+      "description": "Once per game, the first time a model with this wargear would be slain and removed from play, it is not. Instead, it remains on the battlefield with 1 wound remaining."
+    },
+    {
+      "name": "Gloom Prism",
+      "category": "Special",
+      "description": "A model with this Wargear has the Deny the Witch and Adamantium Will special rules."
+    },
+    {
+      "name": "Dispersion Shield",
+      "category": "Defensive",
+      "description": "A unit with this Wargear has a 4+ Invulnerable save. In addition, any enemy unit that targets a unit equipped with this wargear is treated as having the Gets Hot! Special rule on any ranged weapons that target the equipped unit."
+    },
+    {
+      "name": "Nebuloscope",
+      "category": "Ranged",
+      "description": "A unit equipped with this Wargear gains Ignores Cover on all ranged weapons it is equipped with."
+    },
+    {
+      "name": "Mindshackle Scarabs",
+      "category": "Special",
+      "description": "Enemy units within 3” of a model equipped with this wargear have -3 to their Leadership (LD) characteristic."
+    },
+    {
+      "name": "Shield Vanes",
+      "category": "Defensive",
+      "description": "A model with this Wargear gains +1 to its Armour save (SV) characteristic when targeted by a weapon with the Blast (x) or Spray special rules."
+    },
+    {
+      "name": "Translocation Shroud",
+      "category": "Mobility",
+      "description": "A model with this wargear and any attached unit gain the Deep Strike special rule."
+    },
+    {
+      "name": "Plasmacyte",
+      "category": "Special",
+      "description": "Represented by a token. Once per game, a unit with this special rule may use the Plasmacyte. The unit gains the Rage special rule until the end of the phase but gains the Gets Hot! Special rule on Melee weapons the unit is equipped with until the end of the phase."
+    },
+    {
+      "name": "Jump Pack",
+      "category": "Mobility",
+      "description": "A model equipped with this Wargear increases its Movement (M) characteristic to 12”. The equipped model gains the Hammer of Wrath (1), Fly and Deep strike special rules."
+    },
+    {
+      "name": "Tomb Blade",
+      "category": "Mobility",
+      "description": "A unit that is equipped with a Tomb Blade becomes a Jetbike type unit. In addition, it gains +1 to its Wounds (W) & Toughness (T) Characteristic. A Tomb Blade is equipped with a Linked Gauss Blaster."
+    },
+    {
+      "name": "Scarab Hive",
+      "category": "Construct",
+      "description": "May join Canoptek Scarab Swarm units and return 1 slain model at the end of the opponent Charge Phase."
+    },
+    {
+      "name": "Reanimation Beam",
+      "category": "Construct",
+      "description": "At the start of Movement Phase, select 1 friendly Necron unit within 12\" to add +1 to Living Metal rolls."
+    },
+    {
+      "name": "Empyric Overcharger",
+      "category": "Unique",
+      "description": "Bearer and any attached unit may not be targeted by Psychic Powers or Psychic Weapons."
+    },
+    {
+      "name": "Timesplinter’s Cloak",
+      "category": "Unique",
+      "description": "Confers a 3+ Invulnerable save."
+    },
+    {
+      "name": "Portal of Exile",
+      "category": "Vehicle",
+      "description": "Monolith / Obelisk weapon & transport portal system (User, AP1, Bane, Exiled)."
+    },
+    {
+      "name": "Tesseract Field",
+      "category": "Vehicle",
+      "description": "Confers a 5+ Invulnerable save; charges against this unit are disordered and terrain within 6\" is Difficult Terrain."
+    },
+    {
+      "name": "Transtemporal Force Field",
+      "category": "Vehicle",
+      "description": "Confers a 5+ Invulnerable save."
+    },
+    {
+      "name": "Containment field",
+      "category": "Construct",
+      "description": "Confers a 5+ Invulnerable save."
+    },
+    {
+      "name": "Grav Pulse",
+      "category": "Fortification",
+      "description": "All terrain (including open terrain) within 12\" of this model is treated as Difficult Terrain."
+    }
+  ],
+  "armours": [
+    {
+      "name": "Necrodermis",
+      "save": "4+",
+      "description": "The living skin of the Necrons. This confers a 4+ Armour Save."
+    },
+    {
+      "name": "Reinforced Necrodermis",
+      "save": "3+",
+      "description": "A hardened living skin heavily reinforced for nobility and advanced constructs. Confers a 3+ Armour save."
+    },
+    {
+      "name": "Sempiternal Weave",
+      "save": "2+",
+      "description": "Ancient weave conferring a 2+ Armour Save."
+    },
+    {
+      "name": "Undying Necrodermis",
+      "save": "2+",
+      "description": "Special Lychguard upgrade in The Tomb Guard rite of war conferring a 2+ Save."
+    },
+    {
+      "name": "C’tan Necrodermis",
+      "save": "3++",
+      "description": "Necrodermis shell of a Star God conferring a 3+ Invulnerable save."
+    }
+  ],
+  "relics": [
+    {
+      "name": "The Resurrection Orb",
+      "cost": 10,
+      "description": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model equipped with this Relic and any attached unit gain the Feel no Pain (5+) special rule."
+    },
+    {
+      "name": "The Veil of Darkness",
+      "cost": 30,
+      "description": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. Once per game, in your Movement Phase a model with this relic and any attached unit may be removed from the Battlefield. Place the unit back down anywhere on the Battlefield more than 9” away from any enemy models. This counts as a Normal Move for the units."
+    },
+    {
+      "name": "The Voltaic Staff",
+      "cost": 10,
+      "description": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may exchange its Staff of Light for this relic for 10pts.",
+      "weapon": {
+        "name": "The Voltaic Staff (Shooting)",
+        "type": "Assault 3",
+        "range": "18\"",
+        "strength": 5,
+        "ap": 5,
+        "rules": [
+          "Master-Crafted",
+          "Arcing (4+)"
+        ]
+      }
+    },
+    {
+      "name": "The Nightmare Shroud",
+      "cost": 25,
+      "description": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model equipped with this Relic has a 2+ Armour Save. In addition, enemy units within 3” of a model equipped with this Relic must make a Panic test at the end of the Combat Phase even if they did not lose combat."
+    },
+    {
+      "name": "The Solar Staff",
+      "cost": 15,
+      "description": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may exchange its Staff of Light for this relic for 15pts.",
+      "weapon": {
+        "name": "The Solar Staff (Shooting)",
+        "type": "Assault 3",
+        "range": "24\"",
+        "strength": 5,
+        "ap": 3,
+        "rules": [
+          "Master-Crafted",
+          "Blind"
+        ]
+      }
+    },
+    {
+      "name": "The Voidreaper",
+      "cost": 15,
+      "description": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may exchange its Voidscythe for this relic for 15pts.",
+      "weapon": {
+        "name": "The Voidreaper",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "X2",
+        "ap": 1,
+        "rules": [
+          "Master-Crafted",
+          "Murderous Strike (4+)",
+          "Bane",
+          "Unwieldy",
+          "Two-Handed"
+        ]
+      }
+    }
+  ],
+  "weapons": {
+    "Gauss": [
+      {
+        "name": "Gauss Flayer",
+        "type": "Rapid Fire 1",
+        "range": "24\"",
+        "strength": 4,
+        "ap": 5,
+        "rules": [
+          "Gauss"
+        ]
+      },
+      {
+        "name": "Gauss Reaper",
+        "type": "Assault 2",
+        "range": "18\"",
+        "strength": 4,
+        "ap": 5,
+        "rules": [
+          "Gauss"
+        ]
+      },
+      {
+        "name": "Gauss Blaster",
+        "type": "Rapid Fire 1",
+        "range": "30\"",
+        "strength": 5,
+        "ap": 4,
+        "rules": [
+          "Gauss"
+        ]
+      },
+      {
+        "name": "Gauss Cannon",
+        "type": "Heavy 3",
+        "range": "24\"",
+        "strength": 6,
+        "ap": 3,
+        "rules": [
+          "Gauss"
+        ]
+      },
+      {
+        "name": "Gauss Destructor",
+        "type": "Heavy 1",
+        "range": "48\"",
+        "strength": 9,
+        "ap": 2,
+        "rules": [
+          "Gauss"
+        ]
+      },
+      {
+        "name": "Gauss Flayer Array",
+        "type": "Heavy 5",
+        "range": "24\"",
+        "strength": 4,
+        "ap": 5,
+        "rules": [
+          "Linked",
+          "Gauss"
+        ]
+      },
+      {
+        "name": "Gauss Flux Arc",
+        "type": "Heavy 3",
+        "range": "30\"",
+        "strength": 5,
+        "ap": 3,
+        "rules": [
+          "Gauss"
+        ]
+      },
+      {
+        "name": "Linked Gauss Blaster",
+        "type": "Rapid Fire 1",
+        "range": "30\"",
+        "strength": 5,
+        "ap": 4,
+        "rules": [
+          "Linked",
+          "Gauss"
+        ]
+      },
+      {
+        "name": "Linked Gauss Flayer",
+        "type": "Rapid Fire 1",
+        "range": "24\"",
+        "strength": 4,
+        "ap": 5,
+        "rules": [
+          "Linked",
+          "Gauss"
+        ]
+      },
+      {
+        "name": "Linked Gauss Cannon",
+        "type": "Heavy 3",
+        "range": "24\"",
+        "strength": 6,
+        "ap": 3,
+        "rules": [
+          "Linked",
+          "Gauss"
+        ]
+      },
+      {
+        "name": "Feeder Mandibles",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Gauss"
+        ]
+      },
+      {
+        "name": "Gauss Slicer",
+        "type": "Rapid Fire 2",
+        "range": "24\"",
+        "strength": 4,
+        "ap": 3,
+        "rules": [
+          "Gauss"
+        ]
+      },
+      {
+        "name": "Gauss Annihilator (Beam)",
+        "type": "Heavy 3",
+        "range": "48\"",
+        "strength": 9,
+        "ap": 2,
+        "rules": [
+          "Sunder",
+          "Gauss"
+        ]
+      },
+      {
+        "name": "Gauss Annihilator (Flux)",
+        "type": "Heavy 6",
+        "range": "48\"",
+        "strength": 7,
+        "ap": 3,
+        "rules": [
+          "Skyfire",
+          "Gauss"
+        ]
+      }
+    ],
+    "Particle": [
+      {
+        "name": "Particle Caster",
+        "type": "Pistol 2",
+        "range": "12\"",
+        "strength": 4,
+        "ap": 3,
+        "rules": [
+          "Rending (6+)"
+        ]
+      },
+      {
+        "name": "Particle Beamer",
+        "type": "Assault 2",
+        "range": "18\"",
+        "strength": 4,
+        "ap": 3,
+        "rules": [
+          "Linked",
+          "Pinning",
+          "Rending (6+)"
+        ]
+      },
+      {
+        "name": "Particle Shredder",
+        "type": "Heavy 2",
+        "range": "24\"",
+        "strength": 6,
+        "ap": 3,
+        "rules": [
+          "Pinning",
+          "Linked",
+          "Rending (5+)"
+        ]
+      },
+      {
+        "name": "Particle Whip",
+        "type": "Heavy 1",
+        "range": "36\"",
+        "strength": 10,
+        "ap": 1,
+        "rules": [
+          "Blast (Large)",
+          "Ordnance"
+        ]
+      }
+    ],
+    "Enmitic": [
+      {
+        "name": "Enmitic Disintegrator Pistol",
+        "type": "Pistol 1",
+        "range": "12\"",
+        "strength": 4,
+        "ap": 5,
+        "rules": [
+          "Concussive"
+        ]
+      },
+      {
+        "name": "Enmitic Annihilator",
+        "type": "Assault 1",
+        "range": "18\"",
+        "strength": 5,
+        "ap": 5,
+        "rules": [
+          "Blast (Small)",
+          "Concussive"
+        ]
+      },
+      {
+        "name": "Enmitic Exterminator",
+        "type": "Assault 1",
+        "range": "36\"",
+        "strength": 6,
+        "ap": 5,
+        "rules": [
+          "Blast (Large)",
+          "Concussive"
+        ]
+      }
+    ],
+    "Tesla": [
+      {
+        "name": "Tesla Carbine",
+        "type": "Assault 2",
+        "range": "24\"",
+        "strength": 5,
+        "ap": 6,
+        "rules": [
+          "Arcing (6+)"
+        ]
+      },
+      {
+        "name": "Tesla Cannon",
+        "type": "Heavy 3",
+        "range": "30\"",
+        "strength": 6,
+        "ap": 6,
+        "rules": [
+          "Arcing (5+)"
+        ]
+      },
+      {
+        "name": "Tesla Sphere",
+        "type": "Assault 4",
+        "range": "24\"",
+        "strength": 7,
+        "ap": 6,
+        "rules": [
+          "Arcing (6+)",
+          "Skyfire"
+        ]
+      },
+      {
+        "name": "Linked Tesla Carbine",
+        "type": "Assault 2",
+        "range": "24\"",
+        "strength": 5,
+        "ap": 6,
+        "rules": [
+          "Linked",
+          "Arcing (6+)"
+        ]
+      },
+      {
+        "name": "Linked Tesla Destructor",
+        "type": "Assault 5",
+        "range": "36\"",
+        "strength": 7,
+        "ap": 6,
+        "rules": [
+          "Linked",
+          "Arcing (5+)"
+        ]
+      }
+    ],
+    "Phase": [
+      {
+        "name": "Hyperphase Harvester",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 2,
+        "rules": [
+          "Unwieldy",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Hyperphase Reap Blade",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 2,
+        "rules": [
+          "Unwieldy"
+        ]
+      },
+      {
+        "name": "Hyperphase Sword",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 3,
+        "rules": [
+          "Rending (6+)"
+        ]
+      },
+      {
+        "name": "Hyperphase Threshers",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 3,
+        "rules": [
+          "Shred",
+          "Specialist Weapon"
+        ]
+      }
+    ],
+    "Disintegrator": [
+      {
+        "name": "Synaptic Disintegrator",
+        "type": "Rapid Fire 1",
+        "range": "36\"",
+        "strength": 5,
+        "ap": 5,
+        "rules": [
+          "Precision Hits",
+          "Rending (6+)"
+        ]
+      }
+    ],
+    "Scythe": [
+      {
+        "name": "Warscythe",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+2",
+        "ap": 2,
+        "rules": [
+          "Unwieldy",
+          "Sweeping (1)",
+          "Two-Handed"
+        ]
+      }
+    ],
+    "Void": [
+      {
+        "name": "Voidblade",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 3,
+        "rules": [
+          "Bane",
+          "Master-Crafted"
+        ]
+      },
+      {
+        "name": "Voidscythe",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "X2",
+        "ap": 2,
+        "rules": [
+          "Bane",
+          "Master-Crafted",
+          "Unwieldy",
+          "Two-Handed"
+        ]
+      }
+    ],
+    "Ray": [
+      {
+        "name": "Death Ray",
+        "type": "Heavy 1",
+        "range": "24\"",
+        "strength": 10,
+        "ap": 1,
+        "rules": []
+      },
+      {
+        "name": "Atomiser Beam",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 6,
+        "ap": 2,
+        "rules": []
+      },
+      {
+        "name": "Doomsday Blaster (Low Power)",
+        "type": "Heavy 1",
+        "range": "24\"",
+        "strength": 8,
+        "ap": 3,
+        "rules": [
+          "Blast (Small)",
+          "Powered"
+        ]
+      },
+      {
+        "name": "Doomsday Blaster (High Power)",
+        "type": "Heavy 1",
+        "range": "48\"",
+        "strength": 10,
+        "ap": 1,
+        "rules": [
+          "Blast (Small)",
+          "Ordnance",
+          "Powered"
+        ]
+      },
+      {
+        "name": "Doomsday Cannon (Low Power)",
+        "type": "Heavy 1",
+        "range": "36\"",
+        "strength": 8,
+        "ap": 3,
+        "rules": [
+          "Blast (Small)",
+          "Powered"
+        ]
+      },
+      {
+        "name": "Doomsday Cannon (High Power)",
+        "type": "Heavy 1",
+        "range": "72\"",
+        "strength": 10,
+        "ap": 1,
+        "rules": [
+          "Blast (Small)",
+          "Ordnance",
+          "Powered"
+        ]
+      },
+      {
+        "name": "Heavy Death Ray",
+        "type": "Heavy 1",
+        "range": "36\"",
+        "strength": 10,
+        "ap": 1,
+        "rules": [
+          "Sunder"
+        ]
+      }
+    ],
+    "Heat": [
+      {
+        "name": "Heat Ray (Dispersed)",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 5,
+        "ap": 4,
+        "rules": [
+          "Spray",
+          "Variable"
+        ]
+      },
+      {
+        "name": "Heat Ray (Focussed)",
+        "type": "Heavy 1",
+        "range": "24\"",
+        "strength": 8,
+        "ap": 1,
+        "rules": [
+          "Melta",
+          "Linked",
+          "Variable"
+        ]
+      },
+      {
+        "name": "Cutting Beam",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 8,
+        "ap": 1,
+        "rules": [
+          "Melta"
+        ]
+      }
+    ],
+    "Exotic": [
+      {
+        "name": "Scouring Eye",
+        "type": "Pistol 1",
+        "range": "12\"",
+        "strength": 4,
+        "ap": 5,
+        "rules": [
+          "Precision Hits"
+        ]
+      },
+      {
+        "name": "Transdimensional Beamer",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 4,
+        "ap": 3,
+        "rules": [
+          "Bane"
+        ]
+      },
+      {
+        "name": "Transdimensional Abductor",
+        "type": "Heavy 3",
+        "range": "12\"",
+        "strength": 4,
+        "ap": 3,
+        "rules": [
+          "Bane"
+        ]
+      },
+      {
+        "name": "Portal of Exile",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 1,
+        "rules": [
+          "Bane",
+          "Exiled"
+        ]
+      },
+      {
+        "name": "Tachyon Arrow",
+        "type": "Assault 1",
+        "range": "24\"",
+        "strength": 10,
+        "ap": 1,
+        "rules": [
+          "Precision Hits",
+          "Ammo (1)"
+        ]
+      }
+    ],
+    "General Melee": [
+      {
+        "name": "Close Combat Weapon",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": "-",
+        "rules": []
+      },
+      {
+        "name": "Necron Crew Weapons",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": 4,
+        "ap": "-",
+        "rules": []
+      },
+      {
+        "name": "C’tan Close Combat Weapon",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": 6,
+        "ap": 1,
+        "rules": []
+      },
+      {
+        "name": "Automaton Claws",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 3,
+        "rules": []
+      },
+      {
+        "name": "Flayer Claws",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Shred",
+          "Rending (6+)",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Flensing Claws",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Rending (5+)",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Ophydian Claws",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Shred",
+          "Specialist Weapon"
+        ]
+      },
+      {
+        "name": "Whip Coils",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 5,
+        "rules": [
+          "Swift Strike"
+        ]
+      }
+    ],
+    "Stave": [
+      {
+        "name": "Rod of the Covenant (Shooting)",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 4,
+        "ap": 3,
+        "rules": []
+      },
+      {
+        "name": "Rod of the Covenant (Melee)",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 3,
+        "rules": [
+          "Reach"
+        ]
+      },
+      {
+        "name": "Staff of Light (Shooting)",
+        "type": "Assault 3",
+        "range": "18\"",
+        "strength": 4,
+        "ap": 4,
+        "rules": [
+          "Blind"
+        ]
+      },
+      {
+        "name": "Staff of Light (Melee)",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 4,
+        "rules": [
+          "Blind",
+          "Reach"
+        ]
+      }
+    ],
+    "Unique & Relic": [
+      {
+        "name": "Living Lightning",
+        "type": "Assault 3",
+        "range": "18\"",
+        "strength": 6,
+        "ap": 3,
+        "rules": [
+          "Arcing (6+)",
+          "Haywire (6+)",
+          "Deflagrate"
+        ]
+      },
+      {
+        "name": "Empathic Obliterator",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 4,
+        "rules": [
+          "Master-Crafted",
+          "Concussive",
+          "Bane (Infantry)"
+        ]
+      },
+      {
+        "name": "Eldritch Lance (Shooting)",
+        "type": "Assault 3",
+        "range": "18\"",
+        "strength": 6,
+        "ap": 3,
+        "rules": [
+          "Blind",
+          "Master-Crafted"
+        ]
+      },
+      {
+        "name": "Eldritch Lance (Melee)",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 3,
+        "rules": [
+          "Blind",
+          "Reach",
+          "Master-Crafted"
+        ]
+      },
+      {
+        "name": "Unmaker Gauntlet",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 1,
+        "rules": [
+          "Master-Crafted",
+          "Bane",
+          "Sunder",
+          "Haywire (2+)"
+        ]
+      },
+      {
+        "name": "Staff of Tomorrow",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 3,
+        "rules": [
+          "Bane",
+          "Master-Crafted"
+        ]
+      },
+      {
+        "name": "Obsidax",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 2,
+        "rules": [
+          "Bane",
+          "Murderous Strike (6+)",
+          "Master-Crafted"
+        ]
+      },
+      {
+        "name": "Aeonstave",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+2",
+        "ap": 2,
+        "rules": [
+          "Master-Crafted",
+          "Bane"
+        ]
+      },
+      {
+        "name": "Staff of the Destroyer (Shooting)",
+        "type": "Assault 1",
+        "range": "24\"",
+        "strength": 7,
+        "ap": 2,
+        "rules": [
+          "Master-Crafted",
+          "Sunder"
+        ]
+      },
+      {
+        "name": "Staff of the Destroyer (Melee)",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+2",
+        "ap": 2,
+        "rules": [
+          "Master-Crafted",
+          "Sunder"
+        ]
+      },
+      {
+        "name": "Gauntlet of Fire",
+        "type": "Assault 1",
+        "range": "8\"",
+        "strength": 5,
+        "ap": 4,
+        "rules": [
+          "Spray"
+        ]
+      },
+      {
+        "name": "Sceptre of Eternal Glory (Shooting)",
+        "type": "Assault 2",
+        "range": "24\"",
+        "strength": 6,
+        "ap": 2,
+        "rules": [
+          "Master-Crafted"
+        ]
+      },
+      {
+        "name": "Sceptre of Eternal Glory (Melee)",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 2,
+        "rules": [
+          "Master-Crafted"
+        ]
+      },
+      {
+        "name": "Scythe of Dust",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": 7,
+        "ap": 1,
+        "rules": [
+          "Crushing (5+)",
+          "Master-Crafted"
+        ]
+      },
+      {
+        "name": "Staff of Stars",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": 4,
+        "ap": 3,
+        "rules": [
+          "Master-Crafted",
+          "Blind"
+        ]
+      },
+      {
+        "name": "Doom Sphere",
+        "type": "Heavy 1",
+        "range": "Bombing Run",
+        "strength": 9,
+        "ap": 1,
+        "rules": [
+          "Bombing Run",
+          "Sunder"
+        ]
+      },
+      {
+        "name": "Exile Cannon",
+        "type": "Heavy 2",
+        "range": "24\"",
+        "strength": 7,
+        "ap": 2,
+        "rules": [
+          "Exile"
+        ]
+      },
+      {
+        "name": "Tesseract Singularity Chamber (Solar Fire)",
+        "type": "Heavy 3",
+        "range": "48\"",
+        "strength": 7,
+        "ap": 2,
+        "rules": [
+          "Melta",
+          "Variable"
+        ]
+      },
+      {
+        "name": "Tesseract Singularity Chamber (Particle Hurricane)",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 3,
+        "ap": 3,
+        "rules": [
+          "Spray",
+          "Bane",
+          "Variable"
+        ]
+      },
+      {
+        "name": "Tesseract Singularity Chamber (Seismic Lash)",
+        "type": "Heavy 1",
+        "range": "24\"",
+        "strength": 5,
+        "ap": 4,
+        "rules": [
+          "Blast (Large)",
+          "Pinning",
+          "Bane (Vehicles)",
+          "Quake",
+          "Variable"
+        ]
+      },
+      {
+        "name": "Anti-Matter Meteor",
+        "type": "Heavy 1",
+        "range": "72\"",
+        "strength": 8,
+        "ap": 2,
+        "rules": [
+          "Blast (Large)"
+        ]
+      },
+      {
+        "name": "Trans-Dimensional Lightning Bolt",
+        "type": "Assault 3",
+        "range": "18\"",
+        "strength": 7,
+        "ap": 3,
+        "rules": [
+          "Arcing (4+)",
+          "Haywire (4+)"
+        ]
+      },
+      {
+        "name": "Times Arrow",
+        "type": "Assault 1",
+        "range": "12\"",
+        "strength": 6,
+        "ap": 1,
+        "rules": [
+          "Bane",
+          "Precision Hits"
+        ]
+      },
+      {
+        "name": "Scythe of the Nightbringer",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "X2",
+        "ap": 1,
+        "rules": [
+          "Unwieldy",
+          "Master-Crafted",
+          "Two-Handed",
+          "Sweeping (2)",
+          "Bane"
+        ]
+      },
+      {
+        "name": "Spear of the Void Dragon (Shooting)",
+        "type": "Assault 2",
+        "range": "24\"",
+        "strength": 8,
+        "ap": 2,
+        "rules": [
+          "Arcing (4+)",
+          "Haywire (2+)"
+        ]
+      },
+      {
+        "name": "Spear of the Void Dragon (Melee)",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+2",
+        "ap": 1,
+        "rules": [
+          "Master-Crafted",
+          "Arcing (4+)",
+          "Haywire (2+)"
+        ]
+      },
+      {
+        "name": "Singularity Generators",
+        "type": "Heavy 1",
+        "range": "36\"",
+        "strength": 8,
+        "ap": 3,
+        "rules": [
+          "Blast (Large)",
+          "Ordnance"
+        ]
+      },
+      {
+        "name": "Synaptic Obliterator",
+        "type": "Heavy 1",
+        "range": "72\"",
+        "strength": 16,
+        "ap": 1,
+        "rules": [
+          "Ordnance",
+          "Macro"
+        ]
+      },
+      {
+        "name": "Transdimensional Projector",
+        "type": "Heavy 1",
+        "range": "24\"",
+        "strength": 6,
+        "ap": 4,
+        "rules": [
+          "Ordnance",
+          "Blast (Small)",
+          "Bane"
+        ]
+      },
+      {
+        "name": "Titanic Claws",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "User",
+        "ap": 2,
+        "rules": [
+          "Macro"
+        ]
+      },
+      {
+        "name": "The Voltaic Staff (Shooting)",
+        "type": "Assault 3",
+        "range": "18\"",
+        "strength": 5,
+        "ap": 5,
+        "rules": [
+          "Master-Crafted",
+          "Arcing (4+)"
+        ]
+      },
+      {
+        "name": "The Voltaic Staff (Melee)",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 4,
+        "rules": [
+          "Master-Crafted",
+          "Arcing (4+)",
+          "Reach"
+        ]
+      },
+      {
+        "name": "The Solar Staff (Shooting)",
+        "type": "Assault 3",
+        "range": "24\"",
+        "strength": 5,
+        "ap": 3,
+        "rules": [
+          "Master-Crafted",
+          "Blind"
+        ]
+      },
+      {
+        "name": "The Solar Staff (Melee)",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "+1",
+        "ap": 3,
+        "rules": [
+          "Master-Crafted",
+          "Blind",
+          "Reach"
+        ]
+      },
+      {
+        "name": "The Voidreaper",
+        "type": "Melee",
+        "range": "Melee",
+        "strength": "X2",
+        "ap": 1,
+        "rules": [
+          "Master-Crafted",
+          "Murderous Strike (4+)",
+          "Bane",
+          "Unwieldy",
+          "Two-Handed"
+        ]
+      }
+    ]
+  },
+  "warlordTraits": [
+    {
+      "id": "wt-implacable-conqueror",
+      "category": "Necron",
+      "name": "Implacable Conqueror",
+      "lore": "This warlord strides at the head of his legions.",
+      "effect": "A model with this warlord trait and any attached unit have the Relentless special rule."
+    },
+    {
+      "id": "wt-enduring-will",
+      "category": "Necron",
+      "name": "Enduring Will",
+      "lore": "No mortal weaponry will break this warlord's iron resolve.",
+      "effect": "A model with this Warlord trait gains the Feel No Pain (5+) special rule. If they already have the Feel No Pain (x) special rule, improve the value of (x) by 1 to a max of 4+."
+    },
+    {
+      "id": "wt-hyper-logical-strategist",
+      "category": "Necron",
+      "name": "Hyper Logical Strategist",
+      "lore": "The warlord can apply a filter of infallible logic to develop unbeatable strategies.",
+      "effect": "If a model with this warlord trait is in your army, you can re roll the dice when determining if a unit in reserve will arrive via Outflank or Deep Strike."
+    },
+    {
+      "id": "wt-pyrrhian-legions",
+      "category": "Anrakyr the Traveller",
+      "name": "Lord of the Pyrrhian Legions",
+      "lore": "Anrakyr's ancient legions march under his absolute command.",
+      "effect": "If this model is your Warlord, you may field Necron Immortals as Troops choices. In addition, Necron Immortals units in your army gain +1 Ballistic Skill (BS).",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-ancient-collector",
+      "category": "Trazyn the Infinite",
+      "name": "Ancient Collector Tesseracts",
+      "lore": "Trazyn releases specimen collections from stasis labyrinths directly onto the battlefield.",
+      "effect": "Once per game, if this unit is your Warlord, you may summon one of the following units: Space Marine Tactical Squad, Kroot Carnivores, or Ork Boyz. This unit is considered an allied unit and gains the Expendable Keyword. The Summoned unit is placed within 12” of Trazyn and more than 3” away from any enemy models.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-mechanical-augmentation",
+      "category": "Illuminor Szeras",
+      "name": "Mechanical Augmentation",
+      "lore": "Szeras enhances the cybernetic biology of his troops to perfection.",
+      "effect": "This unit and any unit attached to this unit while it’s your Warlord gains +1 to their Strength (S) and Toughness (T) characteristic. In addition, this unit gains the Battle-Hardened special rule.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-oblivion-court",
+      "category": "Nekrosor Ammentar",
+      "name": "Lord of the Oblivion Court",
+      "lore": "Ammentar channels the corruptive madness of the Destroyer curse into his retinues.",
+      "effect": "If this model is your Warlord, it gains the Command Protocols special rule. In addition, Cryptek units are considered to have the Destroyer Cult keyword.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-stars-are-right",
+      "category": "Orikan the Diviner",
+      "name": "The Stars are Right",
+      "lore": "Orikan calculates the cosmic alignment to siphon boundless cosmic power.",
+      "effect": "From turn 2 onwards, Orikan may become empowered if he is your Warlord. To become Empowered, Orikan must roll 3D6 at the start of each of your Movement phases. If any of the Dice are a 5+, Orikan becomes Empowered for the rest of the game, improving Weapon Skill (WS), Ballistic Skill (BS), Attacks (A) and Initiative (I) characteristics to 7.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-splinter-of-madness",
+      "category": "Kutlahk the World Killer",
+      "name": "Splinter of Madness",
+      "lore": "Kutlahk's blood-frenzy terrifies foes and drives his troops to relentless butchery.",
+      "effect": "This unit and any attached unit automatically pass Pinning and Panic tests. During the Combat Phase, roll a D6. On a roll of a 5+, this unit and any attached unit gain +1 to their Attack (A) characteristic.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-eternal-engines",
+      "category": "Toholk the Blinded",
+      "name": "Eternal Engines",
+      "lore": "Toholk optimizes the targeting matrices of the dynasty's war machines.",
+      "effect": "If Toholk the Blinded is your Warlord, friendly Necron Vehicle and Aircraft type units in your army gain +1 to their Ballistic Skill (BS) characteristic.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-lord-of-the-storm",
+      "category": "Imotekh the Stormlord",
+      "name": "Lord of the Storm",
+      "lore": "Imotekh summons electrical hurricanes that strike the enemy's vital elements.",
+      "effect": "During the first battle round, before the first turn begins, select a single enemy unit on the battlefield. It takes D6+2 Strength 6, AP6 automatic hits. Wound and Save rolls are taken as normal against these hits.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-necron-command-codes",
+      "category": "The Silent King",
+      "name": "Necron Command Codes",
+      "lore": "The supreme command codes of the Silent King override all local dynasty subroutines.",
+      "effect": "This unit may be included in any Necron army but must be the Warlord when included in any army. If included in an army that is not Szarekhan, it does not gain the benefit of the Allegiance: Szarekhan special rule. In addition, all Necron units in your army count as being under the effects of the Command Protocols special rule.",
+      "isPresetOnly": true
+    }
+  ],
+  "ritesOfWar": [
+    {
+      "id": "row-necrons-decurion",
+      "name": "Necron Decurion",
+      "lore": "The standard Necron legion force organized into an unbreakable phalanx around a lord and monolith.",
+      "restrictions": [
+        "Your army must include 1 Necron Lord who must be your Warlord.",
+        "Your army must include at least 2 Necron Warrior units and 1 Necron Immortals unit.",
+        "Your army must include 1 Monolith."
+      ],
+      "benefits": [
+        "Necron units with the Command Protocols special rule now affect friendly units within 6” in addition to attached units (measured from the hull if a Catacomb Command Barge).",
+        "For each Necron Lord in your Army, you may field 1 unit of Necron Immortals without taking up a Force Organization Slot."
+      ]
+    },
+    {
+      "id": "row-cult-of-the-destroyer",
+      "name": "Cult of the Destroyer",
+      "lore": "A fanatical host of battle-crazed machines determined to eliminate all organic life in the galaxy.",
+      "restrictions": [
+        "You may only include units in your army with the Destroyer Cult keyword.",
+        "You may not purchase Relic Wargear for your army."
+      ],
+      "benefits": [
+        "You are not required to field Dynasty units in your army as required by the Destroyer Cult special rule.",
+        "You may field Lokhust Destroyers as Troops choices.",
+        "You may field Skorpehk Destroyers as Elites choices."
+      ]
+    },
+    {
+      "id": "row-hands-of-the-triarchy",
+      "name": "Hands of the Triarchy",
+      "lore": "The impartial judges of Necron society mustered in strength under the direct will of the Silent King.",
+      "restrictions": [
+        "Your army must include at least 2 units of Triarch Praetorians.",
+        "You may only include units in your army with the Triarch, Canoptek, and Dynastic Agents keywords.",
+        "If the Silent King is in your army, he must be the Warlord."
+      ],
+      "benefits": [
+        "Triarch Praetorians may be fielded as Troops Choices instead of Elite choices.",
+        "You may field the Silent King as a HQ choice instead of a Lord of War Choice.",
+        "Ghost Ark, Night Scythe, Doom Scythe, Monolith, and Tesseract Vault gain the Triarch keyword."
+      ]
+    },
+    {
+      "id": "row-the-tomb-guard",
+      "name": "The Tomb Guard",
+      "lore": "The entire honoured bodyguard of Lychguard gathered in force to defend their lord's crypt in desperation.",
+      "restrictions": [
+        "Your army must include at least 2 units of Necron Lychguard.",
+        "Your army must include at least 1 Necron Lord and 1 Royal Warden unit.",
+        "A Necron Lord must be your Warlord."
+      ],
+      "benefits": [
+        "Necron Lychguard may be fielded as Troops choices.",
+        "You may field 2 Crypteks and Royal Warden units per HQ slot.",
+        "Necron Lychguard in your army may purchase Undying Necrodermis for 2pts per model (grants a 2+ Save)."
+      ]
+    },
+    {
+      "id": "row-canoptek-guardians",
+      "name": "Canoptek Guardians",
+      "lore": "A scurrying wave of living metal constructs and automata unleashed under the oversight of Cryptek technomancers.",
+      "restrictions": [
+        "You must include at least 2 units of Canoptek Wraiths and at least 1 unit of Canoptek Spyders.",
+        "Your army must include at least 1 Cryptek unit who must be your Warlord.",
+        "Your army may only include units with the Canoptek keyword."
+      ],
+      "benefits": [
+        "You may field Canoptek Spyders as Troops choices.",
+        "Ignore the Support Squad special rule on Cryptek units in your army.",
+        "Cryptek units in your army gain the Canoptek keyword."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-nec-lord",
+      "name": "Necron Lord",
+      "role": "HQ",
+      "points": 45,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Necron Lord": {
+          "M": "6\"",
+          "WS": 5,
+          "BS": 5,
+          "S": 5,
+          "T": 5,
+          "W": 3,
+          "A": 3,
+          "I": 2,
+          "Ld": 9,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Staff of Light"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Character",
+        "Limit: 1 Per Detachment"
+      ],
+      "options": [
+        {
+          "id": "opt-nl-overlord",
+          "name": "Upgrade to Necron Overlord (+1 WS, +1 W, +1 A, +1 Ld, Tachyon Arrow, Battle-Hardened)",
+          "cost": 30,
+          "type": "upgrade_character"
+        },
+        {
+          "id": "opt-nl-ccb",
+          "name": "Take Catacomb Command Barge (Cavalry, Fly, Gauss Cannon)",
+          "cost": 20,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-nl-ccb-tesla",
+          "name": "Exchange Gauss Cannon for Tesla Cannon",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-nl-sword",
+          "name": "Exchange Staff of Light for Hyperphase Sword",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-nl-voidblade",
+          "name": "Exchange Staff of Light for Voidblade",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-nl-warscythe",
+          "name": "Exchange Staff of Light for Warscythe",
+          "cost": 15,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-nl-voidscythe",
+          "name": "Exchange Staff of Light for Voidscythe",
+          "cost": 25,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-nl-scarabs",
+          "name": "Take Mindshackle Scarabs",
+          "cost": 15,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-nl-phylactery",
+          "name": "Take Phylactery",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-nl-shifter",
+          "name": "Take Phase Shifter",
+          "cost": 15,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-nl-shroud",
+          "name": "Take Translocation Shroud",
+          "cost": 15,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "[Dynasty]",
+        "Necron Lord"
+      ],
+      "limitPerDetachment": 1,
+      "allowedWarlordTraitCategories": [
+        "Necron"
+      ]
+    },
+    {
+      "id": "unit-royal-warden",
+      "name": "Royal Warden",
+      "role": "HQ",
+      "points": 30,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Royal Warden": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "A": 2,
+          "I": 2,
+          "Ld": 9,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Gauss Blaster",
+        "Hyperphase Sword"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Character",
+        "Support Squad",
+        "Royal Retainers"
+      ],
+      "options": [
+        {
+          "id": "opt-rw-scarabs",
+          "name": "Take Mindshackle Scarabs",
+          "cost": 15,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-rw-shifter",
+          "name": "Take Phase Shifter",
+          "cost": 15,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "[Dynasty]",
+        "Royal Warden"
+      ],
+      "allowedWarlordTraitCategories": [
+        "Necron"
+      ]
+    },
+    {
+      "id": "unit-cryptek",
+      "name": "Cryptek",
+      "role": "HQ",
+      "points": 35,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Cryptek": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "A": 2,
+          "I": 2,
+          "Ld": 9,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Staff of Light",
+        "Canoptek Control Node"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Character",
+        "Support Squad",
+        "Thrall Guards"
+      ],
+      "options": [
+        {
+          "id": "opt-cr-chrono",
+          "name": "Upgrade to Chronomancer (5+ Invul, +1 I)",
+          "cost": 15,
+          "type": "upgrade_character",
+          "maxCount": 1,
+          "quotaGroup": "cryptek_discipline",
+          "quotaMax": 1
+        },
+        {
+          "id": "opt-cr-psycho",
+          "name": "Upgrade to Psychomancer (Fear (4))",
+          "cost": 20,
+          "type": "upgrade_character",
+          "maxCount": 1,
+          "quotaGroup": "cryptek_discipline",
+          "quotaMax": 1
+        },
+        {
+          "id": "opt-cr-techno",
+          "name": "Upgrade to Technomancer (Jump Pack, Repair / Revive 1 model)",
+          "cost": 20,
+          "type": "upgrade_character",
+          "maxCount": 1,
+          "quotaGroup": "cryptek_discipline",
+          "quotaMax": 1
+        },
+        {
+          "id": "opt-cr-geomancer",
+          "name": "Upgrade to Geomancer (Grants Heavy Cover / 4+ Cover)",
+          "cost": 15,
+          "type": "upgrade_character",
+          "maxCount": 1,
+          "quotaGroup": "cryptek_discipline",
+          "quotaMax": 1
+        },
+        {
+          "id": "opt-cr-plasmancer",
+          "name": "Upgrade to Plasmancer (Living Lightning)",
+          "cost": 10,
+          "type": "upgrade_character",
+          "maxCount": 1,
+          "quotaGroup": "cryptek_discipline",
+          "quotaMax": 1
+        },
+        {
+          "id": "opt-cr-scarabs",
+          "name": "Take Mindshackle Scarabs",
+          "cost": 15,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-cr-phylactery",
+          "name": "Take Phylactery",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-cr-shifter",
+          "name": "Take Phase Shifter",
+          "cost": 15,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-cr-shroud",
+          "name": "Take Translocation Shroud",
+          "cost": 15,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Dynastic Agents",
+        "Cryptek"
+      ],
+      "allowedWarlordTraitCategories": [
+        "Necron"
+      ]
+    },
+    {
+      "id": "unit-lokhust-lord",
+      "name": "Lokhust Destroyer Lord",
+      "role": "HQ",
+      "points": 65,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Lokhust Destroyer Lord": {
+          "M": "6\"",
+          "WS": 5,
+          "BS": 5,
+          "S": 5,
+          "T": 6,
+          "W": 4,
+          "A": 3,
+          "I": 2,
+          "Ld": 9,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Staff of Light"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Destroyer Cult",
+        "Relentless",
+        "Hammer of Wrath (1)",
+        "Fly",
+        "Character",
+        "Expendable",
+        "Limit: 1 Per Detachment"
+      ],
+      "options": [
+        {
+          "id": "opt-ldl-sword",
+          "name": "Exchange Staff of Light for Hyperphase Sword",
+          "cost": 0,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-ldl-voidblade",
+          "name": "Exchange Staff of Light for Voidblade",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-ldl-warscythe",
+          "name": "Exchange Staff of Light for Warscythe",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-ldl-voidscythe",
+          "name": "Exchange Staff of Light for Voidscythe",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-ldl-scarabs",
+          "name": "Take Mindshackle Scarabs",
+          "cost": 15,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-ldl-phylactery",
+          "name": "Take Phylactery",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-ldl-shifter",
+          "name": "Take Phase Shifter",
+          "cost": 15,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Destroyer Cult",
+        "Lokhust Destroyer Lord"
+      ],
+      "limitPerDetachment": 1,
+      "allowedWarlordTraitCategories": [
+        "Necron"
+      ]
+    },
+    {
+      "id": "unit-skorpekh-lord",
+      "name": "Skorpekh Destroyer Lord",
+      "role": "HQ",
+      "points": 85,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Skorpekh Destroyer Lord": {
+          "M": "6\"",
+          "WS": 5,
+          "BS": 5,
+          "S": 5,
+          "T": 6,
+          "W": 4,
+          "A": 3,
+          "I": 2,
+          "Ld": 9,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Enmitic Annihilator",
+        "Flensing Claw",
+        "Hyperphase Harvester"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Destroyer Cult",
+        "Relentless",
+        "Hammer of Wrath (1)",
+        "Character",
+        "Expendable",
+        "Limit: 1 Per Detachment"
+      ],
+      "options": [
+        {
+          "id": "opt-sdl-scarabs",
+          "name": "Take Mindshackle Scarabs",
+          "cost": 15,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-sdl-phylactery",
+          "name": "Take Phylactery",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-sdl-shifter",
+          "name": "Take Phase Shifter",
+          "cost": 15,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Destroyer Cult",
+        "Skorpekh Destroyer Lord"
+      ],
+      "limitPerDetachment": 1,
+      "allowedWarlordTraitCategories": [
+        "Necron"
+      ]
+    },
+    {
+      "id": "unit-anrakyr",
+      "name": "Anrakyr the Traveller",
+      "role": "HQ",
+      "points": 105,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Anrakyr the Traveller": {
+          "M": "6\"",
+          "WS": 6,
+          "BS": 5,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "A": 4,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Warscythe",
+        "Tachyon Arrow",
+        "Phase Shifter"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Mind of the Machine",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Necron Lord",
+        "Anrakyr the Traveller",
+        "Unique"
+      ],
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "wt-pyrrhian-legions"
+    },
+    {
+      "id": "unit-trazyn",
+      "name": "Trazyn the Infinite",
+      "role": "HQ",
+      "points": 115,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Trazyn the Infinite": {
+          "M": "6\"",
+          "WS": 6,
+          "BS": 5,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "A": 4,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Empathic Obliterator",
+        "Phase Shifter"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Surrogate Hosts",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Necron Lord",
+        "Trazyn the Infinite",
+        "Unique"
+      ],
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "wt-ancient-collector"
+    },
+    {
+      "id": "unit-szeras",
+      "name": "Illuminor Szeras",
+      "role": "HQ",
+      "points": 95,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Illuminor Szeras": {
+          "M": "6\"",
+          "WS": 5,
+          "BS": 5,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "A": 3,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Empyric Overcharger",
+        "Eldritch Lance",
+        "Canoptek Control Node"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Rites of Reanimation",
+        "Move Through Cover",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Cryptek",
+        "Illuminor Szeras",
+        "Unique",
+        "Dynastic Agents"
+      ],
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "wt-mechanical-augmentation"
+    },
+    {
+      "id": "unit-ammentar",
+      "name": "Nekrosor Ammentar",
+      "role": "HQ",
+      "points": 180,
+      "unitType": "Cavalry",
+      "modelsCount": 1,
+      "stats": {
+        "Nekrosor Ammentar": {
+          "M": "12\"",
+          "WS": 6,
+          "BS": 5,
+          "S": 6,
+          "T": 6,
+          "W": 5,
+          "A": 4,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Unmaker Gauntlet",
+        "Ophydian Claws",
+        "Hyperphase Threshers",
+        "2 Enmitic Disintegrator Pistols"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Destroyer Cult",
+        "Hammer of Wrath (1)",
+        "Sudden Strike (2)",
+        "Outflank",
+        "Relentless",
+        "Fade & Fire",
+        "Fleet",
+        "Fly",
+        "Expendable",
+        "Infectious Murder-Madness",
+        "Nekrosor’s Crusaders",
+        "Phasing Monster",
+        "Deep Strike",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Destroyer Cult",
+        "Nekrosor Ammentar",
+        "Skorpekh Destroyer Lord",
+        "Unique"
+      ],
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "wt-oblivion-court"
+    },
+    {
+      "id": "unit-orikan",
+      "name": "Orikan the Diviner",
+      "role": "HQ",
+      "points": 90,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Orikan the Diviner": {
+          "M": "6\"",
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "A": 3,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "5++"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Staff of Tomorrow",
+        "Canoptek Control Node"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Prescient Strikes",
+        "Chronometron",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Cryptek",
+        "Orikan the Diviner",
+        "Unique",
+        "Dynastic Agents"
+      ],
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "wt-stars-are-right"
+    },
+    {
+      "id": "unit-kutlahk",
+      "name": "Kutlahk the World Killer",
+      "role": "HQ",
+      "points": 90,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Kutlahk the World Killer": {
+          "M": "6\"",
+          "WS": 6,
+          "BS": 5,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "A": 4,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "2+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Sempiternal Weave",
+        "Phase Shifter",
+        "Obsidax",
+        "Staff of Light",
+        "Phylactery"
+      ],
+      "specialRules": [
+        "Allegiance: Maynarkh",
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "[Maynarkh]",
+        "Necron Lord",
+        "Kutlahk the World Killer",
+        "Unique"
+      ],
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "wt-splinter-of-madness"
+    },
+    {
+      "id": "unit-toholk",
+      "name": "Toholk the Blinded",
+      "role": "HQ",
+      "points": 110,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Toholk the Blinded": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "A": 3,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "3++"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Aeonstave",
+        "Canoptek Control Node",
+        "Transdimensional Beamer",
+        "Timesplinter’s Cloak"
+      ],
+      "specialRules": [
+        "Allegiance: Maynarkh",
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Chronomancer",
+        "Technomancer",
+        "Eternal Engines",
+        "Character",
+        "Thrall Guards",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "[Maynarkh]",
+        "Cryptek",
+        "Toholk the Blinded",
+        "Unique"
+      ],
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "wt-eternal-engines"
+    },
+    {
+      "id": "unit-imotekh",
+      "name": "Imotekh the Stormlord",
+      "role": "HQ",
+      "points": 125,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Imotekh the Stormlord": {
+          "M": "6\"",
+          "WS": 6,
+          "BS": 6,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "A": 4,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Staff of the Destroyer",
+        "Gauntlet of Fire",
+        "Phase Shifter"
+      ],
+      "specialRules": [
+        "Allegiance: Sautekh",
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Battle-Hardened",
+        "Stubborn",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "[Sautekh]",
+        "Necron Lord",
+        "Imotekh the Stormlord",
+        "Unique"
+      ],
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "wt-lord-of-the-storm"
+    },
+    {
+      "id": "unit-zahndrek-obyron",
+      "name": "Nemesor Zahndrek & Vargard Obyron",
+      "role": "HQ",
+      "points": 105,
+      "unitType": "Infantry",
+      "modelsCount": 2,
+      "stats": {
+        "Nemesor Zahndrek": {
+          "M": "6\"",
+          "WS": 5,
+          "BS": 5,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "A": 4,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "4++"
+        },
+        "Vargard Obyron": {
+          "M": "6\"",
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "A": 3,
+          "I": 2,
+          "Ld": 9,
+          "Sv": "3+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Nemesor Zahndrek",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "Reinforced Necrodermis",
+            "Staff of Light",
+            "Phase Shifter"
+          ]
+        },
+        {
+          "name": "Vargard Obyron",
+          "count": 1,
+          "maxCount": 1,
+          "canAddMore": false,
+          "wargear": [
+            "Reinforced Necrodermis",
+            "Warscythe"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Zahndrek: Reinforced Necrodermis, Staff of Light, Phase Shifter",
+        "Obyron: Reinforced Necrodermis, Warscythe"
+      ],
+      "specialRules": [
+        "Allegiance: Sautekh",
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Eternal Madness",
+        "Transient Madness",
+        "The Vargards Duty",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "[Sautekh]",
+        "Necron Lord",
+        "Nemesor Zahndrek & Vargard Obyron",
+        "Unique"
+      ],
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "cannotBeWarlord": true
+    },
+    {
+      "id": "unit-silent-king",
+      "name": "The Silent King",
+      "role": "Lord of War",
+      "points": 350,
+      "unitType": "Cavalry",
+      "modelsCount": 3,
+      "stats": {
+        "The Silent King on Dias of Dominion": {
+          "M": "12\"",
+          "WS": 6,
+          "BS": 6,
+          "S": 6,
+          "T": 7,
+          "W": 7,
+          "A": 5,
+          "I": 6,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "4++"
+        },
+        "Triarch Menhir": {
+          "M": "12\"",
+          "WS": 1,
+          "BS": 4,
+          "S": 5,
+          "T": 7,
+          "W": 3,
+          "A": 1,
+          "I": 1,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "The Silent King on Dias of Dominion",
+          "count": 1,
+          "maxCount": 1,
+          "isLeader": true,
+          "canAddMore": false,
+          "wargear": [
+            "Reinforced Necrodermis",
+            "Sceptre of Eternal Glory",
+            "Scythe of Dust",
+            "Staff of Stars",
+            "Phase Shifter"
+          ]
+        },
+        {
+          "name": "Triarch Menhir",
+          "count": 2,
+          "maxCount": 2,
+          "canAddMore": false,
+          "wargear": [
+            "Reinforced Necrodermis",
+            "Atomiser Beam"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Sceptre of Eternal Glory",
+        "Scythe of Dust",
+        "Staff of Stars",
+        "Phase Shifter",
+        "Atomiser Beam"
+      ],
+      "specialRules": [
+        "Allegiance: Szarekhan",
+        "Reanimation Protocols",
+        "Living Metal",
+        "Command Protocols",
+        "Phaeron of the Blades",
+        "Phaeron of the Stars",
+        "Outflank",
+        "Fade & Fire",
+        "Relentless",
+        "Hammer of Wrath (1)",
+        "Fleet",
+        "Fly",
+        "Battle-Hardened",
+        "Stubborn",
+        "Character",
+        "Limit: 1 Per Army"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "[Dynasty]",
+        "Necron Lord",
+        "The Silent King",
+        "Unique"
+      ],
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "mandatoryWarlordIfIncluded": true,
+      "presetWarlordTrait": "wt-necron-command-codes"
+    },
+    {
+      "id": "unit-nec-warriors",
+      "name": "Necron Warriors",
+      "role": "Troops",
+      "points": 120,
+      "unitType": "Infantry",
+      "modelsCount": 10,
+      "maxModelsCount": 20,
+      "perModelCost": 12,
+      "stats": {
+        "Necron Warriors": {
+          "M": "6\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "A": 1,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "4+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Necron Warriors",
+          "count": 10,
+          "maxCount": 20,
+          "canAddMore": true,
+          "wargear": [
+            "Necrodermis",
+            "Gauss Flayer",
+            "Close Combat Weapons"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Necrodermis",
+        "Gauss Flayer",
+        "Close Combat Weapons"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful"
+      ],
+      "options": [
+        {
+          "id": "opt-war-add-models",
+          "name": "Add additional Necron Warrior models (up to +10)",
+          "cost": 12,
+          "type": "add_model",
+          "maxCount": 10
+        },
+        {
+          "id": "opt-war-reapers",
+          "name": "All models exchange Gauss Flayer for Gauss Reapers",
+          "cost": 0,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "[Dynasty]",
+        "Necron Warriors"
+      ]
+    },
+    {
+      "id": "unit-canoptek-scarabs",
+      "name": "Canoptek Scarab Swarms",
+      "role": "Troops",
+      "points": 30,
+      "unitType": "Swarm",
+      "modelsCount": 3,
+      "maxModelsCount": 12,
+      "perModelCost": 10,
+      "stats": {
+        "Canoptek Scarab Swarm": {
+          "M": "8\"",
+          "WS": 2,
+          "BS": 2,
+          "S": 2,
+          "T": 2,
+          "W": 4,
+          "A": 4,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "4+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Canoptek Scarab Swarm",
+          "count": 3,
+          "maxCount": 12,
+          "canAddMore": true,
+          "wargear": [
+            "Necrodermis",
+            "Feeder Mandibles"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Necrodermis",
+        "Feeder Mandibles"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Hit & Run",
+        "Slow & Purposeful",
+        "Move through Cover",
+        "Expendable",
+        "Support Squad"
+      ],
+      "options": [
+        {
+          "id": "opt-scarab-add-models",
+          "name": "Add additional Scarab Swarm models (up to +9)",
+          "cost": 10,
+          "type": "add_model",
+          "maxCount": 9
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Canoptek",
+        "Canoptek Scarab Swarm"
+      ]
+    },
+    {
+      "id": "unit-nec-immortals",
+      "name": "Necron Immortals",
+      "role": "Elite",
+      "points": 90,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 18,
+      "stats": {
+        "Necron Immortals": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "4+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Necron Immortals",
+          "count": 5,
+          "maxCount": 10,
+          "canAddMore": true,
+          "wargear": [
+            "Necrodermis",
+            "Gauss Blaster",
+            "Close Combat Weapons"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Necrodermis",
+        "Gauss Blaster",
+        "Close Combat Weapons"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful"
+      ],
+      "options": [
+        {
+          "id": "opt-imm-add-models",
+          "name": "Add additional Necron Immortal models (up to +5)",
+          "cost": 18,
+          "type": "add_model",
+          "maxCount": 5
+        },
+        {
+          "id": "opt-imm-tesla",
+          "name": "Exchange Gauss Blaster for Tesla Carbine",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "quotaGroup": "immortals_tesla",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1,
+          "minSquadSize": 1
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "[Dynasty]",
+        "Necron Immortals"
+      ]
+    },
+    {
+      "id": "unit-nec-lychguard",
+      "name": "Necron Lychguard",
+      "role": "Elite",
+      "points": 190,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 38,
+      "stats": {
+        "Necron Lychguard": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Necron Lychguard",
+          "count": 5,
+          "maxCount": 10,
+          "canAddMore": true,
+          "wargear": [
+            "Reinforced Necrodermis",
+            "Warscythe"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Warscythe"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful"
+      ],
+      "options": [
+        {
+          "id": "opt-lych-add-models",
+          "name": "Add additional Necron Lychguard models (up to +5)",
+          "cost": 38,
+          "type": "add_model",
+          "maxCount": 5
+        },
+        {
+          "id": "opt-lych-shields",
+          "name": "Exchange Warscythe for Hyperphase Sword and Dispersion Shield",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "quotaGroup": "lychguard_shields",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1,
+          "minSquadSize": 1
+        },
+        {
+          "id": "opt-lych-plasmacyte",
+          "name": "Take Plasmacyte",
+          "cost": 10,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "[Dynasty]",
+        "Necron Lychguard"
+      ]
+    },
+    {
+      "id": "unit-nec-deathmarks",
+      "name": "Necron Deathmarks",
+      "role": "Elite",
+      "points": 165,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 33,
+      "stats": {
+        "Necron Deathmarks": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "A": 1,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "4+",
+          "Inv": "4++"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Necron Deathmarks",
+          "count": 5,
+          "maxCount": 10,
+          "canAddMore": true,
+          "wargear": [
+            "Necrodermis",
+            "Synaptic Disintegrator",
+            "Close Combat Weapons",
+            "Phase Shifter"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Necrodermis",
+        "Synaptic Disintegrator",
+        "Close Combat Weapons",
+        "Phase Shifter"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Deep Strike",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-dm-add-models",
+          "name": "Add additional Necron Deathmarks models (up to +5)",
+          "cost": 33,
+          "type": "add_model",
+          "maxCount": 5
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Necron Deathmarks"
+      ]
+    },
+    {
+      "id": "unit-flayed-ones",
+      "name": "Necron Flayed Ones",
+      "role": "Elite",
+      "points": 75,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 15,
+      "perModelCost": 14,
+      "stats": {
+        "Necron Flayed Ones": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "A": 1,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "4+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Necron Flayed Ones",
+          "count": 5,
+          "maxCount": 15,
+          "canAddMore": true,
+          "wargear": [
+            "Necrodermis",
+            "2 Flayer Claws"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Necrodermis",
+        "2 Flayer Claws"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Deep Strike",
+        "Frenzy",
+        "Fear (1)",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-fo-add-models",
+          "name": "Add additional Necron Flayed One models (up to +10)",
+          "cost": 14,
+          "type": "add_model",
+          "maxCount": 10
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Necron Flayed Ones",
+        "Expendable"
+      ]
+    },
+    {
+      "id": "unit-triarch-praetorians",
+      "name": "Triarch Praetorians",
+      "role": "Elite",
+      "points": 185,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 37,
+      "stats": {
+        "Triarch Praetorians": {
+          "M": "12\"",
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Triarch Praetorians",
+          "count": 5,
+          "maxCount": 10,
+          "canAddMore": true,
+          "wargear": [
+            "Reinforced Necrodermis",
+            "Rod of the Covenant",
+            "Jump Pack"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Rod of the Covenant",
+        "Jump Pack"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Hammer of Wrath (1)",
+        "Deep Strike",
+        "Fly"
+      ],
+      "options": [
+        {
+          "id": "opt-tp-add-models",
+          "name": "Add additional Triarch Praetorians models (up to +5)",
+          "cost": 37,
+          "type": "add_model",
+          "maxCount": 5
+        },
+        {
+          "id": "opt-tp-voidblade",
+          "name": "All models exchange Rod of the Covenant for Voidblade and Particle Caster",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "maxCount": 1
+        },
+        {
+          "id": "opt-tp-plasmacyte",
+          "name": "Take Plasmacyte",
+          "cost": 10,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Triarch",
+        "Triarch Praetorians"
+      ]
+    },
+    {
+      "id": "unit-cryptothralls",
+      "name": "Cryptothralls",
+      "role": "Elite",
+      "points": 30,
+      "unitType": "Automata",
+      "modelsCount": 2,
+      "maxModelsCount": 6,
+      "perModelCost": 14,
+      "stats": {
+        "Cryptothralls": {
+          "M": "5\"",
+          "WS": 2,
+          "BS": 2,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "4+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Cryptothralls",
+          "count": 2,
+          "maxCount": 6,
+          "canAddMore": true,
+          "wargear": [
+            "Necrodermis",
+            "Scouring Eye",
+            "2 Close Combat Weapons"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Necrodermis",
+        "Scouring Eye",
+        "2 Close Combat Weapons"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Relentless",
+        "Move through Cover",
+        "Firing Protocols (3)",
+        "Cryptek Retinue",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-ct-add-models",
+          "name": "Add additional Cryptothrall models (up to +4)",
+          "cost": 14,
+          "type": "add_model",
+          "maxCount": 4
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Cryptothralls"
+      ]
+    },
+    {
+      "id": "unit-canoptek-spyder",
+      "name": "Canoptek Spyder",
+      "role": "Elite",
+      "points": 95,
+      "unitType": "Automata",
+      "modelsCount": 1,
+      "stats": {
+        "Canoptek Spyder": {
+          "M": "5\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 6,
+          "W": 3,
+          "A": 3,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Automaton Claws",
+        "Scarab Hive"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Relentless",
+        "Move Through Cover",
+        "Hammer of Wrath (1)",
+        "Firing Protocols (3)",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-spyder-shredder",
+          "name": "Take Particle Shredder",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-spyder-claw-array",
+          "name": "Take Fabricator Claw Array",
+          "cost": 10,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-spyder-gloom",
+          "name": "Take Gloom Prism",
+          "cost": 5,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Canoptek",
+        "Canoptek Spyder"
+      ]
+    },
+    {
+      "id": "unit-canoptek-reanimator",
+      "name": "Canoptek Reanimator",
+      "role": "Elite",
+      "points": 110,
+      "unitType": "Automata",
+      "modelsCount": 1,
+      "stats": {
+        "Canoptek Reanimator": {
+          "M": "5\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 6,
+          "W": 4,
+          "A": 3,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Automaton Claws",
+        "2 Atomiser Beams",
+        "Reanimation Beam"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Relentless",
+        "Move Through Cover",
+        "Hammer of Wrath (1)",
+        "Firing Protocols (3)",
+        "Expendable"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Canoptek",
+        "Canoptek Reanimator"
+      ]
+    },
+    {
+      "id": "unit-hexmark",
+      "name": "Hexmark Destroyer",
+      "role": "Elite",
+      "points": 60,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Hexmark Destroyer": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 5,
+          "S": 5,
+          "T": 5,
+          "W": 2,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Close Combat Weapon",
+        "6 Enmitic Disintegrator Pistols"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Cult of the Destroyer",
+        "Slow & Purposeful",
+        "Relentless",
+        "Firing Protocols (6)",
+        "Bulky (2)",
+        "Hexmark",
+        "Character",
+        "Expendable"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Destroyer Cult",
+        "Hexmark Destroyer"
+      ],
+      "allowedWarlordTraitCategories": [
+        "Necron"
+      ]
+    },
+    {
+      "id": "unit-tomb-stalker",
+      "name": "Canoptek Tomb Stalker",
+      "role": "Elite",
+      "points": 120,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Canoptek Tomb Stalker": {
+          "M": "8\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 6,
+          "W": 4,
+          "A": 3,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Automaton Claws",
+        "Gloom Prism",
+        "Gauss Slicer",
+        "Phase Shifter"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Regeneration",
+        "Move Through Cover",
+        "Hammer of Wrath (1)",
+        "Deep Strike",
+        "Expendable"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Canoptek",
+        "Canoptek Tomb Stalker"
+      ]
+    },
+    {
+      "id": "unit-ghost-ark",
+      "name": "Ghost Ark",
+      "role": "Dedicated Transport",
+      "points": 85,
+      "unitType": "Vehicle",
+      "modelsCount": 1,
+      "stats": {
+        "Ghost Ark": {
+          "M": "12\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "Front": 11,
+          "Side": 11,
+          "Rear": 11,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Capacity": 12
+        }
+      },
+      "defaultWargear": [
+        "Necron Crew Weapons",
+        "2 Gauss Flayer Array (P)"
+      ],
+      "specialRules": [
+        "Living Metal",
+        "Quantum Shielding",
+        "Relentless",
+        "Hammer of Wrath (1)",
+        "Firing Protocols (All)",
+        "Fade & Fire",
+        "Fly",
+        "Transport"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasties",
+        "Necron",
+        "[Dynasty]",
+        "Ghost Ark",
+        "Transport"
+      ],
+      "transportCapacity": 12
+    },
+    {
+      "id": "unit-night-scythe",
+      "name": "Night Scythe",
+      "role": "Flyer",
+      "points": 95,
+      "unitType": "Aircraft",
+      "modelsCount": 1,
+      "stats": {
+        "Night Scythe": {
+          "M": "20-30\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "Front": 11,
+          "Side": 11,
+          "Rear": 11,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Capacity": 15
+        }
+      },
+      "defaultWargear": [
+        "Linked Tesla Destructor (P)"
+      ],
+      "specialRules": [
+        "Living Metal",
+        "Quantum Shielding",
+        "Relentless",
+        "Outflank",
+        "Fleet",
+        "Hammer of Wrath (1)",
+        "Firing Protocols (All)",
+        "Fly",
+        "Transport"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasties",
+        "Necron",
+        "[Dynasty]",
+        "Night Scythe",
+        "Transport"
+      ],
+      "transportCapacity": 15
+    },
+    {
+      "id": "unit-doom-scythe",
+      "name": "Doom Scythe",
+      "role": "Flyer",
+      "points": 135,
+      "unitType": "Aircraft",
+      "modelsCount": 1,
+      "stats": {
+        "Doom Scythe": {
+          "M": "20-30\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "Front": 11,
+          "Side": 11,
+          "Rear": 11,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Capacity": 0
+        }
+      },
+      "defaultWargear": [
+        "Linked Tesla Destructor (P)",
+        "Heavy Death Ray (P)"
+      ],
+      "specialRules": [
+        "Living Metal",
+        "Quantum Shielding",
+        "Relentless",
+        "Outflank",
+        "Fleet",
+        "Hammer of Wrath (1)",
+        "Firing Protocols (All)",
+        "Fly"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasties",
+        "Necron",
+        "[Dynasty]",
+        "Doom Scythe"
+      ]
+    },
+    {
+      "id": "unit-night-shroud",
+      "name": "Night Shroud",
+      "role": "Flyer",
+      "points": 110,
+      "unitType": "Aircraft",
+      "modelsCount": 1,
+      "stats": {
+        "Night Shroud": {
+          "M": "20-30\"",
+          "WS": 3,
+          "BS": 4,
+          "S": 6,
+          "Front": 11,
+          "Side": 11,
+          "Rear": 11,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Capacity": 0
+        }
+      },
+      "defaultWargear": [
+        "Linked Tesla Destructor (P)",
+        "Doom Sphere"
+      ],
+      "specialRules": [
+        "Living Metal",
+        "Quantum Shielding",
+        "Relentless",
+        "Outflank",
+        "Fleet",
+        "Hammer of Wrath (1)",
+        "Firing Protocols (All)",
+        "Fly"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasties",
+        "Necron",
+        "[Dynasty]",
+        "Night Shroud"
+      ]
+    },
+    {
+      "id": "unit-tomb-blades",
+      "name": "Tomb Blades",
+      "role": "Fast Attack",
+      "points": 65,
+      "unitType": "Jetbike",
+      "modelsCount": 3,
+      "maxModelsCount": 12,
+      "perModelCost": 22,
+      "stats": {
+        "Tomb Blades": {
+          "M": "14\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 4,
+          "T": 5,
+          "W": 2,
+          "A": 1,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "4+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Tomb Blades",
+          "count": 3,
+          "maxCount": 12,
+          "canAddMore": true,
+          "wargear": [
+            "Necrodermis",
+            "Close Combat Weapons",
+            "Tomb Blade (Linked Gauss Blaster)"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Necrodermis",
+        "Close Combat Weapons",
+        "Tomb Blade (Linked Gauss Blaster)"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Hammer of Wrath (1)",
+        "Outflank",
+        "Relentless",
+        "Fade & Fire",
+        "Fleet",
+        "Fly"
+      ],
+      "options": [
+        {
+          "id": "opt-tb-add-models",
+          "name": "Add additional Tomb Blade models (up to +9)",
+          "cost": 22,
+          "type": "add_model",
+          "maxCount": 9
+        },
+        {
+          "id": "opt-tb-particle",
+          "name": "Exchange Linked Gauss Blaster for Particle Beamer",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "quotaGroup": "tomb_blades_weapons",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1,
+          "minSquadSize": 1
+        },
+        {
+          "id": "opt-tb-tesla",
+          "name": "Exchange Linked Gauss Blaster for Linked Tesla Carbine",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "tomb_blades_weapons",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1,
+          "minSquadSize": 1
+        },
+        {
+          "id": "opt-tb-shieldvanes",
+          "name": "Take Shieldvanes",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "quotaGroup": "tomb_blades_vanes",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1,
+          "minSquadSize": 1
+        },
+        {
+          "id": "opt-tb-nebuloscope",
+          "name": "Equip entire unit with Nebuloscope",
+          "cost": 5,
+          "type": "purchase_wargear",
+          "maxCount": 1,
+          "quotaGroup": "tomb_blades_optics",
+          "quotaMax": 1
+        },
+        {
+          "id": "opt-tb-shadowloom",
+          "name": "Equip entire unit with Shadowloom",
+          "cost": 10,
+          "type": "purchase_wargear",
+          "maxCount": 1,
+          "quotaGroup": "tomb_blades_optics",
+          "quotaMax": 1
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "[Dynasty]",
+        "Tomb Blades"
+      ]
+    },
+    {
+      "id": "unit-ophydian-destroyers",
+      "name": "Ophydian Destroyers",
+      "role": "Fast Attack",
+      "points": 80,
+      "unitType": "Cavalry",
+      "modelsCount": 2,
+      "maxModelsCount": 10,
+      "perModelCost": 36,
+      "stats": {
+        "Ophydian Destroyers": {
+          "M": "12\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 5,
+          "T": 5,
+          "W": 2,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Ophydian Destroyers",
+          "count": 2,
+          "maxCount": 10,
+          "canAddMore": true,
+          "wargear": [
+            "Reinforced Necrodermis",
+            "Hyperphase Threshers",
+            "Ophydian Claws"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Hyperphase Threshers",
+        "Ophydian Claws"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Destroyer Cult",
+        "Hammer of Wrath (1)",
+        "Sudden Strike (2)",
+        "Outflank",
+        "Relentless",
+        "Fade & Fire",
+        "Fleet",
+        "Fly",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-oph-add-models",
+          "name": "Add additional Ophydian Destroyer models (up to +8)",
+          "cost": 36,
+          "type": "add_model",
+          "maxCount": 8
+        },
+        {
+          "id": "opt-oph-reapblade",
+          "name": "Exchange Hyperphase Thresher and Ophydian Claws for 2 Hyperphase Reap Blades (1 in every 3 models)",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "quotaGroup": "ophydian_reap_blades",
+          "quotaPerModels": 3,
+          "quotaAllowance": 1,
+          "minSquadSize": 3
+        },
+        {
+          "id": "opt-oph-plasmacyte",
+          "name": "Take Plasmacyte",
+          "cost": 10,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Destroyer Cult",
+        "Ophydian Destroyers"
+      ]
+    },
+    {
+      "id": "unit-canoptek-wraiths",
+      "name": "Canoptek Wraiths",
+      "role": "Fast Attack",
+      "points": 130,
+      "unitType": "Cavalry",
+      "modelsCount": 3,
+      "maxModelsCount": 12,
+      "perModelCost": 42,
+      "stats": {
+        "Canoptek Wraiths": {
+          "M": "12\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 4,
+          "T": 5,
+          "W": 2,
+          "A": 4,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "4++"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Canoptek Wraiths",
+          "count": 3,
+          "maxCount": 12,
+          "canAddMore": true,
+          "wargear": [
+            "Reinforced Necrodermis",
+            "Automaton Claws",
+            "Phase Shifter"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Automaton Claws",
+        "Phase Shifter"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Hammer of Wrath (1)",
+        "Outflank",
+        "Relentless",
+        "Fade & Fire",
+        "Fleet",
+        "Fly",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-wraith-add-models",
+          "name": "Add additional Canoptek Wraiths models (up to +9)",
+          "cost": 42,
+          "type": "add_model",
+          "maxCount": 9
+        },
+        {
+          "id": "opt-wraith-caster",
+          "name": "Take Particle Caster",
+          "cost": 10,
+          "type": "purchase_wargear",
+          "quotaGroup": "wraiths_ranged",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1,
+          "minSquadSize": 1
+        },
+        {
+          "id": "opt-wraith-beamer",
+          "name": "Take Transdimensional Beamer",
+          "cost": 15,
+          "type": "purchase_wargear",
+          "quotaGroup": "wraiths_ranged",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1,
+          "minSquadSize": 1
+        },
+        {
+          "id": "opt-wraith-whipcoils",
+          "name": "Exchange Automaton Claws for Whip Coils",
+          "cost": 0,
+          "type": "exchange_weapon",
+          "quotaGroup": "wraiths_melee",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1,
+          "minSquadSize": 1
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Canoptek",
+        "Canoptek Wraiths"
+      ]
+    },
+    {
+      "id": "unit-tomb-sentinel",
+      "name": "Canoptek Tomb Sentinel",
+      "role": "Fast Attack",
+      "points": 150,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Canoptek Tomb Sentinel": {
+          "M": "8\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 7,
+          "W": 4,
+          "A": 3,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Automaton Claws",
+        "Exile Cannon",
+        "Gloom Prism",
+        "Phase Shifter"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Hammer of Wrath (1)",
+        "Move Through Cover",
+        "Deep Strike",
+        "Expendable"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Fly",
+        "Canoptek",
+        "Canoptek Tomb Sentinel"
+      ]
+    },
+    {
+      "id": "unit-canoptek-acanthrites",
+      "name": "Canoptek Acanthrites",
+      "role": "Fast Attack",
+      "points": 140,
+      "unitType": "Cavalry",
+      "modelsCount": 3,
+      "maxModelsCount": 12,
+      "perModelCost": 47,
+      "stats": {
+        "Canoptek Acanthrites": {
+          "M": "12\"",
+          "WS": 2,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "A": 4,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Canoptek Acanthrites",
+          "count": 3,
+          "maxCount": 12,
+          "canAddMore": true,
+          "wargear": [
+            "Reinforced Necrodermis",
+            "Automaton Claws",
+            "Cutting Beam",
+            "Voidblade"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Automaton Claws",
+        "Cutting Beam",
+        "Voidblade"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Hammer of Wrath (1)",
+        "Outflank",
+        "Relentless",
+        "Fade & Fire",
+        "Fleet",
+        "Fly",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-acanth-add-models",
+          "name": "Add additional Canoptek Acanthrites models (up to +9)",
+          "cost": 47,
+          "type": "add_model",
+          "maxCount": 9
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Canoptek",
+        "Canoptek Acanthrites"
+      ]
+    },
+    {
+      "id": "unit-lokhust-destroyers",
+      "name": "Lokhust Destroyers",
+      "role": "Heavy Support",
+      "points": 85,
+      "unitType": "Infantry",
+      "modelsCount": 2,
+      "maxModelsCount": 8,
+      "perModelCost": 44,
+      "stats": {
+        "Lokhust Destroyer": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 5,
+          "T": 5,
+          "W": 2,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Lokhust Destroyer",
+          "count": 2,
+          "maxCount": 8,
+          "canAddMore": true,
+          "wargear": [
+            "Gauss Cannon",
+            "Reinforced Necrodermis"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Gauss Cannon",
+        "Reinforced Necrodermis"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Cult of the Destroyer",
+        "Slow & Purposeful",
+        "Relentless",
+        "Fly",
+        "Bulky (2)",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-ld-add-models",
+          "name": "Add additional Lokhust Destroyer models (up to +6)",
+          "cost": 44,
+          "type": "add_model",
+          "maxCount": 6
+        },
+        {
+          "id": "opt-ld-heavy-destroyer",
+          "name": "Include 1 Lokhust Heavy Destroyer model (M6\" WS4 BS4 S5 T6 W3 A2 I2 Ld10 Sv3+, Reinforced Necrodermis, Enmitic Exterminator)",
+          "cost": 50,
+          "type": "custom",
+          "maxCount": 1,
+          "addsModels": 1
+        },
+        {
+          "id": "opt-ld-destructor",
+          "name": "Lokhust Heavy Destroyer exchange Enmitic Exterminator for Gauss Destructor",
+          "cost": 15,
+          "type": "exchange_weapon",
+          "maxCount": 1
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Destroyer Cult",
+        "Lokhust Destroyers"
+      ]
+    },
+    {
+      "id": "unit-skorpekh-destroyers",
+      "name": "Skorpekh Destroyers",
+      "role": "Heavy Support",
+      "points": 70,
+      "unitType": "Infantry",
+      "modelsCount": 2,
+      "maxModelsCount": 10,
+      "perModelCost": 34,
+      "stats": {
+        "Skorpekh Destroyer": {
+          "M": "6\"",
+          "WS": 4,
+          "BS": 4,
+          "S": 5,
+          "T": 5,
+          "W": 2,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Skorpekh Destroyer",
+          "count": 2,
+          "maxCount": 10,
+          "canAddMore": true,
+          "wargear": [
+            "Reinforced Necrodermis",
+            "Hyperphase Thresher"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Hyperphase Thresher"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Cult of the Destroyer",
+        "Slow & Purposeful",
+        "Relentless",
+        "Bulky (2)",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-sd-add-models",
+          "name": "Add additional Skorpekh Destroyer models (up to +8)",
+          "cost": 34,
+          "type": "add_model",
+          "maxCount": 8
+        },
+        {
+          "id": "opt-sd-reapblade",
+          "name": "Exchange Hyperphase Thresher for Hyperphase Reap Blade (1 in every 3 models)",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "skorpekh_reap_blade",
+          "quotaPerModels": 3,
+          "quotaAllowance": 1,
+          "minSquadSize": 3
+        },
+        {
+          "id": "opt-sd-plasmacyte",
+          "name": "Take Plasmacyte",
+          "cost": 10,
+          "type": "purchase_wargear"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Destroyer Cult",
+        "Skorpekh Destroyers"
+      ]
+    },
+    {
+      "id": "unit-annihilation-barge",
+      "name": "Annihilation Barge",
+      "role": "Heavy Support",
+      "points": 75,
+      "unitType": "Cavalry",
+      "modelsCount": 1,
+      "stats": {
+        "Annihilation Barge": {
+          "M": "12\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 5,
+          "T": 6,
+          "W": 4,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Gauss Cannon",
+        "2 Close Combat Weapons",
+        "Linked Tesla Destructor"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Quantum Shielding",
+        "Outflank",
+        "Fade & Fire",
+        "Relentless",
+        "Hammer of Wrath (1)",
+        "Fleet",
+        "Fly",
+        "Firing Protocols (2)"
+      ],
+      "options": [
+        {
+          "id": "opt-ab-tesla",
+          "name": "Exchange Gauss Cannon for Tesla Cannon",
+          "cost": 5,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "[Dynasty]",
+        "Annihilation Barge"
+      ]
+    },
+    {
+      "id": "unit-doomsday-ark",
+      "name": "Doomsday Ark",
+      "role": "Heavy Support",
+      "points": 140,
+      "unitType": "Vehicle",
+      "modelsCount": 1,
+      "stats": {
+        "Doomsday Ark": {
+          "M": "12\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "Front": 11,
+          "Side": 11,
+          "Rear": 11,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Capacity": 0
+        }
+      },
+      "defaultWargear": [
+        "Necron Crew Weapons",
+        "2 Gauss Flayer Array (P)",
+        "Doomsday Cannon (P)"
+      ],
+      "specialRules": [
+        "Living Metal",
+        "Quantum Shielding",
+        "Relentless",
+        "Hammer of Wrath (1)",
+        "Firing Protocols (All)",
+        "Fade & Fire",
+        "Fly"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasties",
+        "Necron",
+        "[Dynasty]",
+        "Doomsday Ark"
+      ]
+    },
+    {
+      "id": "unit-triarch-stalker",
+      "name": "Triarch Stalker",
+      "role": "Heavy Support",
+      "points": 120,
+      "unitType": "Walker",
+      "modelsCount": 1,
+      "stats": {
+        "Triarch Stalker": {
+          "M": "8\"",
+          "WS": 5,
+          "BS": 5,
+          "S": 6,
+          "T": 6,
+          "W": 4,
+          "A": 3,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Automaton Claws",
+        "Heat Ray"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Quantum Shielding",
+        "Relentless",
+        "Hammer of Wrath (1)",
+        "Firing Protocols (All)"
+      ],
+      "options": [
+        {
+          "id": "opt-ts-shredder",
+          "name": "Exchange Heat Ray for Particle Shredder",
+          "cost": 0,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-ts-gauss",
+          "name": "Exchange Heat Ray for Linked Gauss Cannon",
+          "cost": 0,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Triarch",
+        "Triarch Stalker"
+      ]
+    },
+    {
+      "id": "unit-canoptek-doomstalker",
+      "name": "Canoptek Doomstalker",
+      "role": "Heavy Support",
+      "points": 150,
+      "unitType": "Automata",
+      "modelsCount": 1,
+      "stats": {
+        "Canoptek Doomstalker": {
+          "M": "5\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 6,
+          "W": 4,
+          "A": 3,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Automaton Claws",
+        "Linked Gauss Flayer",
+        "Doomsday Blaster",
+        "Phase Shifter"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Relentless",
+        "Move Through Cover",
+        "Hammer of Wrath (1)",
+        "Firing Protocol (3)",
+        "Expendable"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Canoptek",
+        "Canoptek Doomstalker"
+      ]
+    },
+    {
+      "id": "unit-tesseract-ark",
+      "name": "Tesseract Ark",
+      "role": "Heavy Support",
+      "points": 155,
+      "unitType": "Vehicle",
+      "modelsCount": 1,
+      "stats": {
+        "Tesseract Ark": {
+          "M": "12\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "Front": 12,
+          "Side": 12,
+          "Rear": 12,
+          "A": 2,
+          "I": 2,
+          "Ld": 10,
+          "Capacity": 0,
+          "Inv": "5++"
+        }
+      },
+      "defaultWargear": [
+        "Necron Crew Weapons",
+        "2 Tesla Cannon (P)",
+        "Tesseract Singularity Chamber"
+      ],
+      "specialRules": [
+        "Living Metal",
+        "Quantum Shielding",
+        "Relentless",
+        "Hammer of Wrath (1)",
+        "Firing Protocols (All)",
+        "Fade & Fire",
+        "Fly",
+        "Tesseract Explosion",
+        "Tesseract Field"
+      ],
+      "options": [
+        {
+          "id": "opt-ta-particle",
+          "name": "Exchange 2 Tesla Cannons for 2 Particle Beamers",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-ta-gauss",
+          "name": "Exchange 2 Tesla Cannons for 2 Gauss Cannons",
+          "cost": 5,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasties",
+        "Necron",
+        "[Dynasty]",
+        "Tesseract Ark"
+      ]
+    },
+    {
+      "id": "unit-monolith",
+      "name": "Monolith",
+      "role": "Heavy Support",
+      "points": 320,
+      "unitType": "Vehicle",
+      "modelsCount": 1,
+      "stats": {
+        "Monolith": {
+          "M": "12\"",
+          "WS": 1,
+          "BS": 3,
+          "S": 9,
+          "Front": 14,
+          "Side": 14,
+          "Rear": 14,
+          "A": 1,
+          "I": 2,
+          "Ld": 10,
+          "Capacity": 20
+        }
+      },
+      "defaultWargear": [
+        "Portal of Exile",
+        "4 Gauss Flux Arcs (P)",
+        "1 Particle Whip (S)"
+      ],
+      "specialRules": [
+        "Living Metal",
+        "Quantum Shielding",
+        "Relentless",
+        "Hammer of Wrath (3)",
+        "Firing Protocols (All)",
+        "Fade & Fire",
+        "Fly",
+        "Super Heavy (2)",
+        "Deep Strike",
+        "Eternity Gate",
+        "Transport"
+      ],
+      "options": [
+        {
+          "id": "opt-mono-deathrays",
+          "name": "Exchange all Gauss Flux Arcs for Death Rays",
+          "cost": 15,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasties",
+        "Necron",
+        "[Dynasty]",
+        "Monolith"
+      ],
+      "transportCapacity": 20
+    },
+    {
+      "id": "unit-tesseract-vault",
+      "name": "Tesseract Vault",
+      "role": "Lord of War",
+      "points": 300,
+      "unitType": "Vehicle",
+      "modelsCount": 1,
+      "stats": {
+        "Tesseract Vault": {
+          "M": "12\"",
+          "WS": 1,
+          "BS": 10,
+          "S": 9,
+          "Front": 14,
+          "Side": 14,
+          "Rear": 14,
+          "A": 1,
+          "I": 2,
+          "Ld": 10,
+          "Capacity": 0,
+          "Inv": "5++"
+        }
+      },
+      "defaultWargear": [
+        "4 Tesla Spheres (P)",
+        "Transtemporal Force Field",
+        "Anti-Matter Meteor",
+        "C’tan Close Combat Weapon"
+      ],
+      "specialRules": [
+        "Living Metal",
+        "Quantum Shielding",
+        "Relentless",
+        "Hammer of Wrath (3)",
+        "Firing Protocols (All)",
+        "Fade & Fire",
+        "Fly",
+        "Super Heavy (2)",
+        "Deep Strike",
+        "Expendable"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasties",
+        "Necron",
+        "[Dynasty]",
+        "Tesseract Vault"
+      ]
+    },
+    {
+      "id": "unit-transcendent-ctan",
+      "name": "Transcendent C’tan",
+      "role": "Lord of War",
+      "points": 250,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Transcendent C’tan": {
+          "M": "8\"",
+          "WS": 10,
+          "BS": 10,
+          "S": 6,
+          "T": 7,
+          "W": 6,
+          "A": 6,
+          "I": 6,
+          "Ld": 11,
+          "Sv": "-",
+          "Inv": "3++"
+        }
+      },
+      "defaultWargear": [
+        "C’tan Necrodermis",
+        "C’tan Close Combat Weapon",
+        "Trans-Dimensional Lightning Bolt"
+      ],
+      "specialRules": [
+        "Reality Unravels",
+        "Writhing Worldscape",
+        "Immune to Natural Law",
+        "Living Metal",
+        "Hammer of Wrath (1)",
+        "Move Through Cover",
+        "Regeneration",
+        "Fly",
+        "Expendable"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "C’tan",
+        "Transcendent C’tan"
+      ]
+    },
+    {
+      "id": "unit-ctan-deceiver",
+      "name": "C’tan Shard of the Deceiver",
+      "role": "Lord of War",
+      "points": 300,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Shard of the Deceiver": {
+          "M": "8\"",
+          "WS": 10,
+          "BS": 10,
+          "S": 6,
+          "T": 7,
+          "W": 6,
+          "A": 6,
+          "I": 6,
+          "Ld": 11,
+          "Sv": "-",
+          "Inv": "3++"
+        }
+      },
+      "defaultWargear": [
+        "C’tan Necrodermis",
+        "C’tan Close Combat Weapon",
+        "Times Arrow"
+      ],
+      "specialRules": [
+        "Reality Unravels",
+        "Writhing Worldscape",
+        "Immune to Natural Law",
+        "Grand Illusion",
+        "Misdirection",
+        "Living Metal",
+        "Hammer of Wrath (1)",
+        "Move Through Cover",
+        "Regeneration",
+        "Fly",
+        "Expendable"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "C’tan",
+        "C’tan Shard of the Deceiver",
+        "Unique"
+      ],
+      "isUnique": true,
+      "limitPerArmy": 1
+    },
+    {
+      "id": "unit-ctan-nightbringer",
+      "name": "C’tan Shard of the Nightbringer",
+      "role": "Lord of War",
+      "points": 270,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Shard of the Nightbringer": {
+          "M": "8\"",
+          "WS": 10,
+          "BS": 10,
+          "S": 6,
+          "T": 7,
+          "W": 6,
+          "A": 6,
+          "I": 6,
+          "Ld": 11,
+          "Sv": "-",
+          "Inv": "3++"
+        }
+      },
+      "defaultWargear": [
+        "C’tan Necrodermis",
+        "Scythe of the Nightbringer"
+      ],
+      "specialRules": [
+        "Reality Unravels",
+        "Writhing Worldscape",
+        "Immune to Natural Law",
+        "Living Metal",
+        "Hammer of Wrath (1)",
+        "Move Through Cover",
+        "Regeneration",
+        "Fly",
+        "Expendable"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "C’tan",
+        "C’tan Shard of the Nightbringer",
+        "Unique"
+      ],
+      "isUnique": true,
+      "limitPerArmy": 1
+    },
+    {
+      "id": "unit-ctan-void-dragon",
+      "name": "C’tan Shard of the Void Dragon",
+      "role": "Lord of War",
+      "points": 280,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Shard of the Void Dragon": {
+          "M": "8\"",
+          "WS": 10,
+          "BS": 10,
+          "S": 6,
+          "T": 7,
+          "W": 6,
+          "A": 6,
+          "I": 6,
+          "Ld": 11,
+          "Sv": "-",
+          "Inv": "3++"
+        }
+      },
+      "defaultWargear": [
+        "C’tan Necrodermis",
+        "Spear of the Void Dragon"
+      ],
+      "specialRules": [
+        "Enslaved Stargod",
+        "Reality Unravels",
+        "Writhing Worldscape",
+        "Immune to Natural Law",
+        "Matter Absorption",
+        "Living Metal",
+        "Hammer of Wrath (1)",
+        "Move Through Cover",
+        "Regeneration",
+        "Fly",
+        "Expendable"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasty",
+        "C’tan",
+        "C’tan Shard of the Void Dragon",
+        "Unique"
+      ],
+      "isUnique": true,
+      "limitPerArmy": 1
+    },
+    {
+      "id": "unit-seraptek",
+      "name": "Seraptek Heavy Construct",
+      "role": "Lord of War",
+      "points": 330,
+      "unitType": "Automata",
+      "modelsCount": 1,
+      "stats": {
+        "Seraptek Heavy Construct": {
+          "M": "5\"",
+          "WS": 3,
+          "BS": 3,
+          "S": 8,
+          "T": 8,
+          "W": 10,
+          "A": 3,
+          "I": 2,
+          "Ld": 10,
+          "Sv": "3+",
+          "Inv": "5++"
+        }
+      },
+      "defaultWargear": [
+        "Reinforced Necrodermis",
+        "Titanic Claws",
+        "Containment field",
+        "2 Singularity Generators"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Slow & Purposeful",
+        "Relentless",
+        "Move Through Cover",
+        "Firing Protocols (3)",
+        "Hammer of Wrath (3)",
+        "Super Heavy (0)",
+        "Expendable"
+      ],
+      "options": [
+        {
+          "id": "opt-ser-synaptic",
+          "name": "Exchange 2 Singularity Generators for 2 Synaptic Obliterators",
+          "cost": 80,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-ser-projectors",
+          "name": "Exchange 2 Singularity Generators for 2 Transdimensional Projectors",
+          "cost": 30,
+          "type": "exchange_weapon"
+        }
+      ],
+      "keywords": [
+        "Necron Dynasty",
+        "Necron",
+        "Canoptek",
+        "Seraptek Heavy Construct"
+      ]
+    },
+    {
+      "id": "unit-obelisk",
+      "name": "Obelisk",
+      "role": "Fortification",
+      "points": 255,
+      "unitType": "Vehicle",
+      "modelsCount": 1,
+      "stats": {
+        "Obelisk": {
+          "M": "12\"",
+          "WS": 1,
+          "BS": 4,
+          "S": 9,
+          "Front": 14,
+          "Side": 14,
+          "Rear": 14,
+          "A": 1,
+          "I": 2,
+          "Ld": 10,
+          "Capacity": 0
+        }
+      },
+      "defaultWargear": [
+        "Portal of Exile",
+        "4 Tesla Spheres (P)",
+        "Grav Pulse"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Quantum Shielding",
+        "Relentless",
+        "Hammer of Wrath (3)",
+        "Firing Protocols (All)",
+        "Fade & Fire",
+        "Super Heavy (2)",
+        "Deep Strike",
+        "Fly"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasties",
+        "Necron",
+        "[Dynasty]",
+        "Obelisk"
+      ]
+    },
+    {
+      "id": "unit-sentry-pylon",
+      "name": "Sentry Pylon",
+      "role": "Fortification",
+      "points": 120,
+      "unitType": "Fortification",
+      "modelsCount": 2,
+      "maxModelsCount": 4,
+      "perModelCost": 51,
+      "stats": {
+        "Sentry Pylon": {
+          "M": "0\"",
+          "WS": 2,
+          "BS": 3,
+          "S": 3,
+          "Front": 10,
+          "Side": 10,
+          "Rear": 10,
+          "A": 3,
+          "I": 2,
+          "Ld": 0,
+          "Capacity": 0
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Sentry Pylon",
+          "count": 2,
+          "maxCount": 4,
+          "canAddMore": true,
+          "wargear": [
+            "Gauss Destructor (P)",
+            "Feeder Mandibles"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Gauss Destructor (P)",
+        "Feeder Mandibles"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Quantum Shielding",
+        "Deep Strike",
+        "Teleportation Matrix",
+        "Sepulchral Scarabs"
+      ],
+      "options": [
+        {
+          "id": "opt-sp-add-models",
+          "name": "Add additional Sentry Pylon models (up to +2)",
+          "cost": 51,
+          "type": "add_model",
+          "maxCount": 2
+        },
+        {
+          "id": "opt-sp-heatray",
+          "name": "Exchange Gauss Destructor for Heat Ray",
+          "cost": 5,
+          "type": "exchange_weapon",
+          "quotaGroup": "sentry_pylon_weapons",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1,
+          "minSquadSize": 1
+        },
+        {
+          "id": "opt-sp-deathray",
+          "name": "Exchange Gauss Destructor for Death Ray",
+          "cost": 10,
+          "type": "exchange_weapon",
+          "quotaGroup": "sentry_pylon_weapons",
+          "quotaPerModels": 1,
+          "quotaAllowance": 1,
+          "minSquadSize": 1
+        }
+      ],
+      "keywords": [
+        "Necron Dynasties",
+        "Necron",
+        "Sentry Pylon"
+      ]
+    },
+    {
+      "id": "unit-gauss-pylon",
+      "name": "Gauss Pylon",
+      "role": "Fortification",
+      "points": 215,
+      "unitType": "Fortification",
+      "modelsCount": 1,
+      "stats": {
+        "Gauss Pylon": {
+          "M": "0\"",
+          "WS": 2,
+          "BS": 3,
+          "S": 6,
+          "Front": 13,
+          "Side": 13,
+          "Rear": 13,
+          "A": 3,
+          "I": 2,
+          "Ld": 0,
+          "Capacity": 0,
+          "Inv": "4++"
+        }
+      },
+      "defaultWargear": [
+        "Gauss Annihilator (P)",
+        "Phase Shifter"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Quantum Shielding",
+        "Deep Strike",
+        "Super Heavy (1)"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasties",
+        "Necron",
+        "Gauss Pylon"
+      ]
+    },
+    {
+      "id": "unit-convergence-of-dominion",
+      "name": "Convergence of Dominion",
+      "role": "Fortification",
+      "points": 230,
+      "unitType": "Fortification",
+      "modelsCount": 3,
+      "stats": {
+        "Starsteles": {
+          "M": "0\"",
+          "WS": 0,
+          "BS": 3,
+          "S": 6,
+          "Front": 12,
+          "Side": 12,
+          "Rear": 12,
+          "A": 0,
+          "I": 2,
+          "Ld": 0,
+          "Capacity": 0
+        }
+      },
+      "modelLayouts": [
+        {
+          "name": "Starsteles",
+          "count": 3,
+          "maxCount": 3,
+          "canAddMore": false,
+          "wargear": [
+            "Transdimensional Abductor (P)"
+          ]
+        }
+      ],
+      "defaultWargear": [
+        "Transdimensional Abductor (P)"
+      ],
+      "specialRules": [
+        "Reanimation Protocols",
+        "Living Metal",
+        "Quantum Shielding",
+        "Translocation Protocols",
+        "Reanimation Nodes"
+      ],
+      "options": [],
+      "keywords": [
+        "Necron Dynasties",
+        "Necron",
+        "Convergence of Dominion"
+      ]
+    }
+  ]
+}

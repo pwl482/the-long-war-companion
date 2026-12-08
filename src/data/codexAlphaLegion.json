@@ -1,0 +1,554 @@
+{
+  "id": "codex-csm-alpha-legion",
+  "name": "Codex Supplement: Alpha Legion",
+  "version": "5.0",
+  "faction": "Alpha Legion",
+  "unitIdPrefix": "al",
+  "baseCodexId": "codex-csm",
+  "description": "XX Traitor Legion — Infiltration specialists, covert human operatives, and masters of Obfuscation and misdirection.",
+  "lore": "Hydra Dominatus. Shunning Chaos Marks in favour of layered infiltration, sabotage, and double-blinds, the Alpha Legion weaves infiltrated Legion Operatives, Saboteurs, Headhunters, and even co-opted Cult Marines into shifting plans within plans.",
+  "allegiances": [],
+  "replacePlaceholderFactionName": "Alpha Legion",
+  "baseUnitIds": [
+    "unit-csm-daemon-prince",
+    "unit-csm-chaos-lord",
+    "unit-csm-chaos-champion",
+    "unit-csm-inductii-squad",
+    "unit-csm-legionnaire-squad",
+    "unit-csm-chosen",
+    "unit-csm-possessed",
+    "unit-csm-mutilators",
+    "unit-csm-castraferrum-dreadnought",
+    "unit-csm-contemptor-dreadnought",
+    "unit-csm-venom-crawler",
+    "unit-csm-rhino-apc",
+    "unit-csm-land-raider",
+    "unit-csm-dreadclaw-drop-pod",
+    "unit-csm-kharybdis-assault-claw",
+    "unit-csm-termite-assault-drill",
+    "unit-csm-heldrake",
+    "unit-csm-hell-blade",
+    "unit-csm-hell-talon",
+    "unit-csm-xiphon-interceptor",
+    "unit-csm-storm-eagle-gunship",
+    "unit-csm-chaos-bike-squad",
+    "unit-csm-raptors",
+    "unit-csm-warp-talons",
+    "unit-csm-chaos-spawn",
+    "unit-csm-proteus-land-speeder",
+    "unit-csm-javelin-attack-speeder",
+    "unit-csm-sabre-strike-tank",
+    "unit-csm-havocs",
+    "unit-csm-obliterators",
+    "unit-csm-rapier-battery",
+    "unit-csm-fiend-pack",
+    "unit-csm-defiler",
+    "unit-csm-predator-mbt",
+    "unit-csm-vindicator-siege-tank",
+    "unit-csm-arquitor-bombard",
+    "unit-csm-deredeo-dreadnought",
+    "unit-csm-fire-raptor-gunship",
+    "unit-csm-vindicator-laser-destroyer",
+    "unit-csm-sicaran-heavy-tank",
+    "unit-csm-kratos-super-heavy-tank",
+    "unit-csm-leviathan-dreadnought",
+    "unit-csm-spartan-assault-tank",
+    "unit-csm-cerberus",
+    "unit-csm-falchion",
+    "unit-csm-fellblade",
+    "unit-csm-mastodon",
+    "unit-csm-typhon-siege-tank",
+    "unit-csm-thunderhawk-gunship",
+    "unit-csm-hammerfall-bunker",
+    "unit-csm-noctolith-crown"
+  ],
+  "removeGlobalMarkOptions": ["all"],
+  "stripBasePsychicPowersOnUnits": true,
+  "inheritBaseWeapons": true,
+  "inheritBaseWargear": true,
+  "inheritBaseArmours": true,
+  "inheritBaseRelics": false,
+  "inheritBaseWarlordTraits": false,
+  "inheritBaseRitesOfWarIds": ["ALL"],
+  "inheritBasePsychicPowers": false,
+  "inheritBaseMachineRites": true,
+  "inheritBasePrayers": true,
+  "armySpecialRules": [
+    {
+      "name": "Allegiance: Alpha Legion",
+      "description": "All units with the Alpha Legion keyword gain We are Legion and Shadow Operations.",
+      "detail": "We are Legion: Legionnaire Squads, Chosen Squads, Chaos Champions, and Chaos Lords without Bulky (x), Bike, Cavalry, or Terminator keyword gain Infiltrate. When your Alpha Legion Warlord is slain, immediately transfer Warlord status and generate a new trait to another Character (counts as Warlord not slain while eligible Alpha Legion Characters remain). Shadow Operations: Alpha Legion units may not take Marks of Chaos; army must include more Infantry units than Vehicle units."
+    },
+    {
+      "name": "We are Legion",
+      "description": "Non-Bulky/non-Bike/non-Cavalry/non-Terminator Legionnaire Squads, Chosen, Chaos Champions, and Chaos Lords gain Infiltrate. On Warlord death, another Character becomes Warlord with a new trait."
+    },
+    {
+      "name": "Shadow Operations",
+      "description": "Alpha Legion units may not take Marks of Chaos, and the army must contain more Infantry units than Vehicle units."
+    }
+  ],
+  "globalUnitPatches": [
+    {
+      "addKeywords": ["Alpha Legion"],
+      "addSpecialRules": ["Allegiance: Alpha Legion", "We are Legion", "Shadow Operations"],
+      "removeOptionPatterns": ["Daemon Weapon of (?:Khorne|Nurgle|Slaanesh|Tzeentch|Undivided)"]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Boltgun"]
+      },
+      "addOptions": [
+        { "id": "opt-al-{unit}-banestrike-boltgun", "name": "Exchange Boltgun for Banestrike Boltgun", "cost": 3, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Combi Bolter", "Combi-Bolter"]
+      },
+      "addOptions": [
+        { "id": "opt-al-{unit}-combi-banestrike", "name": "Exchange Combi Bolter for Combi Banestrike Bolter", "cost": 3, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "optionsNameIncludes": ["Power Sword"]
+      },
+      "addOptions": [
+        { "id": "opt-al-{unit}-venom-blade", "name": "Exchange Power Sword for Venom Blade", "cost": 3, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "optionsNameIncludes": ["Power Lance"]
+      },
+      "addOptions": [
+        { "id": "opt-al-{unit}-venom-spear", "name": "Exchange Power Lance for Venom Spear", "cost": 3, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "optionsNameIncludes": ["Power Axe"]
+      },
+      "addOptions": [
+        { "id": "opt-al-{unit}-venom-axe", "name": "Exchange Power Axe for Venom Axe", "cost": 3, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Frag Grenade"]
+      },
+      "addOptions": [
+        { "id": "opt-al-{unit}-venom-sphere", "name": "Exchange Frag Grenades for Venom Spheres", "cost": 0, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Close Combat weapon"]
+      },
+      "addOptions": [
+        { "id": "opt-al-{unit}-power-dagger", "name": "Exchange Close Combat Weapon for Power Dagger", "cost": 5, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "specialRulesIncludes": ["Psyker"]
+      },
+      "addOptions": [
+        { "id": "opt-al-{unit}-pwr-invisibility", "name": "Psychic Power: Invisibility (Obfuscation)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-al-{unit}-pwr-foreboding", "name": "Psychic Power: Foreboding (Obfuscation)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-al-{unit}-pwr-mental-fortitude", "name": "Psychic Power: Mental Fortitude (Obfuscation)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-al-{unit}-pwr-terrify", "name": "Psychic Power: Terrify (Obfuscation)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-al-{unit}-pwr-mental-assault", "name": "Psychic Power: Mental Assault (Obfuscation)", "cost": 15, "type": "psychic_power", "maxCount": 1 }
+      ]
+    }
+  ],
+  "unitOverrides": [
+    {
+      "baseUnitId": "unit-csm-hammerfall-bunker",
+      "pointsOverride": 145
+    },
+    {
+      "sourceCodexId": "codex-csm-world-eaters",
+      "baseUnitId": "unit-we-khorne-berzerkers",
+      "idOverride": "unit-al-khorne-berzerkers",
+      "removeKeywords": ["World Eaters"],
+      "addKeywords": ["Alpha Legion"],
+      "removeSpecialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter"],
+      "addSpecialRules": ["Allegiance: Alpha Legion", "We are Legion", "Shadow Operations", "Support Squad"]
+    },
+    {
+      "sourceCodexId": "codex-csm-death-guard",
+      "baseUnitId": "unit-dg-plague-marines",
+      "idOverride": "unit-al-plague-marines",
+      "removeKeywords": ["Death Guard"],
+      "addKeywords": ["Alpha Legion"],
+      "removeSpecialRules": ["Allegiance: Death Guard", "Inexorable", "Plague Fathers Chosen"],
+      "addSpecialRules": ["Allegiance: Alpha Legion", "We are Legion", "Shadow Operations", "Support Squad"]
+    },
+    {
+      "sourceCodexId": "codex-csm-emperors-children",
+      "baseUnitId": "unit-ec-noise-marines",
+      "idOverride": "unit-al-noise-marines",
+      "removeKeywords": ["Emperor's Children"],
+      "addKeywords": ["Alpha Legion"],
+      "removeSpecialRules": ["Allegiance: Emperor's Children", "Thrill Seekers", "Servants of Excess"],
+      "addSpecialRules": ["Allegiance: Alpha Legion", "We are Legion", "Shadow Operations", "Support Squad"]
+    },
+    {
+      "sourceCodexId": "codex-csm-thousand-sons",
+      "baseUnitId": "unit-ts-rubric-marines",
+      "idOverride": "unit-al-rubric-marines",
+      "removeKeywords": ["Thousand Sons"],
+      "addKeywords": ["Alpha Legion"],
+      "removeSpecialRules": ["Allegiance: Thousand Sons", "Brotherhood of Sorcerers", "Servants of Fate"],
+      "addSpecialRules": ["Allegiance: Alpha Legion", "We are Legion", "Shadow Operations", "Support Squad"],
+      "removeOptionPatterns": ["\\(Arcana\\)", "\\(Lore of Tzeentch\\)"],
+      "addOptions": [
+        { "id": "opt-al-rubric-pwr-invisibility", "name": "Psychic Power: Invisibility (Obfuscation)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-al-rubric-pwr-foreboding", "name": "Psychic Power: Foreboding (Obfuscation)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-al-rubric-pwr-mental-fortitude", "name": "Psychic Power: Mental Fortitude (Obfuscation)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-al-rubric-pwr-terrify", "name": "Psychic Power: Terrify (Obfuscation)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-al-rubric-pwr-mental-assault", "name": "Psychic Power: Mental Assault (Obfuscation)", "cost": 15, "type": "psychic_power", "maxCount": 1 }
+      ]
+    }
+  ],
+  "addedArmours": [
+    {
+      "name": "Flak Armour",
+      "save": "5+",
+      "description": "Basic combat armour providing a 5+ Armour Save."
+    },
+    {
+      "name": "Carapace Armour",
+      "save": "4+",
+      "description": "Heavy combat armour conferring a 4+ Armour Save."
+    }
+  ],
+  "addedWargear": [
+    {
+      "name": "Vox Caster",
+      "description": "A unit with this wargear automatically Rallies at the start of its Movement Phase.",
+      "category": "Operative Wargear"
+    },
+    {
+      "name": "Med-kit",
+      "description": "Bearer and attached unit gain Feel No Pain (5+).",
+      "category": "Operative Wargear"
+    }
+  ],
+  "addedWeapons": {
+    "Melee": [
+      { "name": "Venom Blade", "type": "Melee", "range": "Melee", "strength": "User", "ap": 3, "rules": ["Rending (6+)", "Poison (4+)"] },
+      { "name": "Venom Spear", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 3, "rules": ["Reach", "Poison (4+)"] },
+      { "name": "Venom Axe", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 2, "rules": ["Unwieldy", "Poison (4+)"] },
+      { "name": "Power Dagger", "type": "Melee", "range": "Melee", "strength": -1, "ap": 3, "rules": ["Swift Strike"] },
+      { "name": "Darkblade", "type": "Melee", "range": "Melee", "strength": "User", "ap": 2, "rules": ["Master-Crafted", "Poison (2+)", "Precision Hits"] },
+      { "name": "The Pale Spear", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 1, "rules": ["Master-Crafted", "Reach", "Bane", "Sunder", "Two-Handed"] }
+    ],
+    "Ranged": [
+      { "name": "Banestrike Boltgun", "type": "Rapid Fire 1", "range": "24\"", "strength": 4, "ap": 5, "rules": ["Rending (6+)"] },
+      { "name": "Combi Banestrike Boltgun", "type": "Rapid Fire 1", "range": "24\"", "strength": 4, "ap": 5, "rules": ["Linked", "Rending (6+)"] },
+      { "name": "Banestrike Shotgun (Slug)", "type": "Assault 2", "range": "18\"", "strength": 4, "ap": 5, "rules": ["Concussive", "Rending (6+)", "Variable"] },
+      { "name": "Banestrike Shotgun (Scatter)", "type": "Assault 1", "range": "18\"", "strength": 3, "ap": "-", "rules": ["Spray", "Variable"] },
+      { "name": "Venom Sphere", "type": "Grenade 1", "range": "12\"", "strength": 1, "ap": "-", "rules": ["Poison (2+)", "Blast (Small)"] },
+      { "name": "Laspistol", "type": "Pistol 1", "range": "12\"", "strength": 3, "ap": 6, "rules": [] },
+      { "name": "Lasgun", "type": "Rapid Fire 1", "range": "24\"", "strength": 3, "ap": 6, "rules": [] },
+      { "name": "Autopistol", "type": "Pistol 2", "range": "12\"", "strength": 3, "ap": 6, "rules": [] },
+      { "name": "Autogun", "type": "Rapid Fire 1", "range": "24\"", "strength": 3, "ap": 6, "rules": [] },
+      { "name": "Heavy Stubber", "type": "Heavy 4", "range": "36\"", "strength": 4, "ap": 5, "rules": [] },
+      { "name": "The Instrument (Rapid Shot)", "type": "Assault 3", "range": "24\"", "strength": 7, "ap": 2, "rules": ["Master-Crafted", "Pinning", "Precision Hits", "Variable"] },
+      { "name": "The Instrument (Execution Shot)", "type": "Heavy 1", "range": "72\"", "strength": 7, "ap": 2, "rules": ["Master-Crafted", "Pinning", "Precision Hits", "Murderous Strike (6+)", "Variable"] },
+      { "name": "Mental Assault", "type": "Assault 1", "range": "24\"", "strength": 6, "ap": 1, "rules": ["Bane (Infantry/Bikes/Cavalry/Monsters/Battlesuits/Beasts)"] }
+    ]
+  },
+  "addedPsychicPowers": [
+    {
+      "name": "Invisibility",
+      "discipline": "Obfuscation",
+      "cost": 20,
+      "description": "When cast, Psyker and attached unit cannot be targeted for Shooting Attacks or Charges unless they are the closest visible enemy unit until next Shooting Phase."
+    },
+    {
+      "name": "Foreboding",
+      "discipline": "Obfuscation",
+      "cost": 10,
+      "description": "When cast, Psyker and attached unit immediately Set to Overwatch at the end of your Shooting Phase."
+    },
+    {
+      "name": "Mental Fortitude",
+      "discipline": "Obfuscation",
+      "cost": 10,
+      "description": "When cast, Psyker and attached unit automatically pass all Pinning and Panic tests until next Shooting Phase."
+    },
+    {
+      "name": "Terrify",
+      "discipline": "Obfuscation",
+      "cost": 15,
+      "description": "When cast, Psyker and attached unit gain Fear (3) until next Shooting Phase."
+    },
+    {
+      "name": "Mental Assault",
+      "discipline": "Obfuscation",
+      "cost": 15,
+      "description": "Psychic Weapon: Equips the Psyker with Mental Assault (Assault 1, 24\", S6 AP1, Bane (Infantry/Bikes/Cavalry/Monsters/Battlesuits/Beasts))."
+    }
+  ],
+  "relics": [
+    {
+      "name": "The Mindveil",
+      "cost": 15,
+      "description": "Character without Unique keyword. In your Movement Phase, bearer may be removed and redeployed anywhere within 3\" of another friendly Alpha Legion unit (may be within 3\" of enemy models)."
+    },
+    {
+      "name": "Hydra's Teeth",
+      "cost": 10,
+      "description": "Character without Unique keyword. Exchange Boltgun for Hydra's Teeth (Rapid Fire 1, 24\", S4 AP5, Master-Crafted, Poison (2+), Ignores Cover, Blast (Small)).",
+      "weapon": { "name": "Hydra's Teeth", "type": "Rapid Fire 1", "range": "24\"", "strength": 4, "ap": 5, "rules": ["Master-Crafted", "Poison (2+)", "Ignores Cover", "Blast (Small)"] }
+    },
+    {
+      "name": "Blade of the Hydra",
+      "cost": 5,
+      "description": "Character without Unique keyword. Exchange Chainsword for Blade of the Hydra (Melee, User S, AP5, Master-Crafted, Arcing (5+)).",
+      "weapon": { "name": "Blade of the Hydra", "type": "Melee", "range": "Melee", "strength": "User", "ap": 5, "rules": ["Master-Crafted", "Arcing (5+)"] }
+    },
+    {
+      "name": "The Icon of Insurrection",
+      "cost": 15,
+      "description": "Character without Unique keyword. Friendly allied Renegades & Heretics and Legion Operatives in your Primary Detachment gain +1 Ld and Zealot."
+    },
+    {
+      "name": "The Drakescale Plate",
+      "cost": 15,
+      "description": "Character without Unique keyword. Grants 2+ Armour Save and 3+ Invulnerable save against Flame, Plasma, Melta, Fusion, Acid, and Bio-Plasma weapons."
+    },
+    {
+      "name": "Viper's Bite",
+      "cost": 5,
+      "description": "Character without Unique keyword. Exchange Boltgun for Viper's Bite (Rapid Fire 1, 24\", S5 AP2, Master-Crafted).",
+      "weapon": { "name": "Viper's Bite", "type": "Rapid Fire 1", "range": "24\"", "strength": 5, "ap": 2, "rules": ["Master-Crafted"] }
+    }
+  ],
+  "warlordTraits": [
+    {
+      "id": "wt-al-hidden-in-plain-sight",
+      "category": "Alpha Legion",
+      "name": "Hidden in Plain Sight",
+      "lore": "This Warlord makes use of advanced optical scramblers, masking his presence from all but the keenest eye.",
+      "effect": "Warlord and attached unit gain Skirmisher; enemy units suffer -1 to hit them with Shooting Attacks."
+    },
+    {
+      "id": "wt-al-alpha-strategist",
+      "category": "Alpha Legion",
+      "name": "Alpha Strategist",
+      "lore": "Your Warlord is renowned for leading deadly ambushes from unexpected angles.",
+      "effect": "Warlord and attached unit gain Outflank and Night Vision; while alive on battlefield, re-roll Outflank and Deep Strike rolls."
+    },
+    {
+      "id": "wt-al-faceless-commander",
+      "category": "Alpha Legion",
+      "name": "Faceless Commander",
+      "lore": "The Alpha Legion are experts in the art of deception, and none more so than this Warlord.",
+      "effect": "At end of Combat Phase, Warlord may detach and be placed attached to another eligible friendly unit."
+    },
+    {
+      "id": "wt-al-cult-harbinger",
+      "category": "Preset",
+      "name": "Cult Harbinger",
+      "lore": "Scion of Alpharius who stokes mortal rebellions across entire sectors.",
+      "effect": "If Arkos the Faithless is your Warlord, you may include units from Codex: Renegades & Heretics in your Primary Detachment.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-al-harrowmaster",
+      "category": "Preset",
+      "name": "Harrowmaster of the Ghost Legion",
+      "lore": "Commander of the Ghost Legion who recruits human operatives from across the Imperium without their knowledge.",
+      "effect": "If Solomon Akurra is your Warlord, you may include non-Space Marine units from Codex: Imperial Agents in your Primary Detachment.",
+      "isPresetOnly": true
+    }
+  ],
+  "ritesOfWar": [
+    {
+      "id": "row-al-coils-of-the-hydra",
+      "name": "Coils of the Hydra",
+      "lore": "Alpha Legion operatives orchestrating unwitting Imperial Space Marines, Guard, or Mechanicus forces on the battlefield.",
+      "restrictions": [
+        "Your army may not include a Daemon Prince.",
+        "Your army may not include an Allied Detachment.",
+        "Your army may not include units with the Unique keyword unless they have the Alpha Legion keyword.",
+        "Your army may not include Plague Marines, Khorne Berzerkers, Noise Marines, or Rubric Marines."
+      ],
+      "benefits": [
+        "May include Codex: Space Marines, Codex: Imperial Guard, or Codex: Adeptus Mechanicus units in Primary Detachment (all gain Support Squad and the Chaos keyword)."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-al-lord-arkos",
+      "name": "Lord Arkos, the Faithless",
+      "role": "HQ",
+      "points": 115,
+      "modelsCount": 1,
+      "unitType": "Infantry",
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Cult Harbinger",
+      "stats": {
+        "Lord Arkos, the Faithless": { "M": "6\"", "WS": 6, "BS": 5, "S": 5, "T": 4, "W": 4, "I": 4, "A": 5, "Ld": 10, "Sv": "3+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Power Armour", "Combi-Melta", "Darkblade", "Frag Grenades", "Krak Grenades", "Chaos Sigil"],
+      "specialRules": ["Allegiance: Alpha Legion", "Let the Galaxy Burn", "We are Legion", "Shadow Operations", "Lord of Damnation", "Stubborn", "Daemon", "Character", "Limit: 1 per Army", "Preset Warlord Trait: Cult Harbinger"],
+      "keywords": ["Chaos", "Chaos Space Marines", "Alpha Legion", "Chaos Lord", "Arkos the Faithless", "Unique", "M31"],
+      "options": []
+    },
+    {
+      "id": "unit-al-solomon-akurra",
+      "name": "Solomon Akurra",
+      "role": "HQ",
+      "points": 135,
+      "modelsCount": 1,
+      "unitType": "Infantry",
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Harrowmaster of the Ghost Legion",
+      "stats": {
+        "Solomon Akurra": { "M": "6\"", "WS": 6, "BS": 5, "S": 4, "T": 4, "W": 4, "I": 4, "A": 5, "Ld": 10, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Warp Armour", "Bolt Pistol", "The Pale Spear", "Frag Grenades", "Krak Grenades", "Chaos Sigil"],
+      "specialRules": ["Allegiance: Alpha Legion", "Let the Galaxy Burn", "We are Legion", "Shadow Operations", "Lord of Damnation", "Outflank", "Skirmisher", "Character", "Limit: 1 per Army", "Preset Warlord Trait: Harrowmaster of the Ghost Legion"],
+      "keywords": ["Chaos", "Chaos Space Marines", "Alpha Legion", "Chaos Lord", "Solomon Akurra", "Unique", "M31"],
+      "options": []
+    },
+    {
+      "id": "unit-al-exodus",
+      "name": "Exodus",
+      "role": "HQ",
+      "points": 185,
+      "modelsCount": 1,
+      "unitType": "Infantry",
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "stats": {
+        "Exodus": { "M": "6\"", "WS": 5, "BS": 6, "S": 4, "T": 4, "W": 3, "I": 3, "A": 4, "Ld": 9, "Sv": "3+", "Inv": "5+" }
+      },
+      "defaultWargear": ["Power Armour", "Aura of Dark Glory", "Bolt Pistol", "Power Dagger", "Venom Sphere", "Frag Grenades", "Krak Grenades", "Melta Bomb", "The Instrument"],
+      "specialRules": ["Allegiance: Alpha Legion", "Let the Galaxy Burn", "We are Legion", "Shadow Operations", "Relentless", "Move Through Cover", "Lone Killer", "Assassin's Eye", "Character", "Limit: 1 per Army"],
+      "keywords": ["Chaos", "Chaos Space Marines", "Alpha Legion", "Chaos Champion", "Exodus", "Unique", "M31"],
+      "options": []
+    },
+    {
+      "id": "unit-al-legion-operatives",
+      "name": "Legion Operatives",
+      "role": "Troops",
+      "points": 90,
+      "modelsCount": 10,
+      "unitType": "Infantry",
+      "stats": {
+        "Legion Operatives": { "M": "6\"", "WS": 3, "BS": 3, "S": 3, "T": 3, "W": 1, "I": 1, "A": 3, "Ld": 7, "Sv": "5+" }
+      },
+      "defaultWargear": ["Close Combat Weapon", "Flak Armour", "Laspistol", "Lasgun", "Frag Grenades"],
+      "specialRules": ["Allegiance: Alpha Legion", "Let the Galaxy Burn", "We are Legion", "Shadow Operations", "Skirmisher", "Support Squad"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Alpha Legion", "Legion Operatives", "M31"],
+      "options": [
+        { "id": "opt-al-ops-autopistol", "name": "Exchange Laspistol for Autopistol", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-al-ops-autogun", "name": "Exchange Lasgun for Autogun", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-al-ops-carapace", "name": "Exchange Flak Armour for Carapace Armour for 1pt per model.", "cost": 1, "type": "purchase_wargear", "isPerModelCost": true },
+        { "id": "opt-al-ops-medkit", "name": "1 model: Take Med-kit for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-al-ops-vox", "name": "1 model: Take Vox Caster for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-al-ops-flamer", "name": "2 in 5: Exchange Lasgun for Flamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-al-ops-plasma", "name": "2 in 5: Exchange Lasgun for Plasma Gun", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-al-ops-melta", "name": "2 in 5: Exchange Lasgun for Meltagun", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-al-ops-banestrike", "name": "2 in 5: Exchange Lasgun for Banestrike Boltgun", "cost": 4, "type": "exchange_weapon" },
+        { "id": "opt-al-ops-grav", "name": "2 in 5: Exchange Lasgun for Grav Gun", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-al-ops-volkite", "name": "2 in 5: Exchange Lasgun for Volkite Charger", "cost": 3, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "id": "unit-al-lernaean-terminators",
+      "name": "Lernaean Terminators",
+      "role": "Elite",
+      "points": 245,
+      "modelsCount": 5,
+      "unitType": "Infantry",
+      "limitPerDetachment": 1,
+      "stats": {
+        "Lernaean Terminator": { "M": "5\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 2, "A": 4, "Ld": 8, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Cataphractii Terminator Armour", "Volkite Charger", "Power Axe", "Venom Sphere"],
+      "specialRules": ["Allegiance: Alpha Legion", "Let the Galaxy Burn", "We are Legion", "Shadow Operations", "Relentless", "Slow & Purposeful", "Bulky (2)", "Fade & Fire", "Stubborn", "Limit: 1 per Detachment"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Alpha Legion", "Lernaean Terminators", "Terminators", "M31"],
+      "options": [
+        { "id": "opt-al-lernaean-conv", "name": "1 in 5: Exchange Volkite Charger for Conversion Beamer", "cost": 13, "type": "exchange_weapon" },
+        { "id": "opt-al-lernaean-hflamer", "name": "1 in 5: Exchange Volkite Charger for Heavy Flamer", "cost": 3, "type": "exchange_weapon" },
+        { "id": "opt-al-lernaean-plasma", "name": "1 in 5: Exchange Volkite Charger for Plasma Gun", "cost": 8, "type": "exchange_weapon" },
+        { "id": "opt-al-lernaean-vculverin", "name": "1 in 5: Exchange Volkite Charger for Volkite Culverin", "cost": 8, "type": "exchange_weapon" },
+        { "id": "opt-al-lernaean-psword", "name": "Exchange Power Axe for Power Sword", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-al-lernaean-plance", "name": "Exchange Power Axe for Power Lance", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-al-lernaean-pfist", "name": "Exchange Power Axe for Power Fist", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-al-lernaean-cfist", "name": "Exchange Power Axe for Chainfist", "cost": 20, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "id": "unit-al-legion-saboteur",
+      "name": "Legion Saboteur",
+      "role": "Elite",
+      "points": 75,
+      "modelsCount": 1,
+      "unitType": "Infantry",
+      "limitPerDetachment": 1,
+      "stats": {
+        "Legion Saboteur": { "M": "6\"", "WS": 5, "BS": 5, "S": 4, "T": 4, "W": 2, "I": 2, "A": 4, "Ld": 8, "Sv": "3+", "Inv": "5+" }
+      },
+      "defaultWargear": ["Power Armour", "Aura of Dark Glory", "2 Power Daggers", "Bolt Pistol", "Banestrike Shotgun", "Venom Sphere", "Krak Grenades", "Melta Bomb"],
+      "specialRules": ["Allegiance: Alpha Legion", "Let the Galaxy Burn", "We are Legion", "Shadow Operations", "Forward Agent", "Sabotage (1)", "Vox Disruption", "Sabotaged Munitions", "Poisoned Rations", "Limit: 1 per Detachment"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Alpha Legion", "Legion Saboteur", "M31"],
+      "options": [
+        { "id": "opt-al-saboteur-psword", "name": "Exchange 1 Power Dagger for Power Sword", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-paxe", "name": "Exchange 1 Power Dagger for Power Axe", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-plance", "name": "Exchange 1 Power Dagger for Power Lance", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-pmaul", "name": "Exchange 1 Power Dagger for Power Maul", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-pfist", "name": "Exchange 1 Power Dagger for Power Fist", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-vblade", "name": "Exchange 1 Power Dagger for Venom Blade", "cost": 3, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-vspear", "name": "Exchange 1 Power Dagger for Venom Spear", "cost": 8, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-vaxe", "name": "Exchange 1 Power Dagger for Venom Axe", "cost": 8, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-bbolt", "name": "Exchange Banestrike Shotgun for Banestrike Boltgun", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-cbanestrike", "name": "Exchange Banestrike Shotgun for Combi Banestrike Boltgun", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-cflamer", "name": "Exchange Banestrike Shotgun for Combi-Flamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-cplasma", "name": "Exchange Banestrike Shotgun for Combi-Plasma", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-cgrav", "name": "Exchange Banestrike Shotgun for Combi-Grav", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-cmelta", "name": "Exchange Banestrike Shotgun for Combi-Melta", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-sniper", "name": "Exchange Banestrike Shotgun for Sniper Rifle", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-hflamer", "name": "Exchange Bolt Pistol for Hand Flamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-ppistol", "name": "Exchange Bolt Pistol for Plasma Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-al-saboteur-gpistol", "name": "Exchange Bolt Pistol for Grav Pistol", "cost": 5, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "id": "unit-al-headhunters",
+      "name": "Headhunters",
+      "role": "Fast Attack",
+      "points": 205,
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 34,
+      "unitType": "Infantry",
+      "limitPerDetachment": 1,
+      "stats": {
+        "Headhunters": { "M": "6\"", "WS": 4, "BS": 5, "S": 4, "T": 4, "W": 2, "I": 2, "A": 4, "Ld": 8, "Sv": "3+" }
+      },
+      "defaultWargear": ["Power Armour", "Bolt Pistol", "Power Dagger", "Combi Banestrike Boltgun", "Frag Grenades", "Krak Grenades"],
+      "specialRules": ["Allegiance: Alpha Legion", "Let the Galaxy Burn", "We are Legion", "Shadow Operations", "Preferred Enemy (Infantry)", "Infiltrate", "Outflank", "Scout", "Skirmisher", "Limit: 1 per Detachment"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Alpha Legion", "Headhunters", "M31"],
+      "options": [
+        { "id": "opt-al-headhunters-add", "name": "Include up to 5 additional Headhunter models for 34pts each.", "cost": 34, "type": "add_model", "maxCount": 5 },
+        { "id": "opt-al-headhunters-cflamer", "name": "Exchange Combi Banestrike Boltgun for Combi-Flamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-al-headhunters-cplasma", "name": "Exchange Combi Banestrike Boltgun for Combi-Plasma", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-al-headhunters-cgrav", "name": "Exchange Combi Banestrike Boltgun for Combi-Grav", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-al-headhunters-cmelta", "name": "Exchange Combi Banestrike Boltgun for Combi-Melta", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-al-headhunters-sniper", "name": "Exchange Combi Banestrike Boltgun for Sniper Rifle", "cost": 10, "type": "exchange_weapon" }
+      ]
+    }
+  ]
+}

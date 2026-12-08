@@ -1,0 +1,636 @@
+{
+  "id": "codex-csm-iron-warriors",
+  "name": "Codex Supplement: Iron Warriors",
+  "version": "5.0",
+  "faction": "Iron Warriors",
+  "unitIdPrefix": "iw",
+  "baseCodexId": "codex-csm",
+  "description": "IV Traitor Legion — Cold masters of siegecraft, heavy ordnance, and cybernetic attrition.",
+  "lore": "Sons of Perturabo forged for the bloodiest sieges in human history, the Iron Warriors abhor weakness and fleshly mutation alike, grinding fortifications and armies alike to dust under relentless shrapnel and artillery barrages.",
+  "allegiances": [],
+  "replacePlaceholderFactionName": "Iron Warriors",
+  "baseUnitIds": [
+    "unit-csm-daemon-prince",
+    "unit-csm-chaos-lord",
+    "unit-csm-chaos-champion",
+    "unit-csm-inductii-squad",
+    "unit-csm-legionnaire-squad",
+    "unit-csm-chosen",
+    "unit-csm-possessed",
+    "unit-csm-mutilators",
+    "unit-csm-castraferrum-dreadnought",
+    "unit-csm-contemptor-dreadnought",
+    "unit-csm-venom-crawler",
+    "unit-csm-rhino-apc",
+    "unit-csm-land-raider",
+    "unit-csm-dreadclaw-drop-pod",
+    "unit-csm-kharybdis-assault-claw",
+    "unit-csm-termite-assault-drill",
+    "unit-csm-heldrake",
+    "unit-csm-hell-blade",
+    "unit-csm-hell-talon",
+    "unit-csm-xiphon-interceptor",
+    "unit-csm-storm-eagle-gunship",
+    "unit-csm-chaos-bike-squad",
+    "unit-csm-raptors",
+    "unit-csm-warp-talons",
+    "unit-csm-chaos-spawn",
+    "unit-csm-proteus-land-speeder",
+    "unit-csm-javelin-attack-speeder",
+    "unit-csm-sabre-strike-tank",
+    "unit-csm-obliterators",
+    "unit-csm-rapier-battery",
+    "unit-csm-fiend-pack",
+    "unit-csm-defiler",
+    "unit-csm-predator-mbt",
+    "unit-csm-vindicator-siege-tank",
+    "unit-csm-arquitor-bombard",
+    "unit-csm-deredeo-dreadnought",
+    "unit-csm-fire-raptor-gunship",
+    "unit-csm-vindicator-laser-destroyer",
+    "unit-csm-sicaran-heavy-tank",
+    "unit-csm-kratos-super-heavy-tank",
+    "unit-csm-leviathan-dreadnought",
+    "unit-csm-spartan-assault-tank",
+    "unit-csm-cerberus",
+    "unit-csm-falchion",
+    "unit-csm-fellblade",
+    "unit-csm-mastodon",
+    "unit-csm-typhon-siege-tank",
+    "unit-csm-thunderhawk-gunship",
+    "unit-csm-hammerfall-bunker",
+    "unit-csm-noctolith-crown"
+  ],
+  "inheritBaseWeapons": true,
+  "inheritBaseWargear": true,
+  "inheritBaseArmours": true,
+  "inheritBaseRelics": false,
+  "inheritBaseWarlordTraits": false,
+  "inheritBaseRitesOfWarIds": [
+    "row-engine-horde",
+    "row-heavy-mechanized-assault",
+    "row-chosen-host"
+  ],
+  "inheritBasePsychicPowers": true,
+  "inheritBaseMachineRites": true,
+  "inheritBasePrayers": true,
+  "armySpecialRules": [
+    {
+      "name": "Allegiance: Iron Warriors",
+      "description": "All units with the Iron Warriors keyword gain Iron Within, Iron Without and Abhor Mutation.",
+      "detail": "Iron Within, Iron Without: All Iron Warriors units gain Tank Hunter, and Fortification units gain a 5+ Invulnerable save. Abhor Mutation: Iron Warriors may never select a unit to receive a Chaos Boon and may not purchase Marks of Chaos unless they have Psyker (x). Play 1 additional Battle Round when fighting Imperial Fists."
+    },
+    {
+      "name": "Iron Within, Iron Without",
+      "description": "All Iron Warriors units gain Tank Hunter. All Fortification units in your army gain a 5+ Invulnerable save."
+    },
+    {
+      "name": "Abhor Mutation",
+      "description": "May never receive a Chaos Boon. Units may not purchase Marks of Chaos unless they have the Psyker (x) special rule. When engaging Imperial Fists, play 1 additional Battle Round."
+    }
+  ],
+  "globalUnitPatches": [
+    {
+      "addKeywords": ["Iron Warriors"],
+      "addSpecialRules": ["Allegiance: Iron Warriors", "Iron Within, Iron Without", "Abhor Mutation", "Tank Hunter"]
+    },
+    {
+      "when": {
+        "excludeUnitIds": ["unit-csm-daemon-prince", "unit-csm-chaos-lord", "unit-csm-chaos-champion"]
+      },
+      "removeOptionPatterns": ["\\bMark\\s+(?:of\\s+)?(?:Khorne|Nurgle|Slaanesh|Tzeentch|Chaos\\s+Undivided)\\b"]
+    },
+    {
+      "when": {
+        "isCharacter": true
+      },
+      "addOptions": [
+        { "id": "opt-iw-{unit}-enhanced-bionics", "name": "Take Enhanced Bionics for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-iw-{unit}-mechatendrils", "name": "Take Techno-Venomous Mechatendrils for 5pts.", "cost": 5, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-iw-{unit}-mechaserpents", "name": "Take Nest of Mechaserpents for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 }
+      ]
+    },
+    {
+      "when": {
+        "unitIds": ["unit-csm-chaos-lord", "unit-csm-chaos-champion"]
+      },
+      "addOptions": [
+        { "id": "opt-iw-{unit}-graviton-mace", "name": "Exchange Power Maul for Graviton Mace", "cost": 2, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Bolt Pistol"]
+      },
+      "addOptions": [
+        { "id": "opt-iw-{unit}-shrapnel-pistol", "name": "Exchange Bolt Pistol for Shrapnel Pistol", "cost": 2, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Boltgun"]
+      },
+      "addOptions": [
+        { "id": "opt-iw-{unit}-shrapnel-boltgun", "name": "Exchange Boltgun for Shrapnel Boltgun", "cost": 2, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Combi Bolter", "Combi-Bolter", "Linked Boltgun"]
+      },
+      "addOptions": [
+        { "id": "opt-iw-{unit}-linked-shrapnel-boltgun", "name": "Exchange Combi Bolter for Linked Shrapnel Boltgun", "cost": 2, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Heavy Bolter"]
+      },
+      "addOptions": [
+        { "id": "opt-iw-{unit}-shrapnel-cannon", "name": "Exchange Heavy Bolter for Shrapnel Cannon", "cost": 2, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Linked Heavy Bolter"]
+      },
+      "addOptions": [
+        { "id": "opt-iw-{unit}-linked-shrapnel-cannon", "name": "Exchange Linked Heavy Bolter for Linked Shrapnel Cannon", "cost": 2, "type": "exchange_weapon" }
+      ]
+    }
+  ],
+  "unitOverrides": [
+    {
+      "baseUnitId": "unit-csm-chaos-lord",
+      "addOptions": [
+        {
+          "id": "opt-iw-lord-warsmith",
+          "name": "Warsmith (Siege Breaker Mace, Servo Arm, Siege Attacker; no Jump Pack) for 35pts.",
+          "cost": 35,
+          "type": "upgrade_character"
+        },
+        {
+          "id": "opt-iw-lord-warsmith-chainfist",
+          "name": "Warsmith: Exchange Siege Breaker Mace for Chainfist",
+          "cost": 0,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-iw-lord-daemonsmith",
+          "name": "Daemonsmith (Graviton Mace, Servo Arm, Battle Smith (1), heal Daemon Engines; no Jump Pack) for 40pts.",
+          "cost": 40,
+          "type": "upgrade_character"
+        }
+      ]
+    },
+    {
+      "baseUnitId": "unit-csm-legionnaire-squad",
+      "addOptions": [
+        {
+          "id": "opt-iw-leg-boarding-shield",
+          "name": "Take Boarding Shield for 3pts per model.",
+          "cost": 3,
+          "type": "purchase_wargear",
+          "isPerModelCost": true
+        }
+      ]
+    },
+    {
+      "baseUnitId": "unit-csm-chosen",
+      "addOptions": [
+        {
+          "id": "opt-iw-chosen-sbm",
+          "name": "Exchange Close Combat Weapon for Siege Breaker Mace",
+          "cost": 20,
+          "type": "exchange_weapon"
+        }
+      ]
+    },
+    {
+      "baseUnitId": "unit-csm-rhino-apc",
+      "addOptions": [
+        {
+          "id": "opt-iw-rhino-castellan",
+          "name": "Olympic Grand Company: Upgrade to Castellan Rhino APC (+1 Front/Side Armour, Firing Ports (2)) for 30pts.",
+          "cost": 30,
+          "type": "custom"
+        }
+      ]
+    },
+    {
+      "baseUnitId": "unit-csm-hammerfall-bunker",
+      "pointsOverride": 145
+    }
+  ],
+  "addedWargear": [
+    {
+      "name": "Boarding Shield",
+      "description": "Grants a 5+ Invulnerable save. If at least 3 models in the unit have Boarding Shields, all charges against the unit count as Disordered Charges.",
+      "category": "Armour & Shields"
+    },
+    {
+      "name": "Enhanced Bionics",
+      "description": "Confers the Feel No Pain (5+) special rule.",
+      "category": "Bionics"
+    },
+    {
+      "name": "Techno-venomous Mechatendrils",
+      "description": "Makes D3 additional attacks at Initiative Step 1 resolved at S1, AP-, Haywire (6+).",
+      "category": "Mechatendrils"
+    },
+    {
+      "name": "Nest of Mechaserpents",
+      "description": "At Initiative Step 10, select one enemy model within 3\"; its Initiative (I) is treated as equal to the bearer's Initiative until end of Phase.",
+      "category": "Mechatendrils"
+    },
+    {
+      "name": "The Iron Mantle",
+      "description": "Confers Cataphractii Terminator Armour benefits (+1 W and +1 T included in Kravek Morne's profile) and improves his Chaos Sigil save from 4++ to 3++.",
+      "category": "Unique Armour"
+    },
+    {
+      "name": "Servo Arm",
+      "description": "Auxiliary cybernetic manipulator granting Battle Smith / siege repair capability.",
+      "category": "Cybernetics"
+    }
+  ],
+  "addedWeapons": {
+    "General Melee": [
+      { "name": "Graviton Mace", "type": "Melee", "range": "Melee", "strength": "+2", "ap": 3, "rules": ["Concussive", "Haywire (5+)", "Crushing (5+)"] },
+      { "name": "Siege Breaker Mace", "type": "Melee", "range": "Melee", "strength": "+2", "ap": 2, "rules": ["Concussive", "Crushing (6+)"] },
+      { "name": "Power Saw", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 2, "rules": ["Specialist Weapon", "Sunder"] }
+    ],
+    "Bolt Weapons": [
+      { "name": "Shrapnel Pistol", "type": "Pistol 1", "range": "12\"", "strength": 3, "ap": 6, "rules": ["Shred"] },
+      { "name": "Shrapnel Boltgun", "type": "Rapid Fire 1", "range": "24\"", "strength": 3, "ap": 6, "rules": ["Shred"] },
+      { "name": "Linked Shrapnel Boltgun", "type": "Rapid Fire 1", "range": "24\"", "strength": 3, "ap": 6, "rules": ["Linked", "Shred"] },
+      { "name": "Shrapnel Cannon", "type": "Heavy 3", "range": "36\"", "strength": 4, "ap": 5, "rules": ["Pinning", "Shred"] },
+      { "name": "Linked Shrapnel Cannon", "type": "Heavy 3", "range": "36\"", "strength": 4, "ap": 5, "rules": ["Linked", "Pinning", "Shred"] }
+    ],
+    "Artillery & Power Weapons": [
+      { "name": "Earthshaker Cannon", "type": "Heavy 1", "range": "98\"", "strength": 9, "ap": 3, "rules": ["Blast (Large)", "Ordnance", "Indirect Fire"] },
+      { "name": "Dark Fire Cannon", "type": "Heavy 1", "range": "24\"", "strength": 8, "ap": 1, "rules": ["Lance", "Gets Hot!"] },
+      { "name": "Quad Icarus Lascannons", "type": "Heavy 2", "range": "48\"", "strength": 9, "ap": 2, "rules": ["Linked", "Skyfire"] }
+    ],
+    "Unique & Vehicle Weapons": [
+      { "name": "Disemboweler", "type": "Melee", "range": "Melee", "strength": "+2", "ap": 3, "rules": ["Master-Crafted", "Shred"] },
+      { "name": "Last Argument", "type": "Melee", "range": "Melee", "strength": 10, "ap": 2, "rules": ["Master-Crafted", "Deflagrate", "Unwieldy", "Two-Handed"] }
+    ]
+  },
+  "relics": [
+    {
+      "name": "Fleshmetal Exoskeleton",
+      "cost": 35,
+      "description": "Gains +1 Toughness (T), a 2+ Armour Save, Regeneration, and Feel No Pain (4+)."
+    },
+    {
+      "name": "Cranium Malevolus",
+      "cost": 15,
+      "description": "In your Shooting Phase, pick an enemy Vehicle, Knight, Aircraft, Drone, Automata, or Battlesuit unit within 18\" to take D6+1 S1, AP-, Haywire (4+) automatic hits."
+    },
+    {
+      "name": "Warpbreacher",
+      "cost": 10,
+      "description": "At the start of your Shooting Phase, pick a friendly Vehicle within 3\"; it gains the Daemon special rule for the rest of the battle."
+    },
+    {
+      "name": "Spite Spitter",
+      "cost": 5,
+      "description": "Exchange Boltgun for Spite Spitter.",
+      "weapon": { "name": "Spite Spitter", "type": "Rapid Fire 2", "range": "30\"", "strength": 5, "ap": 3, "rules": ["Master-Crafted"] }
+    },
+    {
+      "name": "The Axe of the Forgemaster",
+      "cost": 5,
+      "description": "Exchange Power Axe for The Axe of the Forgemaster.",
+      "weapon": { "name": "The Axe of the Forgemaster", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 2, "rules": ["Master-Crafted", "Unwieldy", "Haywire (2+)"] }
+    }
+  ],
+  "warlordTraits": [
+    {
+      "id": "wt-iw-master-blasphemous-machines",
+      "category": "Iron Warriors",
+      "name": "Master of Blasphemous Machines",
+      "lore": "An innate mastery over daemon-forged automata.",
+      "effect": "Field Iron Legion Castellax Battle-Automata as Troops choices (they gain Support Squad). Gains Battle Smith (1), or improves existing Battle Smith (x) by +1."
+    },
+    {
+      "id": "wt-iw-master-of-fortifications",
+      "category": "Iron Warriors",
+      "name": "Master of Fortifications",
+      "lore": "An iron bulwark of implacable tenacity.",
+      "effect": "All Fortifications in your army gain a 4+ Invulnerable save instead of 5+."
+    },
+    {
+      "id": "wt-iw-master-ruinous-ordnance",
+      "category": "Iron Warriors",
+      "name": "Master of Ruinous Ordnance",
+      "lore": "Perfected siege warfare over ten thousand years.",
+      "effect": "At start of Shooting Phase, select 1 friendly Iron Warriors unit within 12\"; its Blast (x) and Indirect Fire weapons gain Sunder until end of Phase."
+    },
+    {
+      "id": "wt-iw-shontu-lives",
+      "category": "Iron Warriors",
+      "name": "Shon'tu Lives!",
+      "lore": "Slain many times, yet the Warsmith always returns.",
+      "effect": "The first time Shon'tu would be slain and removed from play, he remains on the Battlefield with all Wounds remaining.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-iw-hybrid-heritage",
+      "category": "Iron Warriors",
+      "name": "Hybrid Heritage",
+      "lore": "Forged from stolen gene-seed of hated rivals.",
+      "effect": "Gains Siege Attacker, Hatred (Imperial Fists), and re-rolls 1s to hit with Shrapnel Pistol.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-iw-calculated-victory",
+      "category": "Iron Warriors",
+      "name": "Calculated Victory",
+      "lore": "Inductii waves spent like ammunition and replaced at will.",
+      "effect": "Once per game, return 1 slain Inductii unit as a summoned unit via Outflank into your deployment zone.",
+      "isPresetOnly": true
+    }
+  ],
+  "ritesOfWar": [
+    {
+      "id": "row-iw-olympic-grand-company",
+      "name": "Olympic Grand Company",
+      "lore": "Grand Companies prosecuting attrition warfare behind Castellan Rhinos and Inductii meat-shields.",
+      "restrictions": [
+        "Your army must include at least 2 units of Inductii Squads.",
+        "Your army must include at least 1 Chaos Lord.",
+        "All Legionnaire Squads in your army gain the Support Squad special rule."
+      ],
+      "benefits": [
+        "Iron Havoc units may be fielded as Elites choices.",
+        "Inductii units in your army may re-roll 1 dice when making a Pinning test.",
+        "Rhino APC units may be upgraded to Castellan Rhino APCs for 30pts (+1 FA/SA and Firing Ports (2))."
+      ]
+    },
+    {
+      "id": "row-iw-obliterator-cult",
+      "name": "Obliterator Cult",
+      "lore": "Pragmatic unleashing of the techno-virus monsters guarded by Warpsmiths.",
+      "restrictions": [
+        "Your army must include at least 2 units of Obliterators.",
+        "Your army must include at least 1 Chaos Champion with no upgrades.",
+        "Your army must include 1 Chaos Champion upgraded to be a Warp Smith."
+      ],
+      "benefits": [
+        "You may field Obliterators as Troops choices instead of Heavy Support (they gain Support Squad).",
+        "You may field Mutilators as Troops choices instead of Elites (they gain Support Squad).",
+        "All Heavy Bolters that an Obliterator unit is equipped with are exchanged for Shrapnel Cannons for 0pts."
+      ]
+    },
+    {
+      "id": "row-iw-iron-nexus",
+      "name": "Iron Nexus",
+      "lore": "Overlapping fields of fire from ferrocrete bastions, minefields, and redoubts.",
+      "restrictions": [
+        "Your army must include at least 2 units of Bastions.",
+        "Your army must include a Firestorm Redoubt.",
+        "Your army must include a Chaos Lord with the Warsmith upgrade."
+      ],
+      "benefits": [
+        "Gain 1 additional Fortification slot per 1,000pts.",
+        "May field Bastions as Dedicated Transports.",
+        "May field Aegis Defence Lines without taking up a Force Organization Slot.",
+        "All terrain, including open terrain, within 6\" of a Bastion or Firestorm Redoubt counts as Dangerous Terrain."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-iw-shontu",
+      "name": "Shon'tu",
+      "role": "HQ",
+      "points": 110,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Shon'tu Lives!",
+      "stats": {
+        "Shon'tu": { "M": "6\"", "WS": 6, "BS": 5, "S": 4, "T": 4, "W": 4, "I": 5, "A": 4, "Ld": 10, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Linked Shrapnel Boltgun", "Indomitus Terminator Armour", "Chaos Sigil", "Disemboweler"],
+      "specialRules": ["Allegiance: Iron Warriors", "Iron Within, Iron Without", "Abhor Mutation", "Tank Hunter", "Let the Galaxy Burn", "Lord of Damnation", "Last Stand", "Grand Tyrant", "Bulky (2)", "Deep Strike", "Relentless", "Character", "Limit: 1 per Army"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marines", "Iron Warriors", "Chaos Lord", "Shon'tu", "Unique", "M31"]
+    },
+    {
+      "id": "unit-iw-honsou",
+      "name": "Honsou",
+      "role": "HQ",
+      "points": 120,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Hybrid Heritage",
+      "stats": {
+        "Honsou": { "M": "6\"", "WS": 6, "BS": 6, "S": 4, "T": 4, "W": 4, "I": 5, "A": 4, "Ld": 10, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Warp Armour", "Chaos Sigil", "Shrapnel Pistol", "Linked Shrapnel Boltgun", "Power Axe", "Servo Arm", "Frag Grenades", "Krak Grenades"],
+      "specialRules": ["Allegiance: Iron Warriors", "Iron Within, Iron Without", "Abhor Mutation", "Tank Hunter", "Let the Galaxy Burn", "Lord of Damnation", "Regeneration", "Feel No Pain (6+)", "Hatred (Ultramarines)", "Character", "Limit: 1 per Army"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marines", "Iron Warriors", "Chaos Lord", "Honsou", "Unique", "M31"]
+    },
+    {
+      "id": "unit-iw-kravek-morne",
+      "name": "Kravek Morne",
+      "role": "HQ",
+      "points": 150,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Calculated Victory",
+      "stats": {
+        "Kravek Morne": { "M": "5\"", "WS": 6, "BS": 6, "S": 4, "T": 5, "W": 5, "I": 5, "A": 4, "Ld": 10, "Sv": "2+", "Inv": "3+" }
+      },
+      "defaultWargear": ["The Iron Mantle", "Chaos Sigil", "Last Argument", "Linked Shrapnel Boltgun", "2 Servo Arm", "Techno-venomous Mechatendrils"],
+      "specialRules": ["Allegiance: Iron Warriors", "Iron Within, Iron Without", "Abhor Mutation", "Tank Hunter", "Let the Galaxy Burn", "Lord of Damnation", "Bulky (2)", "Slow & Purposeful", "Feel No Pain (5+)", "Character", "Limit: 1 per Army"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marines", "Iron Warriors", "Chaos Lord", "Kravek Morne", "Terminator", "Unique", "M31"]
+    },
+    {
+      "id": "unit-iw-tyrant-siege-terminators",
+      "name": "Tyrant Siege Terminators",
+      "role": "Elite",
+      "points": 330,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "limitPerDetachment": 1,
+      "stats": {
+        "Tyrant Siege Terminator": { "M": "5\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 4, "A": 2, "Ld": 7, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Cataphractii Terminator Armour", "Linked Shrapnel Boltgun", "Power Fist", "Missile Launcher"],
+      "specialRules": ["Allegiance: Iron Warriors", "Iron Within, Iron Without", "Abhor Mutation", "Tank Hunter", "Let the Galaxy Burn", "Relentless", "Slow & Purposeful", "Bulky (2)", "Night Vision", "Firing Protocols (2)", "Expendable", "Limit: 1 per Detachment"],
+      "options": [
+        { "id": "opt-iw-tst-cfist", "name": "Exchange Power Fist for Chainfist", "cost": 5, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Iron Warriors", "Tyrant Siege Terminators", "Terminators", "M31"]
+    },
+    {
+      "id": "unit-iw-earthshaker-carriage",
+      "name": "Earthshaker Carriage",
+      "role": "Elite",
+      "points": 100,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "stats": {
+        "Earthshaker Carriage": { "M": "6\"", "WS": 4, "BS": 4, "S": 4, "T": 5, "W": 4, "I": 4, "A": 3, "Ld": 7, "Sv": "3+" }
+      },
+      "defaultWargear": ["Power Armour", "Close Combat Weapon", "Bolt Pistol", "Boltgun", "Frag Grenades", "Krak Grenades", "Earthshaker Cannon"],
+      "specialRules": ["Allegiance: Iron Warriors", "Iron Within, Iron Without", "Abhor Mutation", "Tank Hunter", "Slow & Purposeful", "Field Piece"],
+      "options": [
+        { "id": "opt-iw-ec-demolisher", "name": "Exchange Earthshaker Cannon for Demolisher Cannon", "cost": 10, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marines", "Iron Warriors", "Earthshaker Carriage", "Artillery"]
+    },
+    {
+      "id": "unit-iw-castellax-battle-automata",
+      "name": "Iron Legion Castellax Battle Automata",
+      "role": "Elite",
+      "points": 115,
+      "perModelCost": 115,
+      "unitType": "Automata",
+      "modelsCount": 1,
+      "maxModelsCount": 2,
+      "stats": {
+        "Castellax Battle Automata": { "M": "5\"", "WS": 4, "BS": 4, "S": 7, "T": 6, "W": 4, "I": 3, "A": 3, "Ld": 7, "Sv": "2+", "Inv": "5+" }
+      },
+      "defaultWargear": ["Warp Armour", "2 Close Combat Weapon", "2 Shrapnel Boltgun", "1 Shrapnel Cannon", "Atomantic Shielding"],
+      "specialRules": ["Allegiance: Iron Warriors", "Iron Within, Iron Without", "Abhor Mutation", "Tank Hunter", "Relentless", "Slow & Purposeful", "Move Through Cover", "Hammer of Wrath (1)", "Firing Protocols (3)"],
+      "options": [
+        { "id": "opt-iw-cast-add", "name": "Include 1 additional Iron Legion Castellax Battle Automata for 115pts.", "cost": 115, "type": "add_model" },
+        { "id": "opt-iw-cast-flamers", "name": "Exchange 2 Shrapnel Boltguns for 2 Flamers", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-iw-cast-mm", "name": "Exchange Shrapnel Cannon for Multi-Melta", "cost": 25, "type": "exchange_weapon" },
+        { "id": "opt-iw-cast-dfc", "name": "Exchange Shrapnel Cannon for Dark Fire Cannon", "cost": 25, "type": "exchange_weapon" },
+        { "id": "opt-iw-cast-saws", "name": "Exchange 2 Close Combat Weapons for 2 Power Saws", "cost": 30, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marines", "Iron Warriors", "Cybernetica", "Iron Legion Castellax Battle Automata", "M31"]
+    },
+    {
+      "id": "unit-iw-iron-havocs",
+      "name": "Iron Havocs",
+      "role": "Heavy Support",
+      "points": 140,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "modelLayouts": [
+        { "name": "Aspiring Champion", "count": 1, "isLeader": true, "statsKey": "Aspiring Champion", "wargear": ["Boltgun", "Bolt Pistol", "Power Armour", "Chainsword", "Frag Grenades", "Krak Grenades"] },
+        { "name": "Iron Havocs", "count": 4, "statsKey": "Iron Havocs", "wargear": ["Close Combat Weapon", "Shrapnel Cannon", "Bolt Pistol", "Power Armour", "Frag Grenades", "Krak Grenades"] }
+      ],
+      "stats": {
+        "Iron Havocs": { "M": "6\"", "WS": 4, "BS": 5, "S": 4, "T": 4, "W": 1, "I": 4, "A": 2, "Ld": 7, "Sv": "3+" },
+        "Aspiring Champion": { "M": "6\"", "WS": 4, "BS": 5, "S": 4, "T": 4, "W": 1, "I": 4, "A": 2, "Ld": 8, "Sv": "3+" }
+      },
+      "defaultWargear": ["Close Combat Weapon", "Shrapnel Cannon", "Bolt Pistol", "Power Armour", "Frag Grenades", "Krak Grenades"],
+      "specialRules": ["Allegiance: Iron Warriors", "Iron Within, Iron Without", "Abhor Mutation", "Tank Hunter", "Let the Galaxy Burn"],
+      "options": [
+        { "id": "opt-iw-ih-ml", "name": "Exchange Shrapnel Cannon for Missile Launcher", "cost": 15, "type": "exchange_weapon", "maxCount": 4 },
+        { "id": "opt-iw-ih-las", "name": "Exchange Shrapnel Cannon for Lascannon", "cost": 20, "type": "exchange_weapon", "maxCount": 4 },
+        { "id": "opt-iw-ih-hf", "name": "Exchange Shrapnel Cannon for Heavy Flamer", "cost": 0, "type": "exchange_weapon", "maxCount": 4 },
+        { "id": "opt-iw-ih-rcc", "name": "Exchange Shrapnel Cannon for Reaper Chain Cannon", "cost": 0, "type": "exchange_weapon", "maxCount": 4 },
+        { "id": "opt-iw-ih-auto", "name": "Exchange Shrapnel Cannon for Autocannon", "cost": 10, "type": "exchange_weapon", "maxCount": 4 },
+        { "id": "opt-iw-ih-pc", "name": "Exchange Shrapnel Cannon for Plasma Cannon", "cost": 20, "type": "exchange_weapon", "maxCount": 4 },
+        { "id": "opt-iw-ih-mm", "name": "Exchange Shrapnel Cannon for Multi-Melta", "cost": 20, "type": "exchange_weapon", "maxCount": 4 },
+        { "id": "opt-iw-ih-gc", "name": "Exchange Shrapnel Cannon for Grav Cannon", "cost": 10, "type": "exchange_weapon", "maxCount": 4 },
+        { "id": "opt-iw-ih-vc", "name": "Exchange Shrapnel Cannon for Volkite Culverin", "cost": 5, "type": "exchange_weapon", "maxCount": 4 },
+        { "id": "opt-iw-ih-champ-cb", "name": "Aspiring Champion: Exchange Boltgun for Combi Bolter", "cost": 1, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-cf", "name": "Aspiring Champion: Exchange Boltgun for Combi-Flamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-cp", "name": "Aspiring Champion: Exchange Boltgun for Combi-Plasma", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-cm", "name": "Aspiring Champion: Exchange Boltgun for Combi Melta", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-cg", "name": "Aspiring Champion: Exchange Boltgun for Combi Grav", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-ps", "name": "Aspiring Champion: Exchange Chainsword for Power Sword", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-pa", "name": "Aspiring Champion: Exchange Chainsword for Power Axe", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-pl", "name": "Aspiring Champion: Exchange Chainsword for Power Lance", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-pm", "name": "Aspiring Champion: Exchange Chainsword for Power Maul", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-pf", "name": "Aspiring Champion: Exchange Chainsword for Power Fist", "cost": 20, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-th", "name": "Aspiring Champion: Exchange Chainsword for Thunder Hammer", "cost": 25, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-lc", "name": "Aspiring Champion: Exchange Chainsword for Lightning Claw", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-pp", "name": "Aspiring Champion: Exchange Bolt Pistol for Plasma Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-hf", "name": "Aspiring Champion: Exchange Bolt Pistol for Hand Flamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-gp", "name": "Aspiring Champion: Exchange Bolt Pistol for Grav Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-vcal", "name": "Aspiring Champion: Exchange Bolt Pistol for Volkite Caliver", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-iw-ih-champ-mb", "name": "Aspiring Champion: Take Melta Bomb for 5pts.", "cost": 5, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-iw-ih-champ-auspex", "name": "Aspiring Champion: Take Auspex Scanner for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Desolator", "Iron Warriors", "Iron Havocs", "Veterans", "M31"]
+    },
+    {
+      "id": "unit-iw-legion-basilisk",
+      "name": "Legion Basilisk Artillery Gun",
+      "role": "Heavy Support",
+      "points": 130,
+      "unitType": "Vehicle",
+      "modelsCount": 1,
+      "stats": {
+        "Basilisk Artillery Gun": { "M": "12\"", "WS": 4, "BS": 4, "S": 6, "Front": 12, "Side": 10, "Rear": 10, "I": 4, "A": 3, "Ld": 8, "Capacity": 0 }
+      },
+      "defaultWargear": ["Marine Crew Weapons", "Earthshaker Cannon (P)", "Heavy Bolter (P)", "Combi Bolter (S)", "Smoke Launchers", "Searchlight"],
+      "specialRules": ["Allegiance: Iron Warriors", "Iron Within, Iron Without", "Abhor Mutation", "Tank Hunter", "Relentless", "Hammer of Wrath (1)", "Firing Protocols (All)", "Fade & Fire"],
+      "options": [
+        { "id": "opt-iw-bas-hf", "name": "Exchange Heavy Bolter for Heavy Flamer (P)", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-iw-bas-demo", "name": "Exchange Earthshaker Cannon (P) for Demolisher Cannon (P)", "cost": 5, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marines", "Iron Warriors", "Legion Basilisk Artillery Gun", "M35"]
+    },
+    {
+      "id": "unit-iw-bastion",
+      "name": "Bastion",
+      "role": "Fortification",
+      "points": 120,
+      "unitType": "Fortification",
+      "modelsCount": 1,
+      "transportCapacity": 22,
+      "stats": {
+        "Bastion": { "M": "0\"", "WS": 0, "BS": 2, "S": 8, "Front": 13, "Side": 13, "Rear": 13, "I": 0, "A": 0, "Capacity": 22, "Inv": "5+" }
+      },
+      "defaultWargear": ["4 Heavy Bolter (P)"],
+      "specialRules": ["Allegiance: Iron Warriors", "Iron Within, Iron Without", "Garrison", "Firing Protocols (All)", "Icarus Defences"],
+      "options": [
+        { "id": "opt-iw-bastion-ac", "name": "Take Linked Autocannon (P) for 15pts.", "cost": 15, "type": "purchase_wargear", "quotaGroup": "bastion-roof", "quotaMax": 1 },
+        { "id": "opt-iw-bastion-las", "name": "Take Linked Lascannon (P) for 20pts.", "cost": 20, "type": "purchase_wargear", "quotaGroup": "bastion-roof", "quotaMax": 1 },
+        { "id": "opt-iw-bastion-sensor", "name": "Take Sensor Relay for 10pts.", "cost": 10, "type": "purchase_wargear", "quotaGroup": "bastion-roof", "quotaMax": 1 },
+        { "id": "opt-iw-bastion-hidden", "name": "Take Hidden Entrances for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 }
+      ],
+      "keywords": ["Chaos", "Iron Warriors", "Bastion", "Fortification", "M31"]
+    },
+    {
+      "id": "unit-iw-aegis-defence-line",
+      "name": "Aegis Defence Line",
+      "role": "Fortification",
+      "points": 0,
+      "unitType": "Fortification",
+      "modelsCount": 1,
+      "stats": {
+        "Aegis Defence Line": { "M": "0\"", "WS": 0, "BS": 0, "S": 0, "Front": 10, "Side": 10, "Rear": 10, "I": 0, "A": 0, "Inv": "5+" }
+      },
+      "defaultWargear": [],
+      "specialRules": ["Allegiance: Iron Warriors", "Iron Within, Iron Without", "Aegis Defence Line"],
+      "options": [],
+      "keywords": ["Chaos", "Iron Warriors", "Aegis Defence Line", "Fortification", "M31"]
+    },
+    {
+      "id": "unit-iw-firestorm-redoubt",
+      "name": "Firestorm Redoubt",
+      "role": "Fortification",
+      "points": 140,
+      "unitType": "Fortification",
+      "modelsCount": 1,
+      "transportCapacity": 42,
+      "stats": {
+        "Firestorm Redoubt": { "M": "0\"", "WS": 0, "BS": 2, "S": 8, "Front": 13, "Side": 13, "Rear": 13, "I": 0, "A": 0, "Capacity": 42, "Inv": "5+" }
+      },
+      "defaultWargear": ["2 Quad Icarus Lascannons (P)"],
+      "specialRules": ["Allegiance: Iron Warriors", "Iron Within, Iron Without", "Garrison", "Firing Protocols (All)"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marines", "Iron Warriors", "Firestorm Redoubt", "Fortification", "M31"]
+    }
+  ]
+}

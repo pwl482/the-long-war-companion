@@ -1,0 +1,613 @@
+{
+  "id": "codex-csm-world-eaters",
+  "name": "Codex Supplement: World Eaters",
+  "version": "5.0",
+  "faction": "World Eaters",
+  "unitIdPrefix": "we",
+  "baseCodexId": "codex-csm",
+  "description": "XII Traitor Legion — Blood-crazed berserkers and chain-weapon butchers sworn to Khorne.",
+  "lore": "Once the War Hounds and now the maddened berserkers of the XII Legion, the World Eaters drive Butcher's Nails deep into their skulls and charge howling into carnage to spill blood and harvest skulls for Khorne.",
+  "allegiances": [],
+  "replacePlaceholderFactionName": "World Eaters",
+  "baseUnitIds": [
+    "unit-csm-daemon-prince",
+    "unit-csm-chaos-lord",
+    "unit-csm-chaos-champion",
+    "unit-csm-inductii-squad",
+    "unit-csm-chosen",
+    "unit-csm-possessed",
+    "unit-csm-mutilators",
+    "unit-csm-castraferrum-dreadnought",
+    "unit-csm-contemptor-dreadnought",
+    "unit-csm-venom-crawler",
+    "unit-csm-rhino-apc",
+    "unit-csm-land-raider",
+    "unit-csm-dreadclaw-drop-pod",
+    "unit-csm-kharybdis-assault-claw",
+    "unit-csm-termite-assault-drill",
+    "unit-csm-heldrake",
+    "unit-csm-hell-blade",
+    "unit-csm-hell-talon",
+    "unit-csm-xiphon-interceptor",
+    "unit-csm-storm-eagle-gunship",
+    "unit-csm-chaos-bike-squad",
+    "unit-csm-raptors",
+    "unit-csm-warp-talons",
+    "unit-csm-chaos-spawn",
+    "unit-csm-proteus-land-speeder",
+    "unit-csm-javelin-attack-speeder",
+    "unit-csm-sabre-strike-tank",
+    "unit-csm-havocs",
+    "unit-csm-obliterators",
+    "unit-csm-rapier-battery",
+    "unit-csm-fiend-pack",
+    "unit-csm-defiler",
+    "unit-csm-predator-mbt",
+    "unit-csm-vindicator-siege-tank",
+    "unit-csm-arquitor-bombard",
+    "unit-csm-deredeo-dreadnought",
+    "unit-csm-fire-raptor-gunship",
+    "unit-csm-vindicator-laser-destroyer",
+    "unit-csm-sicaran-heavy-tank",
+    "unit-csm-kratos-super-heavy-tank",
+    "unit-csm-leviathan-dreadnought",
+    "unit-csm-spartan-assault-tank",
+    "unit-csm-cerberus",
+    "unit-csm-falchion",
+    "unit-csm-fellblade",
+    "unit-csm-mastodon",
+    "unit-csm-typhon-siege-tank",
+    "unit-csm-thunderhawk-gunship",
+    "unit-csm-hammerfall-bunker",
+    "unit-csm-noctolith-crown"
+  ],
+  "inheritBaseWeapons": true,
+  "inheritBaseWargear": true,
+  "inheritBaseArmours": true,
+  "inheritBaseRelics": false,
+  "inheritBaseWarlordTraits": true,
+  "inheritBaseRitesOfWarIds": [
+    "row-raptor-assault",
+    "row-engine-horde",
+    "row-heavy-mechanized-assault",
+    "row-chosen-host"
+  ],
+  "inheritBasePsychicPowers": false,
+  "stripBasePsychicPowersOnUnits": true,
+  "inheritBaseMachineRites": true,
+  "inheritBasePrayers": true,
+  "removeGlobalMarkOptions": ["all"],
+  "armySpecialRules": [
+    {
+      "name": "Allegiance: World Eaters",
+      "description": "All units with the World Eaters keyword gain The Butchers Nails and Servants of Slaughter.",
+      "detail": "The Butchers Nails: World Eaters units automatically pass all Panic Tests in the Combat Phase and gain the Frenzy special rule. Servants of Slaughter: All units must have Mark of Khorne / Khorne keyword (free); only Khorne Chaos Daemons & Khorne Renegades & Heretics allies allowed; your army may not include any units with the Psyker keyword in any detachment. A World Eaters Warlord may purchase a second Warlord Trait for +15pts."
+    },
+    {
+      "name": "The Butchers Nails",
+      "description": "World Eaters units automatically pass all Panic Tests in the Combat Phase and gain the Frenzy special rule."
+    },
+    {
+      "name": "Servants of Slaughter",
+      "description": "All units must have Mark of Khorne / Khorne keyword. Allied Chaos Daemons and Renegades & Heretics must have Khorne keyword. No Psykers allowed in any detachment."
+    }
+  ],
+  "globalUnitPatches": [
+    {
+      "addKeywords": ["World Eaters", "Khorne"],
+      "addSpecialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter", "Mark of Khorne", "Frenzy"],
+      "removeOptionPatterns": [
+        "Daemon Weapon of (?:Undivided|Nurgle|Tzeentch|Slaanesh)"
+      ]
+    },
+    {
+      "when": {
+        "isNonVehicle": true,
+        "optionsNameIncludes": ["Chainsword"]
+      },
+      "addOptions": [
+        { "id": "opt-we-{unit}-chain-axe", "name": "Exchange Chainsword for Chain Axe", "cost": 2, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "isNonVehicle": true,
+        "defaultWargearIncludes": ["Chainsword"]
+      },
+      "addOptions": [
+        { "id": "opt-we-{unit}-chain-axe", "name": "Exchange Chainsword for Chain Axe", "cost": 2, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "unitIds": ["unit-csm-chaos-lord", "unit-csm-chaos-champion"]
+      },
+      "addOptions": [
+        { "id": "opt-we-{unit}-excoraitor", "name": "Exchange Power Axe for Excoraitor Chainaxe", "cost": 3, "type": "exchange_weapon" },
+        { "id": "opt-we-{unit}-eviscerator", "name": "Exchange Power Fist for Eviscerator", "cost": 10, "type": "exchange_weapon" }
+      ]
+    }
+  ],
+  "unitOverrides": [
+    {
+      "baseUnitId": "unit-csm-daemon-prince",
+      "removeOptionIds": ["opt-csm-dp-psyker1", "opt-csm-dp-psyker2"]
+    },
+    {
+      "baseUnitId": "unit-csm-chaos-lord",
+      "removeOptionIds": [
+        "opt-csm-chaos-lord-1",
+        "opt-csm-chaos-lord-2",
+        "opt-csm-chaos-lord-psyker2",
+        "opt-csm-chaos-lord-force-sword",
+        "opt-csm-chaos-lord-force-axe",
+        "opt-csm-chaos-lord-force-stave"
+      ]
+    },
+    {
+      "baseUnitId": "unit-csm-chaos-champion",
+      "removeOptionIds": [
+        "opt-csm-chaos-champion-1",
+        "opt-csm-champ-force-sword",
+        "opt-csm-champ-force-axe",
+        "opt-csm-champ-force-stave"
+      ],
+      "addOptions": [
+        {
+          "id": "opt-we-champ-berserker-surgeon",
+          "name": "Berserker Surgeon (Feel No Pain (5+) & Hatred (Space Marines) to self and attached unit) for 15pts.",
+          "cost": 15,
+          "type": "upgrade_character"
+        },
+        {
+          "id": "opt-we-champ-sage-of-slaughter",
+          "name": "Sage of Slaughter (+1 Attack from Frenzy without Frenzy restrictions, +1 Ld) for 25pts.",
+          "cost": 25,
+          "type": "upgrade_character"
+        }
+      ]
+    },
+    {
+      "baseUnitId": "unit-csm-hammerfall-bunker",
+      "pointsOverride": 145
+    }
+  ],
+  "addedWargear": [
+    {
+      "name": "Armour of Khorne",
+      "description": "Confers a 2+ Armour save. A model equipped with this Armour cannot be targeted by Psychic Powers or Psychic Weapons.",
+      "category": "Unique Armour"
+    },
+    {
+      "name": "Daemonic Mount",
+      "description": "Juggernaut mount granting Cavalry-like speed and Hammer of Wrath (1).",
+      "category": "Mount"
+    }
+  ],
+  "addedWeapons": {
+    "Chain Weapons": [
+      { "name": "Chain Axe", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 5, "rules": ["Shred"] },
+      { "name": "Excoraitor Chainaxe", "type": "Melee", "range": "Melee", "strength": "+2", "ap": 3, "rules": ["Two-Handed", "Unwieldy", "Shred"] },
+      { "name": "Eviscerator", "type": "Melee", "range": "Melee", "strength": "X2", "ap": 1, "rules": ["Unwieldy", "Shred", "Two-Handed", "Sunder"] },
+      { "name": "Heavy Chain Glaive", "type": "Melee", "range": "Melee", "strength": "+2", "ap": 3, "rules": ["Shred", "Reach", "Two-Handed"] }
+    ],
+    "General Melee": [
+      { "name": "Barb-Hook Lash", "type": "Melee", "range": "Melee", "strength": "User", "ap": 5, "rules": ["Two-Handed", "Reach", "Swift Strike"] },
+      { "name": "Falax Blade", "type": "Melee", "range": "Melee", "strength": "User", "ap": 6, "rules": ["Specialist Weapon", "Rending (6+)"] },
+      { "name": "Meteor Hammer", "type": "Melee", "range": "Melee", "strength": "+2", "ap": 4, "rules": ["Two-Handed", "Reach", "Crushing (6+)"] },
+      { "name": "Slaughter Blade", "type": "Melee", "range": "Melee", "strength": "User", "ap": 3, "rules": ["Sweeping (1)", "Specialist Weapon"] },
+      { "name": "Hell Crusher Claws", "type": "Melee", "range": "Melee", "strength": "X2", "ap": 2, "rules": ["Unwieldy", "Crushing (4+)"] },
+      { "name": "Great Cleaver of Khorne", "type": "Melee", "range": "Melee", "strength": "X2", "ap": 2, "rules": ["Unwieldy", "Crushing (5+)", "Macro"] }
+    ],
+    "Unique & Vehicle Weapons": [
+      { "name": "Gore Child", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 2, "rules": ["Master-Crafted", "Arcing (5+)", "Shred", "Rending (6+)", "Gets Hot!"] },
+      { "name": "Claw of Demnos", "type": "Melee", "range": "Melee", "strength": "X2", "ap": 2, "rules": ["Master-Crafted", "Unwieldy", "Crushing (6+)"] },
+      { "name": "Skulltaker Axe", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 3, "rules": ["Master-Crafted", "Arcing (5+)"] },
+      { "name": "Skull Crusher Horn", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 4, "rules": ["Crushing (6+)"] },
+      { "name": "Sanmni'arius", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 3, "rules": ["Master-Crafted", "Murderous Strike (5+)"] },
+      { "name": "Spinegrinder", "type": "Melee", "range": "Melee", "strength": "+2", "ap": 2, "rules": ["Master-Crafted", "Unwieldy", "Shred"] },
+      { "name": "Harpoon", "type": "Assault 1", "range": "18\"", "strength": 6, "ap": 3, "rules": ["Skewered"] },
+      { "name": "Gorestorm Cannon", "type": "Heavy 1", "range": "24\"", "strength": 8, "ap": 3, "rules": ["Blast (Small)"] },
+      { "name": "Hades Gatling Cannon", "type": "Heavy 10", "range": "24\"", "strength": 4, "ap": 5, "rules": ["Pinning", "Rending (6+)"] },
+      { "name": "Daemongore Cannon", "type": "Heavy 1", "range": "18\"", "strength": 7, "ap": 4, "rules": ["Blast (Large)"] },
+      { "name": "Ichor Cannon", "type": "Heavy 1", "range": "12\"", "strength": 6, "ap": 5, "rules": ["Spray"] },
+      { "name": "Skull Hurler", "type": "Heavy 1", "range": "60\"", "strength": 8, "ap": 3, "rules": ["Blast (Small)"] },
+      { "name": "Scorpion Cannon", "type": "Heavy 6", "range": "24\"", "strength": 5, "ap": 5, "rules": ["Linked"] }
+    ]
+  },
+  "relics": [
+    {
+      "name": "The Talisman of Burning Blood",
+      "cost": 15,
+      "description": "Bearer and any attached unit gain +3\" to their Movement (M) characteristic."
+    },
+    {
+      "name": "Gorefather",
+      "cost": 20,
+      "description": "Exchange Chain Axe for Gorefather.",
+      "weapon": { "name": "Gorefather", "type": "Melee", "range": "Melee", "strength": "+2", "ap": 2, "rules": ["Master-Crafted", "Shred", "Murderous Strike (5+)", "Sunder", "Two-Handed", "Unwieldy"] }
+    },
+    {
+      "name": "Bloodfeeder",
+      "cost": 5,
+      "description": "Exchange Power Axe for Bloodfeeder (2D6 Attacks instead of A characteristic).",
+      "weapon": { "name": "Bloodfeeder", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 2, "rules": ["Master-Crafted", "Unwieldy", "Blood Hungry"] }
+    },
+    {
+      "name": "Brass Collar of Borghaster",
+      "cost": 10,
+      "description": "When targeted by a Psychic Power or Psychic Weapon, roll D6: on 4+ the Psyker suffers a Perils of the Warp."
+    },
+    {
+      "name": "The Crimson Killer",
+      "cost": 5,
+      "description": "Exchange Plasma Pistol for The Crimson Killer.",
+      "weapon": { "name": "The Crimson Killer", "type": "Pistol 1", "range": "12\"", "strength": 7, "ap": 2, "rules": ["Master-Crafted", "Bane (Infantry)"] }
+    },
+    {
+      "name": "The Berserker Glaive",
+      "cost": 10,
+      "description": "Exchange Eviscerator or Heavy Chain Glaive for The Berserker Glaive.",
+      "weapon": { "name": "The Berserker Glaive", "type": "Melee", "range": "Melee", "strength": "+2", "ap": 3, "rules": ["Master-Crafted", "Two-Handed", "Specialist Weapon", "Endless Rage"] }
+    }
+  ],
+  "warlordTraits": [
+    {
+      "id": "wt-we-violent-urgency",
+      "category": "World Eaters",
+      "name": "Violent Urgency",
+      "lore": "Bloodlust pushes the Butcher's Nails of nearby warriors into overdrive.",
+      "effect": "This Warlord and any attached unit may re-roll all Charge rolls in the Charge Phase."
+    },
+    {
+      "id": "wt-we-arch-slaughterer",
+      "category": "World Eaters",
+      "name": "Arch Slaughterer",
+      "lore": "Surrounded by foes to kill, the Warlord surrenders completely to the Nails.",
+      "effect": "At the start of each Combat Phase, gains +D3 to their Attacks (A) characteristic until the end of the Phase."
+    },
+    {
+      "id": "wt-we-true-berzerker",
+      "category": "World Eaters",
+      "name": "True Berzerker",
+      "lore": "Brushes aside fatal wounds to claim more skulls for Khorne.",
+      "effect": "Gains Feel No Pain (6+) and Raving Madman."
+    },
+    {
+      "id": "wt-we-indiscriminate-rage",
+      "category": "World Eaters",
+      "name": "Indiscriminate Rage",
+      "lore": "Kharn kills friend and foe alike in an endless tide of blood.",
+      "effect": "Gains the Rage special rule, and when activating Rage gains +3 Attacks instead of +1.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-we-red-wake",
+      "category": "World Eaters",
+      "name": "Red Wake",
+      "lore": "Lord Invocatus blazes across reality atop his Juggernaut.",
+      "effect": "When successfully charging, friendly Khorne units gain +1 to Charge rolls; once per game can grant friendly Khorne units in LoS Fleet for the Movement Phase.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-we-primarch-xii",
+      "category": "World Eaters",
+      "name": "Primarch of the XII",
+      "lore": "The Red Angel's fury turns retreat into slaughter.",
+      "effect": "Friendly World Eaters units with visibility may use Angron's Ld; while alive on the battlefield, all World Eaters units gain +1\" to Sweeping Advance rolls.",
+      "isPresetOnly": true
+    }
+  ],
+  "ritesOfWar": [
+    {
+      "id": "row-we-butcher-horde",
+      "name": "Butcher Horde",
+      "lore": "Crazed waves of Khorne Berzerkers and Eightbound advancing behind chained Red Butchers.",
+      "restrictions": [
+        "Your army must include at least 1 Khorne Berzerkers unit.",
+        "Your army must include at least 1 Eightbound unit.",
+        "Your army may not include an Allied Detachment.",
+        "Your army may not include Bike, Cavalry, Aircraft, or Vehicle units that do not have the Transport special rule."
+      ],
+      "benefits": [
+        "Khorne Berzerkers units in your army gain the Blood Hungry special rule.",
+        "You may field Red Butchers as Troops choices (they gain Support Squad).",
+        "Eightbound become Limit: 3 per Detachment."
+      ]
+    },
+    {
+      "id": "row-we-gorekin-of-khorne",
+      "name": "Gorekin of Khorne",
+      "lore": "World Eaters marching alongside Khorne daemons and frenzied cultist hordes beneath raining meteors and flaming skulls.",
+      "restrictions": [
+        "Your army must include at least 1 unit with the Daemon special rule for every 1,000pts.",
+        "Your army must include a Bloodthirster or Daemon Prince unit.",
+        "Your army must include at least 1 Cultist Mob."
+      ],
+      "benefits": [
+        "May field units from Codex Chaos Daemons that have the Mark of Khorne / Khorne keyword in your Primary Detachment.",
+        "May field units from Codex Renegades & Heretics that have the Mark of Khorne in your Primary Detachment.",
+        "Once per game, select 1 enemy unit to take D3+1 S8 AP- automatic hits (no Cover saves allowed)."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-we-slaughterbound",
+      "name": "Slaughterbound",
+      "role": "HQ",
+      "points": 135,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "limitPerDetachment": 1,
+      "stats": {
+        "Slaughterbound": { "M": "7\"", "WS": 6, "BS": 4, "S": 6, "T": 6, "W": 3, "I": 5, "A": 3, "Ld": 10, "Sv": "2+" }
+      },
+      "defaultWargear": ["Warp Armour", "Eviscerator", "Hideous Mutations", "Mark of Khorne"],
+      "specialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter", "Frenzy", "Let the Galaxy Burn", "Daemon", "Furious Charge", "Blood Hungry", "Feel No Pain (5+)", "Regeneration", "Bulky (3)", "Character", "Limit: 1 per Detachment"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marine", "World Eaters", "Slaughterbound", "Khorne", "Daemon", "M31"]
+    },
+    {
+      "id": "unit-we-kharn-the-betrayer",
+      "name": "Kharn, The Betrayer",
+      "role": "HQ",
+      "points": 120,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Indiscriminate Rage",
+      "stats": {
+        "Kharn, The Betrayer": { "M": "6\"", "WS": 6, "BS": 5, "S": 4, "T": 4, "W": 4, "I": 5, "A": 4, "Ld": 9, "Sv": "3+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Power Armour", "Plasma Pistol", "Gore Child", "Chaos Sigil", "Frag Grenades", "Krak Grenades", "Mark of Khorne"],
+      "specialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter", "Frenzy", "Let the Galaxy Burn", "Lord of Damnation", "Battle-Hardened", "Furious Charge", "The Betrayer", "Raving Madmen", "Too Angry to Die", "Character", "Limit: 1 per Army"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marine", "World Eaters", "Chaos Lord", "Kharn, The Betrayer", "Unique", "Khorne", "M31"]
+    },
+    {
+      "id": "unit-we-zhufor-the-impaler",
+      "name": "Zhufor, The Impaler",
+      "role": "HQ",
+      "points": 95,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Arch Slaughterer",
+      "stats": {
+        "Zhufor, the Impaler": { "M": "6\"", "WS": 5, "BS": 5, "S": 5, "T": 5, "W": 4, "I": 5, "A": 4, "Ld": 9, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Indomitus Terminator Armour", "Combi Bolter", "Claw of Demnos", "Skulltaker Axe", "Chaos Sigil", "Mark of Khorne"],
+      "specialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter", "Frenzy", "Let the Galaxy Burn", "Lord of Damnation", "Furious Charge", "Bulky (2)", "Deep Strike", "Relentless", "Character", "Limit: 1 per Army"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marine", "World Eaters", "Chaos Lord", "Terminator", "Zhufor, the Impaler", "Unique", "Khorne", "M31"]
+    },
+    {
+      "id": "unit-we-lord-invocatus",
+      "name": "Lord Invocatus",
+      "role": "HQ",
+      "points": 120,
+      "unitType": "Cavalry",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Red Wake",
+      "stats": {
+        "Lord Invocatus": { "M": "6\"", "WS": 6, "BS": 5, "S": 5, "T": 5, "W": 5, "I": 5, "A": 4, "Ld": 9, "Sv": "3+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Power Armour", "Power Axe", "Skull Crusher Horn", "Chaos Sigil", "Mark of Khorne"],
+      "specialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter", "Frenzy", "Let the Galaxy Burn", "Lord of Damnation", "Hammer of Wrath (1+D3)", "Furious Charge", "Fade & Fire", "Relentless", "Fleet", "Outflank", "Storming Charge", "Character", "Limit: 1 per Army"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marine", "World Eaters", "Chaos Lord", "Lord Invocatus", "Unique", "Khorne", "M31"]
+    },
+    {
+      "id": "unit-we-angron",
+      "name": "Angron, Daemon Primarch of the World Eaters",
+      "role": "HQ",
+      "points": 310,
+      "unitType": "Primarch",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "mandatoryWarlordIfIncluded": true,
+      "presetWarlordTrait": "Primarch of the XII",
+      "stats": {
+        "Angron, Daemon Primarch of the World Eaters": { "M": "13\"", "WS": 7, "BS": 6, "S": 7, "T": 7, "W": 6, "I": 6, "A": 8, "Ld": 10, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Armour of Khorne", "Spinegrinder", "Sanmni'arius", "Wings", "Mark of Khorne"],
+      "specialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter", "Frenzy", "Let the Galaxy Burn", "Master of Damnation", "Bulky (4)", "Relentless", "Regeneration", "Move Through Cover", "Battle-Hardened", "Stubborn", "Firing Protocols (3)", "Hammer of Wrath (1)", "Deep Strike", "Fly", "Blood Hungry", "Daemon", "Furious Charge", "The Red Angel", "Character", "Limit: 1 per Army"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marine", "World Eaters", "Daemon Prince", "Daemon", "Angron, Daemon Primarch of the World Eaters", "Primarch", "Unique", "Khorne", "M31"]
+    },
+    {
+      "id": "unit-we-khorne-berzerkers",
+      "name": "Khorne Berzerkers",
+      "role": "Troops",
+      "points": 85,
+      "perModelCost": 15,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 20,
+      "modelLayouts": [
+        { "name": "Aspiring Champion", "count": 1, "isLeader": true, "statsKey": "Aspiring Champion", "wargear": ["Close Combat Weapon", "Bolt Pistol", "Chainsword", "Power Armour", "Frag Grenades", "Krak Grenades", "Mark of Khorne"] },
+        { "name": "Khorne Berzerkers", "count": 4, "canAddMore": true, "statsKey": "Khorne Berzerkers", "wargear": ["Close Combat Weapon", "Bolt Pistol", "Chainsword", "Power Armour", "Frag Grenades", "Krak Grenades", "Mark of Khorne"] }
+      ],
+      "stats": {
+        "Khorne Berzerkers": { "M": "6\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 1, "I": 4, "A": 1, "Ld": 7, "Sv": "3+" },
+        "Aspiring Champion": { "M": "6\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 1, "I": 4, "A": 2, "Ld": 8, "Sv": "3+" }
+      },
+      "defaultWargear": ["Close Combat Weapon", "Bolt Pistol", "Chainsword", "Power Armour", "Frag Grenades", "Krak Grenades", "Mark of Khorne"],
+      "specialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter", "Frenzy", "Let the Galaxy Burn", "Furious Charge"],
+      "options": [
+        { "id": "opt-we-kb-add", "name": "Include up to 15 additional Khorne Berzerkers for 15pts each.", "cost": 15, "type": "add_model" },
+        { "id": "opt-we-kb-madmen", "name": "Purchase Raving Madmen special rule for 15pts.", "cost": 15, "type": "custom", "maxCount": 1 },
+        { "id": "opt-we-kb-caxe", "name": "Exchange Chainsword for Chain Axe", "cost": 2, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-falax-cs", "name": "Exchange Chainsword for Falax Blade", "cost": 1, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-meteor", "name": "Exchange Chainsword for Meteor Hammer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-lash", "name": "Exchange Chainsword for Barb-Hook Lash", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-falax-bp", "name": "Exchange Bolt Pistol for Falax Blade", "cost": 1, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-ppistol", "name": "Exchange Bolt Pistol for Plasma Pistol (1 in 4)", "cost": 5, "type": "exchange_weapon", "quotaGroup": "kb-pp", "quotaPerModels": 4, "quotaAllowance": 1 },
+        { "id": "opt-we-kb-evisc", "name": "Exchange Bolt Pistol & Chainsword for Eviscerator (1 in 4)", "cost": 20, "type": "exchange_weapon", "quotaGroup": "kb-heavy", "quotaPerModels": 4, "quotaAllowance": 1 },
+        { "id": "opt-we-kb-excor", "name": "Exchange Bolt Pistol & Chainsword for Excoraitor Chainaxe (1 in 4)", "cost": 15, "type": "exchange_weapon", "quotaGroup": "kb-heavy", "quotaPerModels": 4, "quotaAllowance": 1 },
+        { "id": "opt-we-kb-icon", "name": "Take Icon of Chaos for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-we-kb-champ-pp", "name": "Aspiring Champion: Exchange Bolt Pistol for Plasma Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-champ-falax-bp", "name": "Aspiring Champion: Exchange Bolt Pistol for Falax Blade", "cost": 1, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-champ-cs2", "name": "Aspiring Champion: Exchange Bolt Pistol for Chainsword", "cost": 1, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-champ-caxe", "name": "Aspiring Champion: Exchange Chainsword for Chain Axe", "cost": 2, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-champ-falax", "name": "Aspiring Champion: Exchange Chainsword for Falax Blade", "cost": 1, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-champ-meteor", "name": "Aspiring Champion: Exchange Chainsword for Meteor Hammer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-champ-lash", "name": "Aspiring Champion: Exchange Chainsword for Barb-Hook Lash", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-champ-psword", "name": "Aspiring Champion: Exchange Chainsword for Power Sword", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-champ-paxe", "name": "Aspiring Champion: Exchange Chainsword for Power Axe", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-champ-pmaul", "name": "Aspiring Champion: Exchange Chainsword for Power Maul", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-champ-lc", "name": "Aspiring Champion: Exchange Chainsword for Lightning Claw", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-we-kb-champ-pf", "name": "Aspiring Champion: Exchange Chainsword for Power Fist", "cost": 20, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Despoiler", "World Eaters", "Khorne Berzerkers", "Khorne", "M31"]
+    },
+    {
+      "id": "unit-we-eightbound",
+      "name": "Eightbound",
+      "role": "Elite",
+      "points": 190,
+      "perModelCost": 55,
+      "unitType": "Infantry",
+      "modelsCount": 3,
+      "maxModelsCount": 6,
+      "limitPerDetachment": 1,
+      "stats": {
+        "Eightbound": { "M": "7\"", "WS": 4, "BS": 4, "S": 5, "T": 4, "W": 2, "I": 4, "A": 2, "Ld": 10, "Sv": "3+" },
+        "Exalted Eightbound": { "M": "7\"", "WS": 5, "BS": 4, "S": 5, "T": 5, "W": 2, "I": 5, "A": 2, "Ld": 10, "Sv": "3+" }
+      },
+      "defaultWargear": ["Power Armour", "2 Eviscerator", "Mark of Khorne"],
+      "specialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter", "Frenzy", "Let the Galaxy Burn", "Daemon", "Blood Hungry", "Furious Charge", "Exalted Eightbound", "Bulky (2)", "Limit: 1 per Detachment"],
+      "options": [
+        { "id": "opt-we-eb-add", "name": "Include up to 3 additional Eightbound for 55pts each.", "cost": 55, "type": "add_model" },
+        { "id": "opt-we-eb-exalted", "name": "Upgrade entire unit to Exalted Eightbound (Battle-Hardened) for 7pts per model.", "cost": 7, "type": "custom", "isPerModelCost": true },
+        { "id": "opt-we-eb-evisc-cf", "name": "Exchange 2 Eviscerator for Eviscerator and Chainfist", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-we-eb-2cf", "name": "Exchange 2 Eviscerator for 2 Chainfist", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-we-eb-glaive", "name": "Exchange 2 Eviscerator for Heavy Chain Glaive", "cost": 0, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "World Eaters", "Eightbound", "Khorne", "Veterans", "Daemons", "M31"]
+    },
+    {
+      "id": "unit-we-red-butchers",
+      "name": "Red Butchers",
+      "role": "Elite",
+      "points": 255,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "stats": {
+        "Red Butchers": { "M": "6\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 4, "A": 2, "Ld": 8, "Sv": "2+", "Inv": "5+" }
+      },
+      "defaultWargear": ["Indomitus Terminator Armour", "2 Power Axe", "Mark of Khorne"],
+      "specialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter", "Frenzy", "Let the Galaxy Burn", "Furious Charge", "Relentless", "Deep Strike", "Bulky (2)", "Raving Madmen", "Blood Hungry", "No Survivors", "Expendable"],
+      "options": [
+        { "id": "opt-we-rb-cataphractii", "name": "Exchange Indomitus Terminator Armour for Cataphractii Terminator Armour for 5pts.", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-rb-tartaros", "name": "Exchange Indomitus Terminator Armour for Tartaros Terminator Armour for 5pts.", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-rb-pfist", "name": "Exchange Power Axe for Power Fist", "cost": 10, "type": "exchange_weapon", "maxCount": 10 },
+        { "id": "opt-we-rb-pmaul", "name": "Exchange Power Axe for Power Maul", "cost": 5, "type": "exchange_weapon", "maxCount": 10 },
+        { "id": "opt-we-rb-lclaw", "name": "Exchange Power Axe for Lightning Claw", "cost": 0, "type": "exchange_weapon", "maxCount": 10 }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "World Eaters", "Red Butchers", "Khorne", "M31"]
+    },
+    {
+      "id": "unit-we-blood-slaughterer",
+      "name": "Blood Slaughterer",
+      "role": "Fast Attack",
+      "points": 110,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Blood Slaughterer": { "M": "7\"", "WS": 4, "BS": 4, "S": 6, "T": 6, "W": 4, "I": 4, "A": 3, "Ld": 10, "Sv": "3+" }
+      },
+      "defaultWargear": ["Daemon Engine Armour", "Harpoon", "Slaughter Blade", "Mark of Khorne"],
+      "specialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter", "Frenzy", "Let the Galaxy Burn", "Daemon", "Furious Charge", "Regeneration", "Hammer of Wrath (1)", "Move Through Cover"],
+      "options": [
+        { "id": "opt-we-bs-blade", "name": "Exchange Harpoon for Slaughter Blade", "cost": 5, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "World Eaters", "Blood Slaughterer", "Khorne", "M31"]
+    },
+    {
+      "id": "unit-we-berzerker-chargers",
+      "name": "Berzerker Chargers",
+      "role": "Fast Attack",
+      "points": 90,
+      "perModelCost": 30,
+      "unitType": "Infantry",
+      "modelsCount": 3,
+      "maxModelsCount": 9,
+      "modelLayouts": [
+        { "name": "Aspiring Champion", "count": 1, "isLeader": true, "statsKey": "Aspiring Champion", "wargear": ["Close Combat Weapon", "Daemonic Mount", "Bolt Pistol", "Chainsword", "Power Armour", "Frag Grenades", "Krak Grenades", "Mark of Khorne"] },
+        { "name": "Berzerker Chargers", "count": 2, "canAddMore": true, "statsKey": "Berzerker Chargers", "wargear": ["Close Combat Weapon", "Daemonic Mount", "Bolt Pistol", "Chainsword", "Power Armour", "Frag Grenades", "Krak Grenades", "Mark of Khorne"] }
+      ],
+      "stats": {
+        "Berzerker Chargers": { "M": "12\"", "WS": 4, "BS": 4, "S": 5, "T": 5, "W": 2, "I": 4, "A": 1, "Ld": 7, "Sv": "3+" },
+        "Aspiring Champion": { "M": "12\"", "WS": 4, "BS": 4, "S": 5, "T": 5, "W": 2, "I": 4, "A": 2, "Ld": 8, "Sv": "3+" }
+      },
+      "defaultWargear": ["Close Combat Weapon", "Daemonic Mount", "Bolt Pistol", "Chainsword", "Power Armour", "Frag Grenades", "Krak Grenades", "Mark of Khorne"],
+      "specialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter", "Frenzy", "Let the Galaxy Burn", "Furious Charge", "Hammer of Wrath (1)", "Fleet", "Fade & Fire", "Outflank", "Relentless"],
+      "options": [
+        { "id": "opt-we-bc-add", "name": "Include up to 6 additional Berzerker Chargers for 30pts each.", "cost": 30, "type": "add_model" },
+        { "id": "opt-we-bc-madmen", "name": "Purchase Raving Madmen special rule for 15pts.", "cost": 15, "type": "custom", "maxCount": 1 },
+        { "id": "opt-we-bc-caxe", "name": "Exchange Chainsword for Chain Axe", "cost": 2, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-falax-cs", "name": "Exchange Chainsword for Falax Blade", "cost": 1, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-meteor", "name": "Exchange Chainsword for Meteor Hammer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-lash", "name": "Exchange Chainsword for Barb-Hook Lash", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-falax-bp", "name": "Exchange Bolt Pistol for Falax Blade", "cost": 1, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-pp", "name": "Exchange Bolt Pistol for Plasma Pistol (1 in 2)", "cost": 5, "type": "exchange_weapon", "quotaGroup": "bc-pp", "quotaPerModels": 2, "quotaAllowance": 1 },
+        { "id": "opt-we-bc-evisc", "name": "Exchange Bolt Pistol & Chainsword for Eviscerator (1 in 2)", "cost": 20, "type": "exchange_weapon", "quotaGroup": "bc-heavy", "quotaPerModels": 2, "quotaAllowance": 1 },
+        { "id": "opt-we-bc-excor", "name": "Exchange Bolt Pistol & Chainsword for Excoraitor Chainaxe (1 in 2)", "cost": 15, "type": "exchange_weapon", "quotaGroup": "bc-heavy", "quotaPerModels": 2, "quotaAllowance": 1 },
+        { "id": "opt-we-bc-icon", "name": "Take Icon of Chaos for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-we-bc-champ-pp", "name": "Aspiring Champion: Exchange Bolt Pistol for Plasma Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-champ-falax-bp", "name": "Aspiring Champion: Exchange Bolt Pistol for Falax Blade", "cost": 1, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-champ-caxe", "name": "Aspiring Champion: Exchange Chainsword for Chain Axe", "cost": 2, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-champ-falax", "name": "Aspiring Champion: Exchange Chainsword for Falax Blade", "cost": 1, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-champ-meteor", "name": "Aspiring Champion: Exchange Chainsword for Meteor Hammer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-champ-lash", "name": "Aspiring Champion: Exchange Chainsword for Barb-Hook Lash", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-champ-ps", "name": "Aspiring Champion: Exchange Chainsword for Power Sword", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-champ-pa", "name": "Aspiring Champion: Exchange Chainsword for Power Axe", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-champ-pm", "name": "Aspiring Champion: Exchange Chainsword for Power Maul", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-champ-lc", "name": "Aspiring Champion: Exchange Chainsword for Lightning Claw", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-we-bc-champ-pf", "name": "Aspiring Champion: Exchange Chainsword for Power Fist", "cost": 20, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Despoiler", "World Eaters", "Khorne Berzerkers", "Khorne", "M31"]
+    },
+    {
+      "id": "unit-we-lord-of-skulls",
+      "name": "Lord of Skulls",
+      "role": "Lord of War",
+      "points": 315,
+      "unitType": "Knight",
+      "modelsCount": 1,
+      "stats": {
+        "Lord of Skulls": { "M": "11\"", "WS": 4, "BS": 4, "S": 8, "Front": 13, "Side": 13, "Rear": 12, "I": 3, "A": 3, "Ld": 10, "Capacity": 0 }
+      },
+      "defaultWargear": ["Great Cleaver of Khorne (P)", "Gorestorm Cannon (S)", "Hades Gatling Cannon (P)", "Mark of Khorne"],
+      "specialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter", "Frenzy", "Super Heavy (2)", "Relentless", "Move Through Cover", "Hammer of Wrath (2)", "Fade & Fire", "Daemon"],
+      "options": [
+        { "id": "opt-we-los-daemongore", "name": "Exchange Gorestorm Cannon (S) for Daemongore Cannon (S)", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-we-los-ichor", "name": "Exchange Gorestorm Cannon (S) for Ichor Cannon (S)", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-we-los-hurler", "name": "Exchange Hades Gatling Cannon (P) for Skull Hurler (P)", "cost": 15, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marines", "World Eaters", "Daemon", "Daemon Engine", "Lord of Skulls"]
+    },
+    {
+      "id": "unit-we-greater-brass-scorpion",
+      "name": "Greater Brass Scorpion",
+      "role": "Lord of War",
+      "points": 350,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Greater Brass Scorpion": { "M": "9\"", "WS": 4, "BS": 4, "S": 8, "T": 8, "W": 10, "I": 4, "A": 3, "Ld": 10, "Sv": "3+" }
+      },
+      "defaultWargear": ["Daemon Engine Armour", "2 Heavy Flamers", "Scorpion Cannon", "Demolisher Cannon", "Hell Crusher Claws", "Mark of Khorne"],
+      "specialRules": ["Allegiance: World Eaters", "The Butchers Nails", "Servants of Slaughter", "Frenzy", "Daemon", "Regeneration", "Move Through Cover", "Hammer of Wrath (3)", "Furious Charge", "Adamantium Will", "Relentless", "Firing Protocols (4)"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marines", "World Eaters", "Daemon", "Daemon Engine", "Greater Brass Scorpion"]
+    }
+  ]
+}

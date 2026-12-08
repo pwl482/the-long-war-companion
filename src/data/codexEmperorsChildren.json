@@ -1,0 +1,567 @@
+{
+  "id": "codex-csm-emperors-children",
+  "name": "Codex Supplement: Emperor's Children",
+  "version": "5.0",
+  "faction": "Emperor's Children",
+  "unitIdPrefix": "ec",
+  "baseCodexId": "codex-csm",
+  "description": "III Traitor Legion — Hedonistic perfectionists and sonic devastators sworn to Slaanesh.",
+  "lore": "Once the peerless Palatine Phoenix's favoured III Legion, the Emperor's Children pursue sensory excess, martial perfection, and deafening sonic annihilation in the name of Slaanesh.",
+  "allegiances": [],
+  "replacePlaceholderFactionName": "Emperor's Children",
+  "baseUnitIds": [
+    "unit-csm-daemon-prince",
+    "unit-csm-chaos-lord",
+    "unit-csm-chaos-champion",
+    "unit-csm-inductii-squad",
+    "unit-csm-chosen",
+    "unit-csm-possessed",
+    "unit-csm-mutilators",
+    "unit-csm-castraferrum-dreadnought",
+    "unit-csm-contemptor-dreadnought",
+    "unit-csm-venom-crawler",
+    "unit-csm-rhino-apc",
+    "unit-csm-land-raider",
+    "unit-csm-dreadclaw-drop-pod",
+    "unit-csm-kharybdis-assault-claw",
+    "unit-csm-termite-assault-drill",
+    "unit-csm-heldrake",
+    "unit-csm-hell-blade",
+    "unit-csm-hell-talon",
+    "unit-csm-xiphon-interceptor",
+    "unit-csm-storm-eagle-gunship",
+    "unit-csm-chaos-bike-squad",
+    "unit-csm-raptors",
+    "unit-csm-warp-talons",
+    "unit-csm-chaos-spawn",
+    "unit-csm-proteus-land-speeder",
+    "unit-csm-javelin-attack-speeder",
+    "unit-csm-sabre-strike-tank",
+    "unit-csm-havocs",
+    "unit-csm-obliterators",
+    "unit-csm-rapier-battery",
+    "unit-csm-fiend-pack",
+    "unit-csm-defiler",
+    "unit-csm-predator-mbt",
+    "unit-csm-vindicator-siege-tank",
+    "unit-csm-arquitor-bombard",
+    "unit-csm-deredeo-dreadnought",
+    "unit-csm-fire-raptor-gunship",
+    "unit-csm-vindicator-laser-destroyer",
+    "unit-csm-sicaran-heavy-tank",
+    "unit-csm-kratos-super-heavy-tank",
+    "unit-csm-leviathan-dreadnought",
+    "unit-csm-spartan-assault-tank",
+    "unit-csm-cerberus",
+    "unit-csm-falchion",
+    "unit-csm-fellblade",
+    "unit-csm-mastodon",
+    "unit-csm-typhon-siege-tank",
+    "unit-csm-thunderhawk-gunship",
+    "unit-csm-hammerfall-bunker",
+    "unit-csm-noctolith-crown"
+  ],
+  "inheritBaseWeapons": true,
+  "inheritBaseWargear": true,
+  "inheritBaseArmours": true,
+  "inheritBaseRelics": false,
+  "inheritBaseWarlordTraits": false,
+  "inheritBaseRitesOfWarIds": [
+    "row-raptor-assault",
+    "row-engine-horde",
+    "row-heavy-mechanized-assault",
+    "row-chosen-host"
+  ],
+  "inheritBasePsychicPowers": ["Lore of Slaanesh"],
+  "inheritBaseMachineRites": true,
+  "inheritBasePrayers": true,
+  "removeGlobalMarkOptions": ["all"],
+  "armySpecialRules": [
+    {
+      "name": "Allegiance: Emperor's Children",
+      "description": "All units with the Emperor's Children keyword gain Thrill Seekers and Servants of Excess.",
+      "detail": "Thrill Seekers: Units gain Last Stand and Sprint (1). Servants of Excess: All units must have the Mark of Slaanesh or Slaanesh keyword (free); only allied Chaos Daemons with the Slaanesh keyword may be included; if an Emperor's Children unit loses combat in the Combat Phase, it suffers -1 Ld when making a Panic test."
+    },
+    {
+      "name": "Thrill Seekers",
+      "description": "Emperor's Children units gain the Last Stand and Sprint (1) special rules."
+    },
+    {
+      "name": "Servants of Excess",
+      "description": "All units must have Mark of Slaanesh or Slaanesh keyword. Allied Daemons must have Slaanesh keyword. Losing combat inflicts -1 Ld on the resulting Panic test."
+    }
+  ],
+  "globalUnitPatches": [
+    {
+      "addKeywords": ["Emperor's Children", "Slaanesh"],
+      "addSpecialRules": ["Allegiance: Emperor's Children", "Thrill Seekers", "Servants of Excess", "Mark of Slaanesh", "Last Stand", "Sprint (1)"],
+      "removeOptionPatterns": [
+        "Daemon Weapon of (?:Undivided|Khorne|Nurgle|Tzeentch)"
+      ]
+    },
+    {
+      "when": {
+        "isCharacter": true
+      },
+      "addOptions": [
+        { "id": "opt-ec-{unit}-shrieker", "name": "Take Sonic Shrieker for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-ec-{unit}-combat-drugs", "name": "Take Combat Drugs (Pleasurekin of Slaanesh only) for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 }
+      ]
+    },
+    {
+      "when": {
+        "unitIds": ["unit-csm-inductii-squad", "unit-csm-chosen", "unit-csm-chaos-bike-squad", "unit-csm-raptors", "unit-csm-havocs"]
+      },
+      "addOptions": [
+        { "id": "opt-ec-{unit}-champ-shrieker", "name": "Champion: Take Sonic Shrieker for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-ec-{unit}-champ-lash", "name": "Champion: Exchange Chainsword for Rupture Lash", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ec-{unit}-champ-screamer", "name": "Champion: Exchange Bolt Pistol for Screamer Pistol", "cost": 5, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "unitTypeIncludes": ["Vehicle", "Aircraft"]
+      },
+      "addOptions": [
+        { "id": "opt-ec-{unit}-dirge", "name": "Take Dirge Caster for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-ec-{unit}-warp-amp", "name": "Take Warp Amplifier for 15pts.", "cost": 15, "type": "purchase_wargear", "maxCount": 1 }
+      ]
+    },
+    {
+      "when": {
+        "unitIds": ["unit-csm-chaos-lord", "unit-csm-chaos-champion"]
+      },
+      "addOptions": [
+        { "id": "opt-ec-{unit}-blissblade", "name": "Exchange Power Sword for Blissblade", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ec-{unit}-bliss-spear", "name": "Exchange Power Lance for Bliss Spear", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ec-{unit}-rupture-lash", "name": "Exchange Chainsword for Rupture Lash", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ec-{unit}-screamer-pistol", "name": "Exchange Bolt Pistol for Screamer Pistol", "cost": 5, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "isNonVehicle": true,
+        "optionsNameIncludes": ["Chainsword"]
+      },
+      "addOptions": [
+        { "id": "opt-ec-{unit}-dueling-blade", "name": "Exchange Chainsword for Dueling Blade", "cost": 0, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Chainsword"],
+        "isNonVehicle": true
+      },
+      "addOptions": [
+        { "id": "opt-ec-{unit}-dueling-blade", "name": "Exchange Chainsword for Dueling Blade", "cost": 0, "type": "exchange_weapon" }
+      ]
+    }
+  ],
+  "unitOverrides": [
+    {
+      "baseUnitId": "unit-csm-daemon-prince",
+      "removeOptionIds": ["opt-csm-dp-psyker2"]
+    },
+    {
+      "baseUnitId": "unit-csm-chaos-lord",
+      "addOptions": [
+        {
+          "id": "opt-ec-lord-kakaphonist",
+          "name": "Lord Kakaphonist (Doom Siren & Sonic Shrieker; no Bike/Terminator/Jump Pack) for 20pts.",
+          "cost": 20,
+          "type": "upgrade_character"
+        },
+        {
+          "id": "opt-ec-lord-kaka-screamer-pistol",
+          "name": "Lord Kakaphonist: Exchange Bolt Pistol for Screamer Pistol",
+          "cost": 5,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-ec-lord-kaka-screamer-cs",
+          "name": "Lord Kakaphonist: Exchange Chainsword for Screamer Pistol",
+          "cost": 5,
+          "type": "exchange_weapon"
+        }
+      ]
+    }
+  ],
+  "addedWargear": [
+    {
+      "name": "Sonic Shrieker",
+      "description": "All enemy units engaged by this model's unit have their Initiative (I) characteristic reduced to 1.",
+      "category": "Sonic Wargear"
+    },
+    {
+      "name": "Dirge Caster",
+      "description": "Enemy units have -1 to all hit rolls in the Combat Phase against a model that is equipped with a Dirge Caster.",
+      "category": "Vehicle Upgrade"
+    },
+    {
+      "name": "Warp Amplifier",
+      "description": "All enemy units within 18\" of a unit with this wargear suffer -1 to their Leadership (Ld) characteristic.",
+      "category": "Vehicle Upgrade"
+    },
+    {
+      "name": "Combat Drugs",
+      "description": "A model with this wargear gains +1 to their Strength (S) characteristic and the Frenzy special rule.",
+      "category": "Biotech"
+    },
+    {
+      "name": "The Gilden Panoply",
+      "description": "Confers a 2+ Armour save. Grants a 4+ Invulnerable save in the Combat Phase.",
+      "category": "Unique Armour"
+    },
+    {
+      "name": "Armour of Shrieking Souls",
+      "description": "Confers a 2+ Armour save. The first time Lucius is slain and removed from play, he is not and remains on the battlefield with no wounds allocated.",
+      "category": "Unique Armour"
+    },
+    {
+      "name": "Daemonic Bike",
+      "description": "Counts as a Bike and Bike unit type. Hammer of Wrath attacks resolve at AP2. Confers the Fly special rule.",
+      "category": "Unique Mount"
+    }
+  ],
+  "addedWeapons": {
+    "General Melee": [
+      { "name": "Dueling Blade", "type": "Melee", "range": "Melee", "strength": "User", "ap": "-", "rules": ["Precision Hits"] },
+      { "name": "Rupture Lash", "type": "Melee", "range": "Melee", "strength": "User", "ap": 3, "rules": ["Precision Hits", "Reach"] },
+      { "name": "Blissblade", "type": "Melee", "range": "Melee", "strength": "User", "ap": 2, "rules": ["Murderous Strike (6+)"] },
+      { "name": "Bliss Spear", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 2, "rules": ["Reach", "Murderous Strike (6+)"] }
+    ],
+    "Sonic & Exotic Weapons": [
+      { "name": "Screamer Pistol", "type": "Pistol 2", "range": "12\"", "strength": 5, "ap": "-", "rules": ["Pinning", "Crushing (6+)"] },
+      { "name": "Sonic Blaster", "type": "Assault 3", "range": "24\"", "strength": 5, "ap": "-", "rules": ["Pinning", "Crushing (6+)"] },
+      { "name": "Linked Sonic Blaster", "type": "Assault 3", "range": "24\"", "strength": 5, "ap": "-", "rules": ["Pinning", "Linked", "Crushing (6+)"] },
+      { "name": "Blastmaster", "type": "Assault 3", "range": "36\"", "strength": 7, "ap": "-", "rules": ["Pinning", "Crushing (5+)"] },
+      { "name": "Doom Siren", "type": "Pistol 1", "range": "18\"", "strength": 6, "ap": "-", "rules": ["Spray", "Pinning", "Crushing (5+)"] }
+    ],
+    "Unique & Vehicle Weapons": [
+      { "name": "Glory Aeterna", "type": "Melee", "range": "Melee", "strength": "X2", "ap": 2, "rules": ["Master-Crafted", "Unwieldy", "Crushing (5+)", "Concussive"] },
+      { "name": "Duellist's Sword", "type": "Melee", "range": "Melee", "strength": "User", "ap": 3, "rules": ["Master-Crafted", "Murderous Strike (5+)"] },
+      { "name": "Lash of Torment", "type": "Melee", "range": "Melee", "strength": "User", "ap": 3, "rules": ["Master-Crafted", "Reach", "Swift Strike", "Arcing (5+)"] },
+      { "name": "Cruel Daemon Sword", "type": "Melee", "range": "Melee", "strength": "User", "ap": 2, "rules": ["Master-Crafted"] },
+      { "name": "Infernal Warp Bolters", "type": "Rapid Fire 1", "range": "24\"", "strength": 8, "ap": 2, "rules": ["Linked"] },
+      { "name": "Blades of Excess", "type": "Melee", "range": "Melee", "strength": "User", "ap": 2, "rules": ["Master-Crafted", "Murderous Strike (5+)", "Poison (4+)"] },
+      { "name": "Spear of Slaanesh", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 1, "rules": ["Master-Crafted", "Reach"] },
+      { "name": "Pain Whip", "type": "Melee", "range": "Melee", "strength": "User", "ap": 3, "rules": ["Master-Crafted", "Arcing (4+)", "Reach"] },
+      { "name": "Scything Tail", "type": "Melee", "range": "Melee", "strength": "User", "ap": 4, "rules": ["Sweeping (3)", "Unwieldy"] }
+    ]
+  },
+  "relics": [
+    {
+      "name": "Intoxicating Elixir",
+      "cost": 10,
+      "description": "Gains +1 Strength (S), +1 Attacks (A), +1 Leadership (Ld) and the Frenzy special rule."
+    },
+    {
+      "name": "The Blissgiver",
+      "cost": 20,
+      "description": "Exchange Rupture Lash for The Blissgiver.",
+      "weapon": { "name": "The Blissgiver", "type": "Melee", "range": "Melee", "strength": "User", "ap": 2, "rules": ["Master-Crafted", "Reach", "Swift Strike", "Murderous Strike (5+)"] }
+    },
+    {
+      "name": "Bolts of Ecstatic Vexation",
+      "cost": 5,
+      "description": "Exchange Bolt Pistol, Boltgun, or Combi Bolter for Bolts of Ecstatic Vexation.",
+      "weapon": { "name": "Bolts of Ecstatic Vexation", "type": "Assault 1", "range": "24\"", "strength": 4, "ap": 5, "rules": ["Master-Crafted", "Pinning", "Ignores Cover", "Blast (Small)"] }
+    },
+    {
+      "name": "The Endless Grin",
+      "cost": 5,
+      "description": "Model gains Fear (1), or increases existing Fear (x) by +1."
+    },
+    {
+      "name": "Shriekwave",
+      "cost": 10,
+      "description": "Exchange Doom Siren for Shriekwave.",
+      "weapon": { "name": "Shriekwave", "type": "Pistol 1", "range": "18\"", "strength": 8, "ap": 2, "rules": ["Master-Crafted", "Spray", "Pinning", "Crushing (4+)"] }
+    },
+    {
+      "name": "The Soulsnare Lash",
+      "cost": 10,
+      "description": "Exchange Rupture Lash for The Soulsnare Lash.",
+      "weapon": { "name": "The Soulsnare Lash", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 3, "rules": ["Master-Crafted", "Reach", "Swift Strike", "Bane (Infantry)"] }
+    },
+    {
+      "name": "Distortion",
+      "cost": 20,
+      "description": "Exchange Power Sword for Distortion (Strength equal to bearer's Leadership).",
+      "weapon": { "name": "Distortion", "type": "Melee", "range": "Melee", "strength": "*", "ap": 2, "rules": ["Master-Crafted", "Gets Hot!", "Distorted Perfection"] }
+    },
+    {
+      "name": "Tears of the Phoenix",
+      "cost": 10,
+      "description": "Doubles Weapon Skill (WS) characteristic when attacks are resolved against the bearer or their attached unit."
+    }
+  ],
+  "warlordTraits": [
+    {
+      "id": "wt-ec-idol-of-mindless-devotion",
+      "category": "Emperor's Children",
+      "name": "Idol of Mindless Devotion",
+      "lore": "Others would gladly sacrifice themselves to preserve this Warlord's beauty.",
+      "effect": "While attached to a unit, cannot have wounds assigned to it even from Precision Hits. Friendly units drawing visibility gain +1 Ld."
+    },
+    {
+      "id": "wt-ec-glutton-for-punishment",
+      "category": "Emperor's Children",
+      "name": "Glutton for Punishment",
+      "lore": "Revels in every sensation, even mortal wounds.",
+      "effect": "Gains Feel No Pain (5+) and Regeneration."
+    },
+    {
+      "id": "wt-ec-stimulated-by-pain",
+      "category": "Emperor's Children",
+      "name": "Stimulated by Pain",
+      "lore": "The more grievous their injuries, the deadlier they become.",
+      "effect": "Gains +1 Attack (A) for each unsaved Wound suffered and not ignored."
+    },
+    {
+      "id": "wt-ec-euphoric-madness",
+      "category": "Emperor's Children",
+      "name": "Euphoric Madness of Pain",
+      "lore": "Eidolon drinks deeply from combat's symphony of agony.",
+      "effect": "Gains Feel No Pain (4+); if assuming The Perfect Guard stance, re-rolls Feel No Pain rolls of 1.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-ec-perfect-swordsman",
+      "category": "Emperor's Children",
+      "name": "The Perfect Swordsman",
+      "lore": "Lucius is peerless in every form of bladework.",
+      "effect": "Gains the benefit of two stances each Combat Phase from the Perfect Form special rule.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-ec-follow-doomrider",
+      "category": "Emperor's Children",
+      "name": "Follow the DOOMRIDER",
+      "lore": "A trail of shrieking warp-fire leads the biker hosts onwards.",
+      "effect": "All Chaos Biker Squads in your army gain Hit & Run.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-ec-primarch-iii",
+      "category": "Emperor's Children",
+      "name": "Primarch of the III",
+      "lore": "The Phoenician's unnatural grace drives his sons to blinding speed.",
+      "effect": "Friendly Emperor's Children units with visibility may use Fulgrim's Ld; while alive on the battlefield, Emperor's Children units increase Sprint (1) to Sprint (2).",
+      "isPresetOnly": true
+    }
+  ],
+  "ritesOfWar": [
+    {
+      "id": "row-ec-cacaphonic-orchestra",
+      "name": "Cacaphonic Orchestra",
+      "lore": "Warbands of Noise Marines woven together by a Lord Kakaphonist to shatter cities with lethal sound.",
+      "restrictions": [
+        "Your army must include at least 3 Noise Marine units.",
+        "Your army must include a Chaos Lord with the Lord Kakaphonist upgrade.",
+        "Your army may not include Fulgrim, Daemon Primarch of the Emperor's Children."
+      ],
+      "benefits": [
+        "Any model equipped with a Boltgun, Combi-Bolter, or Linked Boltgun may exchange it for a Sonic Blaster for 1pt per model.",
+        "Any model equipped with a Bolt Pistol may exchange it for a Screamer Pistol for 5pts per model.",
+        "Any model equipped with Heavy Bolter or Linked Heavy Bolter may exchange it for a Linked Sonic Blaster for 0pts.",
+        "Any model equipped with an Autocannon may exchange it for a Blastmaster for 0pts."
+      ]
+    },
+    {
+      "id": "row-ec-pleasurekin-of-slaanesh",
+      "name": "Pleasurekin of Slaanesh",
+      "lore": "Rapturous hosts combining Emperor's Children, Daemons of Slaanesh, and chem-fuelled cultists.",
+      "restrictions": [
+        "Your army must include at least 1 unit with the Daemon special rule.",
+        "Your army must include at least 1 Inductii Squad unit.",
+        "Your army must include either a Daemon Prince or Keeper of Secrets."
+      ],
+      "benefits": [
+        "May field Slaangors and Underground Duellists from Codex Renegades & Heretics in your Primary Detachment.",
+        "May field Daemonettes, Herald of Slaanesh, Seekers of Slaanesh, Seeker Chariot, Hellflayer Chariot, and Keeper of Secrets from Codex Chaos Daemons in your Primary Detachment.",
+        "Any Emperor's Children Character may purchase Combat Drugs for 10pts."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-ec-lord-eidolon",
+      "name": "Lord Commander Eidolon, The Resurrected",
+      "role": "HQ",
+      "points": 150,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Euphoric Madness of Pain",
+      "stats": {
+        "Lord Commander Eidolon, the Resurrected": { "M": "12\"", "WS": 6, "BS": 5, "S": 4, "T": 4, "W": 4, "I": 6, "A": 4, "Ld": 10, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Warp Armour", "Jump Pack", "Bolt Pistol", "Glory Aeterna", "Sonic Shrieker", "Chaos Sigil", "Frag Grenades", "Krak Grenades", "Mark of Slaanesh"],
+      "specialRules": ["Allegiance: Emperor's Children", "Thrill Seekers", "Servants of Excess", "Last Stand", "Sprint (1)", "Let the Galaxy Burn", "Lord of Damnation", "The Auric Hammer", "Perfect Form", "Sudden Strike", "Deep Strike", "Hammer of Wrath (1)", "Fly", "Bulky (2)", "Character", "Limit: 1 per Army"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marine", "Emperor's Children", "Chaos Lord", "Lord Commander Eidolon, the Resurrected", "Unique", "Slaanesh", "M31"]
+    },
+    {
+      "id": "unit-ec-lucius-the-eternal",
+      "name": "Lucius The Eternal",
+      "role": "HQ",
+      "points": 145,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "The Perfect Swordsman",
+      "stats": {
+        "Lucius The Eternal": { "M": "6\"", "WS": 7, "BS": 5, "S": 4, "T": 4, "W": 4, "I": 6, "A": 4, "Ld": 9, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Armour of Shrieking Souls", "Duellist's Sword", "Lash of Torment", "Doom Siren", "Chaos Sigil", "Frag Grenades", "Krak Grenades", "Mark of Slaanesh"],
+      "specialRules": ["Allegiance: Emperor's Children", "Thrill Seekers", "Servants of Excess", "Last Stand", "Sprint (1)", "Let the Galaxy Burn", "Lord of Damnation", "Sudden Strike", "Perfect Form", "Fear (2)", "Character", "Limit: 1 per Army"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marine", "Emperor's Children", "Chaos Lord", "Lucius the Eternal", "Unique", "Slaanesh", "M31"]
+    },
+    {
+      "id": "unit-ec-the-doomrider",
+      "name": "The DOOMRIDER",
+      "role": "HQ",
+      "points": 230,
+      "unitType": "Bike",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Follow the DOOMRIDER",
+      "stats": {
+        "The DOOMRIDER": { "M": "12\"", "WS": 6, "BS": 6, "S": 6, "T": 6, "W": 5, "I": 6, "A": 5, "Ld": 10, "Sv": "2+" }
+      },
+      "defaultWargear": ["Warp Armour", "Daemonic Bike", "Cruel Daemon Sword", "Infernal Warp Bolters", "Frag Grenades", "Krak Grenades", "Mark of Slaanesh"],
+      "specialRules": ["Allegiance: Emperor's Children", "Thrill Seekers", "Servants of Excess", "Last Stand", "Sprint (1)", "Let the Galaxy Burn", "Lord of Damnation", "Sudden Strike", "Daemon", "Hammer of Wrath (1)", "Relentless", "Outflank", "Fleet", "Fade & Fire", "Fly", "Hit & Run", "Trails of Screaming Fire", "Excess of Speed", "Character", "Limit: 1 per Army"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marine", "Emperor's Children", "Daemon", "Daemon Prince", "The DOOMRIDER", "Unique", "Slaanesh", "M31"]
+    },
+    {
+      "id": "unit-ec-fulgrim",
+      "name": "Fulgrim, Daemon Primarch of the Emperor's Children",
+      "role": "HQ",
+      "points": 335,
+      "unitType": "Primarch",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "mandatoryWarlordIfIncluded": true,
+      "presetWarlordTrait": "Primarch of the III",
+      "stats": {
+        "Fulgrim, Daemon Primarch of the Emperor's Children": { "M": "13\"", "WS": 8, "BS": 6, "S": 7, "T": 7, "W": 6, "I": 8, "A": 6, "Ld": 10, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["The Gilden Panoply", "Blades of Excess", "Spear of Slaanesh", "Scything Tail", "Wings", "Mark of Slaanesh"],
+      "specialRules": ["Allegiance: Emperor's Children", "Thrill Seekers", "Servants of Excess", "Last Stand", "Sprint (1)", "Let the Galaxy Burn", "Master of Damnation", "Bulky (4)", "Relentless", "Regeneration", "Move Through Cover", "Battle-Hardened", "Stubborn", "Firing Protocols (3)", "Hammer of Wrath (1)", "Deep Strike", "Fly", "Daemon", "Sudden Strike", "Psyker (1)", "Enthralling Hypnosis", "Character", "Limit: 1 per Army"],
+      "options": [
+        { "id": "opt-ec-fulgrim-pain-whip", "name": "Exchange Spear of Slaanesh for Pain Whip", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-ec-fulgrim-pwr-frenzy", "name": "Psychic Power: Hysterical Frenzy (Lore of Slaanesh)", "cost": 0, "type": "psychic_power" },
+        { "id": "opt-ec-fulgrim-pwr-agonies", "name": "Psychic Power: Delightful Agonies (Lore of Slaanesh)", "cost": 15, "type": "psychic_power" },
+        { "id": "opt-ec-fulgrim-pwr-symphony", "name": "Psychic Power: Symphony of Pain (Lore of Slaanesh)", "cost": 20, "type": "psychic_power" },
+        { "id": "opt-ec-fulgrim-pwr-shockwave", "name": "Psychic Power: Sonic Shockwave (Lore of Slaanesh)", "cost": 10, "type": "psychic_power" },
+        { "id": "opt-ec-fulgrim-pwr-overload", "name": "Psychic Power: Sensory Overload (Lore of Slaanesh)", "cost": 15, "type": "psychic_power" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Emperor's Children", "Daemon Prince", "Daemon", "Fulgrim, Daemon Primarch of the Emperor's Children", "Primarch", "Psyker", "Unique", "Slaanesh", "M31"]
+    },
+    {
+      "id": "unit-ec-noise-marines",
+      "name": "Noise Marines",
+      "role": "Troops",
+      "points": 90,
+      "perModelCost": 16,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "modelLayouts": [
+        { "name": "Aspiring Champion", "count": 1, "isLeader": true, "statsKey": "Aspiring Champion", "wargear": ["Close Combat Weapon", "Bolt Pistol", "Chainsword", "Power Armour", "Frag Grenades", "Krak Grenades", "Mark of Slaanesh"] },
+        { "name": "Noise Marine", "count": 4, "canAddMore": true, "statsKey": "Noise Marine", "wargear": ["Close Combat Weapon", "Bolt Pistol", "Sonic Blaster", "Power Armour", "Frag Grenades", "Krak Grenades", "Mark of Slaanesh"] }
+      ],
+      "stats": {
+        "Noise Marine": { "M": "6\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 1, "I": 5, "A": 1, "Ld": 7, "Sv": "3+" },
+        "Aspiring Champion": { "M": "6\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 1, "I": 5, "A": 2, "Ld": 8, "Sv": "3+" }
+      },
+      "defaultWargear": ["Close Combat Weapon", "Bolt Pistol", "Sonic Blaster", "Power Armour", "Frag Grenades", "Krak Grenades", "Mark of Slaanesh"],
+      "specialRules": ["Allegiance: Emperor's Children", "Thrill Seekers", "Servants of Excess", "Last Stand", "Sprint (1)", "Let the Galaxy Burn", "Sudden Strike"],
+      "options": [
+        { "id": "opt-ec-nm-add", "name": "Include up to 5 additional Noise Marines for 16pts each.", "cost": 16, "type": "add_model" },
+        { "id": "opt-ec-nm-blastmaster", "name": "Exchange Sonic Blaster for Blastmaster (1 in 4)", "cost": 15, "type": "exchange_weapon", "quotaGroup": "nm-heavy", "quotaPerModels": 4, "quotaAllowance": 1 },
+        { "id": "opt-ec-nm-icon", "name": "Take Icon of Chaos for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-ec-nm-champ-plasma-p", "name": "Aspiring Champion: Exchange Bolt Pistol for Plasma Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ec-nm-champ-screamer-p", "name": "Aspiring Champion: Exchange Bolt Pistol for Screamer Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ec-nm-champ-psword", "name": "Aspiring Champion: Exchange Chainsword for Power Sword", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ec-nm-champ-paxe", "name": "Aspiring Champion: Exchange Chainsword for Power Axe", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ec-nm-champ-plance", "name": "Aspiring Champion: Exchange Chainsword for Power Lance", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ec-nm-champ-pmaul", "name": "Aspiring Champion: Exchange Chainsword for Power Maul", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-ec-nm-champ-pfist", "name": "Aspiring Champion: Exchange Chainsword for Power Fist", "cost": 20, "type": "exchange_weapon" },
+        { "id": "opt-ec-nm-champ-doom", "name": "Aspiring Champion: Take Doom Siren for 15pts.", "cost": 15, "type": "purchase_wargear", "maxCount": 1 }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Despoiler", "Emperor's Children", "Noise Marines", "Slaanesh", "M31"]
+    },
+    {
+      "id": "unit-ec-flawless-blades",
+      "name": "Flawless Blades",
+      "role": "Elite",
+      "points": 160,
+      "perModelCost": 43,
+      "unitType": "Infantry",
+      "modelsCount": 3,
+      "maxModelsCount": 10,
+      "modelLayouts": [
+        { "name": "Flawless Champion", "count": 1, "isLeader": true, "statsKey": "Flawless Champion", "wargear": ["Power Armour", "Bolt Pistol", "Blissblade", "Frag Grenades", "Krak Grenades", "Mark of Slaanesh"] },
+        { "name": "Flawless Blade", "count": 2, "canAddMore": true, "statsKey": "Flawless Blade", "wargear": ["Power Armour", "Bolt Pistol", "Blissblade", "Frag Grenades", "Krak Grenades", "Mark of Slaanesh"] }
+      ],
+      "stats": {
+        "Flawless Blade": { "M": "6\"", "WS": 5, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 5, "A": 2, "Ld": 8, "Sv": "3+" },
+        "Flawless Champion": { "M": "6\"", "WS": 6, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 5, "A": 2, "Ld": 9, "Sv": "3+" }
+      },
+      "defaultWargear": ["Power Armour", "Bolt Pistol", "Blissblade", "Frag Grenades", "Krak Grenades", "Mark of Slaanesh"],
+      "specialRules": ["Allegiance: Emperor's Children", "Thrill Seekers", "Servants of Excess", "Last Stand", "Sprint (1)", "Let the Galaxy Burn", "Sudden Strike", "Perfect Form", "Counter Attack"],
+      "options": [
+        { "id": "opt-ec-fb-add", "name": "Include up to 7 additional Flawless Blades for 43pts each.", "cost": 43, "type": "add_model" },
+        { "id": "opt-ec-fb-jumppacks", "name": "Take Jump Packs for 3pts per model.", "cost": 3, "type": "purchase_wargear", "isPerModelCost": true },
+        { "id": "opt-ec-fb-drugs", "name": "Purchase Combat Drugs for 20pts.", "cost": 20, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-ec-fb-spear", "name": "Exchange Blissblade for Bliss Spear", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ec-fb-axe", "name": "Exchange Blissblade for Power Axe", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ec-fb-maul", "name": "Exchange Blissblade for Power Maul", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ec-fb-fist", "name": "Exchange Blissblade for Power Fist", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-ec-fb-champ-ppistol", "name": "Flawless Champion: Exchange Bolt Pistol for Plasma Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ec-fb-champ-mbomb", "name": "Flawless Champion: Take Melta Bomb for 5pts.", "cost": 5, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-ec-fb-champ-shrieker", "name": "Flawless Champion: Take Sonic Shrieker for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Emperor's Children", "Flawless Blades", "Veterans", "Slaanesh", "M31"]
+    },
+    {
+      "id": "unit-ec-sonic-castraferrum-dreadnought",
+      "name": "Sonic Castraferrum Dreadnought",
+      "role": "Elite",
+      "points": 135,
+      "unitType": "Walker",
+      "modelsCount": 1,
+      "stats": {
+        "Sonic Castraferrum Dreadnought": { "M": "8\"", "WS": 4, "BS": 4, "S": 6, "T": 7, "W": 4, "I": 5, "A": 3, "Ld": 8, "Sv": "2+" }
+      },
+      "defaultWargear": ["1 Dreadnought Close Combat Weapon & Combi Bolter", "Linked Sonic Blaster", "Dreadnought Plate", "Smoke Launchers", "Doom Siren", "Sonic Shrieker", "Mark of Slaanesh"],
+      "specialRules": ["Allegiance: Emperor's Children", "Thrill Seekers", "Servants of Excess", "Last Stand", "Sprint (1)", "Let the Galaxy Burn", "Relentless", "Sudden Strike", "Slow & Purposeful", "Hammer of Wrath (1)", "Firing Protocols (All)"],
+      "options": [
+        { "id": "opt-ec-sdn-flamer", "name": "Exchange Combi Bolter for Flamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-melta", "name": "Exchange Combi Bolter for Meltagun", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-ac", "name": "Exchange Dreadnought Close Combat Weapon & Combi Bolter for Assault Cannon", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-mm", "name": "Exchange Dreadnought Close Combat Weapon & Combi Bolter for Multi-Melta", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-cml", "name": "Exchange Dreadnought Close Combat Weapon & Combi Bolter for Cyclone Missile Launcher", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-las", "name": "Exchange Dreadnought Close Combat Weapon & Combi Bolter for Linked Lascannon", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-pc", "name": "Exchange Dreadnought Close Combat Weapon & Combi Bolter for Plasma Cannon", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-auto", "name": "Exchange Dreadnought Close Combat Weapon & Combi Bolter for Linked Autocannon", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-hb", "name": "Exchange Dreadnought Close Combat Weapon & Combi Bolter for Linked Heavy Bolter", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-hf", "name": "Exchange Dreadnought Close Combat Weapon & Combi Bolter for Heavy Flamer", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-cf-m", "name": "Exchange Dreadnought Close Combat Weapon & Combi Bolter for Chainfist & Meltagun", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-cf-f", "name": "Exchange Dreadnought Close Combat Weapon & Combi Bolter for Chainfist & Flamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-bm1", "name": "Exchange Dreadnought Close Combat Weapon & Combi Bolter for Blastmaster", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-lsb", "name": "Exchange Dreadnought Close Combat Weapon & Combi Bolter for Linked Sonic Blaster", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-ec-sdn-bm2", "name": "Exchange Linked Sonic Blaster for Blastmaster", "cost": 15, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Despoiler", "Emperor's Children", "Sonic Dreadnought", "Dreadnought", "Slaanesh", "M31"]
+    }
+  ]
+}

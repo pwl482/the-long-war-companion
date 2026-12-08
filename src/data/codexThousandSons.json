@@ -1,0 +1,672 @@
+{
+  "id": "codex-csm-thousand-sons",
+  "name": "Codex Supplement: Thousand Sons",
+  "version": "5.0",
+  "faction": "Thousand Sons",
+  "unitIdPrefix": "ts",
+  "baseCodexId": "codex-csm",
+  "description": "XV Traitor Legion — Sorcerer lords, animated Rubricae automatons, and wielders of the Arcana Psychic Discipline.",
+  "lore": "Once the most scholarly of the Legiones Astartes, the Thousand Sons were damned by the Rubric of Ahriman. Led by immortal Sorcerers and their Daemon Primarch Magnus the Red, they bend reality through sorcery while silent ranks of Rubricae march endlessly in Tzeentch's grand design.",
+  "allegiances": [],
+  "replacePlaceholderFactionName": "Thousand Sons",
+  "baseUnitIds": [
+    "unit-csm-daemon-prince",
+    "unit-csm-chaos-lord",
+    "unit-csm-chaos-champion",
+    "unit-csm-castraferrum-dreadnought",
+    "unit-csm-venom-crawler",
+    "unit-csm-rhino-apc",
+    "unit-csm-land-raider",
+    "unit-csm-dreadclaw-drop-pod",
+    "unit-csm-kharybdis-assault-claw",
+    "unit-csm-termite-assault-drill",
+    "unit-csm-heldrake",
+    "unit-csm-hell-blade",
+    "unit-csm-hell-talon",
+    "unit-csm-xiphon-interceptor",
+    "unit-csm-storm-eagle-gunship",
+    "unit-csm-chaos-spawn",
+    "unit-csm-sabre-strike-tank",
+    "unit-csm-fiend-pack",
+    "unit-csm-defiler",
+    "unit-csm-predator-mbt",
+    "unit-csm-vindicator-siege-tank",
+    "unit-csm-arquitor-bombard",
+    "unit-csm-fire-raptor-gunship",
+    "unit-csm-vindicator-laser-destroyer",
+    "unit-csm-sicaran-heavy-tank",
+    "unit-csm-kratos-super-heavy-tank",
+    "unit-csm-spartan-assault-tank",
+    "unit-csm-cerberus",
+    "unit-csm-falchion",
+    "unit-csm-fellblade",
+    "unit-csm-mastodon",
+    "unit-csm-typhon-siege-tank",
+    "unit-csm-thunderhawk-gunship",
+    "unit-csm-hammerfall-bunker",
+    "unit-csm-noctolith-crown"
+  ],
+  "removeGlobalMarkOptions": ["khorne", "nurgle", "slaanesh", "undivided"],
+  "inheritBaseWeapons": true,
+  "inheritBaseWargear": true,
+  "inheritBaseArmours": true,
+  "inheritBaseRelics": false,
+  "inheritBaseWarlordTraits": false,
+  "inheritBaseRitesOfWarIds": [
+    "row-heavy-mechanized-assault"
+  ],
+  "inheritBasePsychicPowers": ["Lore of Tzeentch"],
+  "inheritBaseMachineRites": false,
+  "inheritBasePrayers": false,
+  "armySpecialRules": [
+    {
+      "name": "Allegiance: Thousand Sons",
+      "description": "All units with the Thousand Sons keyword gain Brotherhood of Sorcerers and Servants of Fate.",
+      "detail": "Brotherhood of Sorcerers: First time a Thousand Sons unit casts a Psychic Power in the Shooting Phase, it gains +1 Invulnerable save (max 3+) until next Shooting Phase; +6\" range to all Psychic Powers (included in Arcana powers). Servants of Fate: All units must have Mark of Tzeentch or Tzeentch keyword; allies must have Tzeentch keyword; all Characters must have Psyker (x); Chaos Lords cannot buy Master of Possessions or Lord Discordant; Chaos Champions cannot buy Dark Apostle, Master of Executions or Warp Smith."
+    },
+    {
+      "name": "Brotherhood of Sorcerers",
+      "description": "The first time a Thousand Sons unit casts a Psychic Power in the Shooting Phase, it gains +1 Invulnerable save (max 3+) until its next Shooting Phase. Gains +6\" range to all Psychic Powers."
+    },
+    {
+      "name": "Servants of Fate",
+      "description": "All units must have Mark of Tzeentch or Tzeentch keyword; all Characters must have Psyker (x); Chaos Lords may not purchase Master of Possessions or Lord Discordant; Chaos Champions may not purchase Dark Apostle, Master of Executions or Warp Smith."
+    }
+  ],
+  "globalUnitPatches": [
+    {
+      "addKeywords": ["Thousand Sons"],
+      "addSpecialRules": ["Allegiance: Thousand Sons", "Brotherhood of Sorcerers", "Servants of Fate"]
+    },
+    {
+      "when": {
+        "isCharacter": true
+      },
+      "addOptions": [
+        { "id": "opt-ts-{unit}-scroll-power", "name": "Take Scroll of Power for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-ts-{unit}-scroll-dispel", "name": "Take Scroll of Dispel for 15pts.", "cost": 15, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-ts-{unit}-scroll-magic", "name": "Take Scroll of Magic (1/game Lore of Tzeentch/Nurgle/Slaanesh power) for 5pts.", "cost": 5, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-ts-{unit}-disc-of-tzeentch", "name": "Take Disc of Tzeentch (M12\", Fly, HoW(1), Relentless, Deep Strike) for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 }
+      ]
+    },
+    {
+      "when": {
+        "unitIds": ["unit-csm-chaos-lord", "unit-csm-chaos-champion"]
+      },
+      "addOptions": [
+        { "id": "opt-ts-{unit}-force-kopesh-ps", "name": "Exchange Power Sword for Force Kopesh", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-{unit}-force-kopesh-fs", "name": "Exchange Force Sword for Force Kopesh", "cost": 5, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Bolt Pistol"]
+      },
+      "addOptions": [
+        { "id": "opt-ts-{unit}-inferno-bolt-pistol", "name": "Exchange Bolt Pistol for Inferno Bolt Pistol", "cost": 3, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Boltgun"]
+      },
+      "addOptions": [
+        { "id": "opt-ts-{unit}-inferno-boltgun", "name": "Exchange Boltgun for Inferno Boltgun", "cost": 3, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "specialRulesIncludes": ["Psyker"]
+      },
+      "addOptions": [
+        { "id": "opt-ts-{unit}-pwr-divine-shot", "name": "Psychic Power: Divine Shot (Arcana)", "cost": 25, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-{unit}-pwr-hallucination", "name": "Psychic Power: Hallucination (Arcana)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-{unit}-pwr-levitation", "name": "Psychic Power: Levitation (Arcana)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-{unit}-pwr-temporal-manipulation", "name": "Psychic Power: Temporal Manipulation (Arcana)", "cost": 5, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-{unit}-pwr-telekinetic-throw", "name": "Psychic Power: Telekinetic Throw (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-{unit}-pwr-twist-of-fate", "name": "Psychic Power: Twist of Fate (Arcana)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-{unit}-pwr-tainted-battlefield", "name": "Psychic Power: Tainted Battlefield (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 }
+      ]
+    }
+  ],
+  "unitOverrides": [
+    {
+      "baseUnitId": "unit-csm-chaos-lord",
+      "removeOptionPatterns": ["Master of Possessions", "Lord Discordant", "Daemon Weapon of (?:Khorne|Nurgle|Slaanesh|Undivided)"]
+    },
+    {
+      "baseUnitId": "unit-csm-chaos-champion",
+      "removeOptionPatterns": ["Dark Apostle", "Master of Executions", "Warp Smith", "Daemon Weapon of (?:Khorne|Nurgle|Slaanesh|Undivided)"]
+    },
+    {
+      "baseUnitId": "unit-csm-hammerfall-bunker",
+      "pointsOverride": 145
+    }
+  ],
+  "addedWargear": [
+    {
+      "name": "Scroll of Power",
+      "description": "Once per game when declaring a Psychic Power, roll an additional D6 for the Psychic Test and discard 1 die.",
+      "category": "Sorcerous Wargear"
+    },
+    {
+      "name": "Scroll of Magic",
+      "description": "Purchase 1 Psychic Power or Psychic Weapon from Lore of Tzeentch, Lore of Nurgle, or Lore of Slaanesh; may be used once per game.",
+      "category": "Sorcerous Wargear"
+    },
+    {
+      "name": "Scroll of Dispel",
+      "description": "Once per game, when an enemy unit within 24\" attempts a Psychic Test, it automatically fails and suffers Perils of the Warp.",
+      "category": "Sorcerous Wargear"
+    },
+    {
+      "name": "Disc of Tzeentch",
+      "description": "Increases Movement (M) to 12\" and grants Fly, Hammer of Wrath (1), Relentless, and Deep Strike.",
+      "category": "Daemon Mount"
+    },
+    {
+      "name": "Crown of the Crimson King",
+      "description": "Confers a 3+ Invulnerable save (including Mark of Tzeentch) and immunity to Perils of the Warp.",
+      "category": "Primarch Wargear"
+    },
+    {
+      "name": "Heavy Battlehide",
+      "description": "Confers a 2+ Armour save.",
+      "category": "Automata Wargear"
+    }
+  ],
+  "addedWeapons": {
+    "Melee": [
+      { "name": "Force Kopesh", "type": "Melee", "range": "Melee", "strength": "User", "ap": 2, "rules": ["Force"] },
+      { "name": "Black Staff of Ahriman", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 3, "rules": ["Master-Crafted", "Arcing (5+)", "Force"] },
+      { "name": "The Blade of Magnus", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 3, "rules": ["Master-Crafted", "Reach", "Force"] },
+      { "name": "Force Blade", "type": "Melee", "range": "Melee", "strength": "+4", "ap": 3, "rules": ["Force", "Reach", "Sweeping (2)"] }
+    ],
+    "Ranged": [
+      { "name": "Warpflame Pistol", "type": "Pistol 1", "range": "8\"", "strength": 3, "ap": "-", "rules": ["Spray", "Soulburn"] },
+      { "name": "Warpflamer", "type": "Assault 1", "range": "12\"", "strength": 4, "ap": 6, "rules": ["Spray", "Soulburn"] },
+      { "name": "Heavy Warpflamer", "type": "Assault 1", "range": "12\"", "strength": 5, "ap": 5, "rules": ["Spray", "Soulburn"] },
+      { "name": "Inferno Bolt Pistol", "type": "Pistol 1", "range": "12\"", "strength": 4, "ap": 5, "rules": ["Inferno Shells"] },
+      { "name": "Inferno Boltgun", "type": "Rapid Fire 1", "range": "24\"", "strength": 4, "ap": 5, "rules": ["Inferno Shells"] },
+      { "name": "Inferno Combi-Bolter", "type": "Rapid Fire 1", "range": "24\"", "strength": 4, "ap": 5, "rules": ["Inferno Shells", "Linked"] },
+      { "name": "Inferno Heavy Bolter", "type": "Heavy 3", "range": "36\"", "strength": 5, "ap": 4, "rules": ["Inferno Shells", "Pinning"] },
+      { "name": "Inferno Linked Heavy Bolter", "type": "Heavy 3", "range": "36\"", "strength": 5, "ap": 4, "rules": ["Inferno Shells", "Linked", "Pinning"] },
+      { "name": "Soulreaper Cannon", "type": "Heavy 6", "range": "24\"", "strength": 3, "ap": 6, "rules": ["Inferno Shells", "Pinning"] },
+      { "name": "Helfyre Missiles", "type": "Heavy 4", "range": "24\"", "strength": 7, "ap": 4, "rules": ["Linked"] },
+      { "name": "Gaze of Magnus", "type": "Pistol 1", "range": "12\"", "strength": 7, "ap": 2, "rules": ["Psychic Weapon"] },
+      { "name": "Stub Pistols", "type": "Pistol 1", "range": "12\"", "strength": 3, "ap": 6, "rules": [] },
+      { "name": "Bolt Cannon", "type": "Heavy 3", "range": "36\"", "strength": 6, "ap": 3, "rules": ["Pinning"] },
+      { "name": "Aether Flame Cannon", "type": "Assault 1", "range": "18\"", "strength": 6, "ap": 4, "rules": ["Spray", "Shred"] },
+      { "name": "Telekinetic Throw", "type": "Assault 1", "range": "24\"", "strength": 6, "ap": 4, "rules": ["Crushing (5+)", "Indirect Fire", "Psychic Weapon"] }
+    ]
+  },
+  "addedPsychicPowers": [
+    {
+      "name": "Divine Shot",
+      "discipline": "Arcana",
+      "cost": 25,
+      "description": "When cast, the Psyker and any attached unit gain Precision Hits on all Shooting Weapons until the start of your next Shooting Phase."
+    },
+    {
+      "name": "Hallucination",
+      "discipline": "Arcana",
+      "cost": 20,
+      "description": "Target enemy unit within 12\" immediately Panics and Falls Back, rallying automatically at the start of your next Shooting Phase (stops 1\" from board edge instead of fleeing off)."
+    },
+    {
+      "name": "Levitation",
+      "discipline": "Arcana",
+      "cost": 0,
+      "description": "When cast, the Psyker and any attached unit gain the Fly special rule until the start of your next Shooting Phase."
+    },
+    {
+      "name": "Temporal Manipulation",
+      "discipline": "Arcana",
+      "cost": 5,
+      "description": "When cast, all enemy units within 3\" of the Psyker and any attached unit suffer -1 Initiative (I) until the start of your next Shooting Phase."
+    },
+    {
+      "name": "Telekinetic Throw",
+      "discipline": "Arcana",
+      "cost": 10,
+      "description": "Psychic Weapon: Equips the Psyker with Telekinetic Throw (Assault 1, 24\", S6 AP4, Crushing (5+), Indirect Fire)."
+    },
+    {
+      "name": "Twist of Fate",
+      "discipline": "Arcana",
+      "cost": 15,
+      "description": "Target 1 enemy unit within 18\" must re-roll all successful Save rolls (Armour, Cover, Invulnerable) until the start of your next Shooting Phase."
+    },
+    {
+      "name": "Tainted Battlefield",
+      "discipline": "Arcana",
+      "cost": 10,
+      "description": "All enemy units within 12\" of the Psyker and any attached unit treat all terrain (including open terrain) as Difficult and Dangerous Terrain."
+    }
+  ],
+  "relics": [
+    {
+      "name": "The Athenean Scrolls",
+      "cost": 10,
+      "description": "Character & Psyker (x) without Unique keyword. Never suffers Psychic Test modifiers from Deny the Witch; attacks with Psychic Weapons ignore Adamantium Will."
+    },
+    {
+      "name": "Coruscator",
+      "cost": 10,
+      "description": "Character without Unique keyword. Exchange Bolt Pistol or Inferno Bolt Pistol for Coruscator (Pistol 1, 18\", S4 AP3, Master-Crafted, Blast (Small), Deflagrate).",
+      "weapon": { "name": "Coruscator", "type": "Pistol 1", "range": "18\"", "strength": 4, "ap": 3, "rules": ["Master-Crafted", "Blast (Small)", "Deflagrate"] }
+    },
+    {
+      "name": "Eye of the Warp",
+      "cost": 20,
+      "description": "Character & Psyker (x) without Unique keyword. Once per turn, attempt to cast an additional Psychic Power or Psychic Weapon beyond Psyker (x) value; suffers Perils of the Warp on any doubles."
+    },
+    {
+      "name": "The Chronus Tutorum",
+      "cost": 30,
+      "description": "Character & Psyker (x) without Unique keyword. Once per game, if your Warlord or your Warlord has been slain, may become Warlord and/or exchange its Warlord Trait for a new Thousand Sons Warlord Trait."
+    },
+    {
+      "name": "The Stave Abominus",
+      "cost": 10,
+      "description": "Character without Unique keyword. Exchange Force Stave for Stave Abominus (Melee, +D3 S, AP3, Master-Crafted, Force).",
+      "weapon": { "name": "Stave Abominus", "type": "Melee", "range": "Melee", "strength": "+D3", "ap": 3, "rules": ["Master-Crafted", "Force"] }
+    },
+    {
+      "name": "Helm of the Third Eye",
+      "cost": 15,
+      "description": "Character & Psyker (x) without Unique keyword. Bearer and any attached unit may Set to Overwatch even if they have the Slow & Purposeful special rule."
+    }
+  ],
+  "warlordTraits": [
+    {
+      "id": "wt-ts-lord-of-flux",
+      "category": "Thousand Sons",
+      "name": "Lord of Flux",
+      "lore": "The ground itself rebels at the Warlord's presence—he is so anathema to natural order that rock runs like liquid.",
+      "effect": "All terrain within 18\" of the Warlord (including open terrain) is treated as Dangerous and Difficult Terrain by enemy units."
+    },
+    {
+      "id": "wt-ts-lord-of-forbidden-lore",
+      "category": "Thousand Sons",
+      "name": "Lord of Forbidden Lore",
+      "lore": "This warlord has committed many a grimoire and unholy tome to memory.",
+      "effect": "Warlord knows all Psychic Powers from the Lore of Tzeentch in Codex Chaos Space Marines in addition to powers purchased from Arcana."
+    },
+    {
+      "id": "wt-ts-undying-form",
+      "category": "Thousand Sons",
+      "name": "Undying Form",
+      "lore": "The Warlord's body has been transformed into an impervious substance such as psychocrystal or living granite.",
+      "effect": "Warlord gains Battle-Hardened and Feel No Pain (5+), and may re-roll 1 Invulnerable save per phase."
+    },
+    {
+      "id": "wt-ts-rubric-of-ahriman",
+      "category": "Preset",
+      "name": "Rubric of Ahriman",
+      "lore": "Even silent Rubricae answer Ahriman's commanding will across the battlefield.",
+      "effect": "Friendly Thousand Sons Automata units within 12\" of Ahriman may ignore restrictions on Shooting and Charging the closest enemy unit.",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-ts-primarch-of-the-xv",
+      "category": "Preset",
+      "name": "Primarch of the XV",
+      "lore": "Under the Cyclopean gaze of Magnus the Red, sorcerous potency reaches apocalyptic heights.",
+      "effect": "Friendly Thousand Sons units with visibility to Magnus may use his Leadership; while alive on battlefield, all Thousand Sons units re-roll failed Psychic Tests.",
+      "isPresetOnly": true
+    }
+  ],
+  "ritesOfWar": [
+    {
+      "id": "row-ts-sorcerer-coven",
+      "name": "Sorcerer Coven",
+      "lore": "Communes of Thousand Sons sorcerers directing mortal disciples and rubric guardians from the shadows.",
+      "restrictions": [
+        "Your army must include at least 2 Rubric Marines units.",
+        "Your army must include at least 1 Chaos Lord.",
+        "Your army must include at least 1 Sorcerer Disciples unit."
+      ],
+      "benefits": [
+        "You may field Chaos Champions as Elite choices.",
+        "You may field Sorcerer Disciples as Troops choices, gaining Support Squad.",
+        "After deployment, when determining who takes First Turn, you may force both players to re-roll the roll-off."
+      ]
+    },
+    {
+      "id": "row-ts-guard-of-the-crimson-king",
+      "name": "Guard of the Crimson King",
+      "lore": "The Crimson King's personal elite retinue of Sekhmet Scarab Occult Terminators.",
+      "restrictions": [
+        "Your army must include at least 2 Scarab Occult Terminators units.",
+        "Your army may not include Ahriman.",
+        "If your army includes Magnus the Red, he must be your Warlord."
+      ],
+      "benefits": [
+        "You may field Scarab Occult Terminators as Troops choices.",
+        "You may select 1 Scarab Occult unit in your army to become Sekhmet Terminators (+1 WS).",
+        "Magnus the Red gains access to purchase Psychic Powers from the Lore of Tzeentch."
+      ]
+    },
+    {
+      "id": "row-ts-changekin-of-tzeentch",
+      "name": "Changekin of Tzeentch",
+      "lore": "Thousand Sons marching alongside bound Daemons of Tzeentch and mutated mortal cults.",
+      "restrictions": [
+        "Your army must include at least 1 unit with the Daemon special rule.",
+        "Your army must include a Daemon Prince or Lord of Change.",
+        "Your army must include at least 1 Cultist Mob or Tzaangor unit."
+      ],
+      "benefits": [
+        "You may field units from Codex: Renegades & Heretics with the Mark of Tzeentch as part of your Primary Detachment.",
+        "You may field units from Codex: Chaos Daemons with the Mark of Tzeentch as part of your Primary Detachment.",
+        "Once per Battle Round, change any single dice result rolled by you to either a 1 or a 6."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-ts-ahriman",
+      "name": "Ahriman",
+      "role": "HQ",
+      "points": 140,
+      "modelsCount": 1,
+      "unitType": "Infantry",
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Rubric of Ahriman",
+      "stats": {
+        "Ahriman": { "M": "6\"", "WS": 6, "BS": 5, "S": 4, "T": 4, "W": 4, "I": 4, "A": 5, "Ld": 10, "Sv": "3+", "Inv": "3+" }
+      },
+      "defaultWargear": ["Power Armour", "Inferno Bolt Pistol", "Black Staff of Ahriman", "Chaos Sigil", "Scroll of Power", "Frag Grenades", "Krak Grenades", "Mark of Tzeentch"],
+      "specialRules": ["Allegiance: Thousand Sons", "Let the Galaxy Burn", "Brotherhood of Sorcerers", "Servants of Fate", "Lord of Damnation", "Psyker (2)", "Deny the Witch", "Knowledge Seeker", "Character", "Limit: 1 per Army", "Preset Warlord Trait: Rubric of Ahriman"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Thousand Sons", "Chaos Lord", "Ahriman", "Psyker", "Unique", "Tzeentch", "M31"],
+      "options": [
+        { "id": "opt-ts-ahriman-disc", "name": "Disc of Tzeentch for 15pts.", "cost": 15, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-ts-ahriman-pwr-divine-shot", "name": "Psychic Power: Divine Shot (Arcana)", "cost": 25, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-ahriman-pwr-hallucination", "name": "Psychic Power: Hallucination (Arcana)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-ahriman-pwr-levitation", "name": "Psychic Power: Levitation (Arcana)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-ahriman-pwr-temporal", "name": "Psychic Power: Temporal Manipulation (Arcana)", "cost": 5, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-ahriman-pwr-telekinetic", "name": "Psychic Power: Telekinetic Throw (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-ahriman-pwr-twist", "name": "Psychic Power: Twist of Fate (Arcana)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-ahriman-pwr-tainted", "name": "Psychic Power: Tainted Battlefield (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-ahriman-tz-boon", "name": "Psychic Power: Boon of Change (Lore of Tzeentch - Knowledge Seeker)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-ahriman-tz-siphon", "name": "Psychic Power: Siphon Magic (Lore of Tzeentch - Knowledge Seeker)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-ahriman-tz-treason", "name": "Psychic Power: Treason of Tzeentch (Lore of Tzeentch - Knowledge Seeker)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-ahriman-tz-baleful", "name": "Psychic Power: Baleful Devolution (Lore of Tzeentch - Knowledge Seeker)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-ahriman-tz-bolt", "name": "Psychic Power: Bolt of Change (Lore of Tzeentch - Knowledge Seeker)", "cost": 0, "type": "psychic_power", "maxCount": 1 }
+      ]
+    },
+    {
+      "id": "unit-ts-magnus-the-red",
+      "name": "Magnus the Red, Daemon Primarch of the Thousand Sons",
+      "role": "HQ",
+      "points": 340,
+      "modelsCount": 1,
+      "unitType": "Primarch",
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Primarch of the XV",
+      "stats": {
+        "Magnus the Red, Daemon Primarch of the Thousand Sons": { "M": "13\"", "WS": 6, "BS": 6, "S": 8, "T": 7, "W": 6, "I": 5, "A": 6, "Ld": 10, "Sv": "-", "Inv": "3+" }
+      },
+      "defaultWargear": ["Crown of the Crimson King", "Blade of Magnus", "Wings", "Mark of Tzeentch", "Gaze of Magnus"],
+      "specialRules": ["Allegiance: Thousand Sons", "Let the Galaxy Burn", "Brotherhood of Sorcerers", "Servants of Fate", "Master of Damnation", "Bulky (4)", "Relentless", "Regeneration", "Move Through Cover", "Battle-Hardened", "Stubborn", "Firing Protocols (3)", "Hammer of Wrath (1)", "Deep Strike", "Fly", "Daemon", "Psyker (3)", "Deny the Witch", "Firestorm of Tzeentch", "Character", "Limit: 1 per Army", "Preset Warlord Trait: Primarch of the XV"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Thousand Sons", "Daemon Prince", "Daemon", "Magnus the Red, Daemon Primarch of the Thousand Sons", "Primarch", "Fly", "Psyker", "Character", "Unique", "Tzeentch", "M31"],
+      "options": [
+        { "id": "opt-ts-magnus-pwr-divine-shot", "name": "Psychic Power: Divine Shot (Arcana)", "cost": 25, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-magnus-pwr-hallucination", "name": "Psychic Power: Hallucination (Arcana)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-magnus-pwr-levitation", "name": "Psychic Power: Levitation (Arcana)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-magnus-pwr-temporal", "name": "Psychic Power: Temporal Manipulation (Arcana)", "cost": 5, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-magnus-pwr-telekinetic", "name": "Psychic Power: Telekinetic Throw (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-magnus-pwr-twist", "name": "Psychic Power: Twist of Fate (Arcana)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-magnus-pwr-tainted", "name": "Psychic Power: Tainted Battlefield (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-magnus-tz-boon", "name": "Psychic Power: Boon of Change (Lore of Tzeentch - Guard of the Crimson King)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-magnus-tz-siphon", "name": "Psychic Power: Siphon Magic (Lore of Tzeentch - Guard of the Crimson King)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-magnus-tz-treason", "name": "Psychic Power: Treason of Tzeentch (Lore of Tzeentch - Guard of the Crimson King)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-magnus-tz-baleful", "name": "Psychic Power: Baleful Devolution (Lore of Tzeentch - Guard of the Crimson King)", "cost": 30, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-magnus-tz-bolt", "name": "Psychic Power: Bolt of Change (Lore of Tzeentch - Guard of the Crimson King)", "cost": 15, "type": "psychic_power", "maxCount": 1 }
+      ]
+    },
+    {
+      "id": "unit-ts-rubric-marines",
+      "name": "Rubric Marines",
+      "role": "Troops",
+      "points": 110,
+      "modelsCount": 5,
+      "maxModelsCount": 15,
+      "perModelCost": 18,
+      "unitType": "Automata",
+      "stats": {
+        "Rubric Marine": { "M": "5\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 1, "I": 1, "A": 2, "Ld": 5, "Sv": "3+", "Inv": "5+" },
+        "Aspiring Sorcerer": { "M": "5\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 1, "I": 2, "A": 4, "Ld": 8, "Sv": "3+", "Inv": "5+" }
+      },
+      "modelLayouts": [
+        { "name": "Aspiring Sorcerer", "count": 1, "isLeader": true, "statsKey": "Aspiring Sorcerer", "wargear": ["Close Combat Weapon", "Inferno Bolt Pistol", "Force Sword", "Power Armour", "Frag Grenades", "Krak Grenades", "Mark of Tzeentch"] },
+        { "name": "Rubric Marine", "count": 4, "canAddMore": true, "statsKey": "Rubric Marine", "wargear": ["Close Combat Weapon", "Inferno Boltgun", "Inferno Bolt Pistol", "Power Armour", "Frag Grenades", "Krak Grenades", "Mark of Tzeentch"] }
+      ],
+      "defaultWargear": ["Close Combat Weapon", "Inferno Boltgun", "Inferno Bolt Pistol", "Force Sword", "Power Armour", "Frag Grenades", "Krak Grenades", "Mark of Tzeentch"],
+      "specialRules": ["Allegiance: Thousand Sons", "Let the Galaxy Burn", "Brotherhood of Sorcerers", "Servants of Fate", "Slow & Purposeful", "Move Through Cover", "Relentless", "All is Dust", "Psyker (1)"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Despoiler", "Thousand Sons", "Rubric Marines", "Psyker", "Tzeentch", "M31"],
+      "options": [
+        { "id": "opt-ts-rubric-add", "name": "Include up to 10 additional Rubric Marine models for 18pts each.", "cost": 18, "type": "add_model", "maxCount": 10 },
+        { "id": "opt-ts-rubric-soulreaper", "name": "1 in 4 Rubric Marines: Exchange Inferno Boltgun for Soulreaper Cannon", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ts-rubric-warpflamer", "name": "Any Rubric Marine: Exchange Inferno Boltgun for Warpflamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-rubric-icon", "name": "Take Icon of Chaos for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-ts-rubric-champ-plasma", "name": "Aspiring Sorcerer: Exchange Inferno Bolt Pistol for Plasma Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-rubric-champ-warpflame-pistol", "name": "Aspiring Sorcerer: Exchange Inferno Bolt Pistol for Warpflame Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-rubric-champ-force-axe", "name": "Aspiring Sorcerer: Exchange Force Sword for Force Axe", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-rubric-champ-force-stave", "name": "Aspiring Sorcerer: Exchange Force Sword for Force Stave", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-rubric-pwr-divine-shot", "name": "Psychic Power: Divine Shot (Arcana)", "cost": 25, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-rubric-pwr-hallucination", "name": "Psychic Power: Hallucination (Arcana)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-rubric-pwr-levitation", "name": "Psychic Power: Levitation (Arcana)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-rubric-pwr-temporal", "name": "Psychic Power: Temporal Manipulation (Arcana)", "cost": 5, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-rubric-pwr-telekinetic", "name": "Psychic Power: Telekinetic Throw (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-rubric-pwr-twist", "name": "Psychic Power: Twist of Fate (Arcana)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-rubric-pwr-tainted", "name": "Psychic Power: Tainted Battlefield (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-rubric-tz-boon", "name": "Psychic Power: Boon of Change (Lore of Tzeentch)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-rubric-tz-siphon", "name": "Psychic Power: Siphon Magic (Lore of Tzeentch)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-rubric-tz-treason", "name": "Psychic Power: Treason of Tzeentch (Lore of Tzeentch)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-rubric-tz-baleful", "name": "Psychic Power: Baleful Devolution (Lore of Tzeentch)", "cost": 30, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-rubric-tz-bolt", "name": "Psychic Power: Bolt of Change (Lore of Tzeentch)", "cost": 15, "type": "psychic_power", "maxCount": 1 }
+      ]
+    },
+    {
+      "id": "unit-ts-scarab-occult",
+      "name": "Scarab Occult Terminators",
+      "role": "Elite",
+      "points": 280,
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 52,
+      "unitType": "Automata",
+      "stats": {
+        "Scarab Terminator": { "M": "5\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 2, "A": 4, "Ld": 5, "Sv": "2+", "Inv": "4+" },
+        "Aspiring Sorcerer": { "M": "5\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 3, "A": 4, "Ld": 8, "Sv": "2+", "Inv": "4+" }
+      },
+      "modelLayouts": [
+        { "name": "Aspiring Sorcerer", "count": 1, "isLeader": true, "statsKey": "Aspiring Sorcerer", "wargear": ["Tartaros Terminator Armour", "Inferno Combi-Bolter", "Force Sword", "Mark of Tzeentch"] },
+        { "name": "Scarab Terminator", "count": 4, "canAddMore": true, "statsKey": "Scarab Terminator", "wargear": ["Tartaros Terminator Armour", "Inferno Combi-Bolter", "Force Kopesh", "Mark of Tzeentch", "Wisping Bolts"] }
+      ],
+      "defaultWargear": ["Tartaros Terminator Armour", "Inferno Combi-Bolter", "Force Kopesh", "Force Sword", "Mark of Tzeentch", "Wisping Bolts"],
+      "specialRules": ["Allegiance: Thousand Sons", "Let the Galaxy Burn", "Brotherhood of Sorcerers", "Servants of Fate", "All is Dust", "Psyker (1)", "Relentless", "Sprint (1)", "Move Through Cover", "Slow & Purposeful", "Bulky (2)"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Thousand Sons", "Scarab Occult", "Psyker", "Veterans", "Terminators", "Tzeentch", "M31"],
+      "options": [
+        { "id": "opt-ts-scarab-add", "name": "Include up to 5 additional Scarab Occult models for 52pts each.", "cost": 52, "type": "add_model", "maxCount": 5 },
+        { "id": "opt-ts-scarab-helfyre", "name": "1 in 4 Scarab Occult: Take Helfyre Missiles for 15pts.", "cost": 15, "type": "purchase_wargear" },
+        { "id": "opt-ts-scarab-soulreaper", "name": "1 in 4 Scarab Occult: Exchange Inferno Combi-Bolter for Soulreaper Cannon", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ts-scarab-heavy-warpflamer", "name": "1 in 4 Scarab Occult: Exchange Inferno Combi-Bolter for Heavy Warpflamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-scarab-champ-plasma", "name": "Aspiring Sorcerer: Exchange Inferno Bolt Pistol for Plasma Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-scarab-champ-warpflame-pistol", "name": "Aspiring Sorcerer: Exchange Inferno Bolt Pistol for Warpflame Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-scarab-champ-force-stave", "name": "Aspiring Sorcerer: Exchange Force Sword for Force Stave", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-scarab-champ-force-axe", "name": "Aspiring Sorcerer: Exchange Force Sword for Force Axe", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-scarab-champ-force-kopesh", "name": "Aspiring Sorcerer: Exchange Force Sword for Force Kopesh", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ts-scarab-pwr-divine-shot", "name": "Psychic Power: Divine Shot (Arcana)", "cost": 25, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-scarab-pwr-hallucination", "name": "Psychic Power: Hallucination (Arcana)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-scarab-pwr-levitation", "name": "Psychic Power: Levitation (Arcana)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-scarab-pwr-temporal", "name": "Psychic Power: Temporal Manipulation (Arcana)", "cost": 5, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-scarab-pwr-telekinetic", "name": "Psychic Power: Telekinetic Throw (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-scarab-pwr-twist", "name": "Psychic Power: Twist of Fate (Arcana)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-scarab-pwr-tainted", "name": "Psychic Power: Tainted Battlefield (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-scarab-tz-boon", "name": "Psychic Power: Boon of Change (Lore of Tzeentch)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-scarab-tz-siphon", "name": "Psychic Power: Siphon Magic (Lore of Tzeentch)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-scarab-tz-treason", "name": "Psychic Power: Treason of Tzeentch (Lore of Tzeentch)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-scarab-tz-baleful", "name": "Psychic Power: Baleful Devolution (Lore of Tzeentch)", "cost": 30, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-scarab-tz-bolt", "name": "Psychic Power: Bolt of Change (Lore of Tzeentch)", "cost": 15, "type": "psychic_power", "maxCount": 1 }
+      ]
+    },
+    {
+      "id": "unit-ts-khenetai-occult",
+      "name": "Khenetai Occult",
+      "role": "Elite",
+      "points": 165,
+      "modelsCount": 3,
+      "maxModelsCount": 6,
+      "perModelCost": 53,
+      "unitType": "Infantry",
+      "stats": {
+        "Khenetai Occult": { "M": "6\"", "WS": 5, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 2, "A": 4, "Ld": 8, "Sv": "3+", "Inv": "5+" },
+        "Aspiring Sorcerer": { "M": "6\"", "WS": 5, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 3, "A": 4, "Ld": 8, "Sv": "3+", "Inv": "5+" }
+      },
+      "modelLayouts": [
+        { "name": "Aspiring Sorcerer", "count": 1, "isLeader": true, "statsKey": "Aspiring Sorcerer", "wargear": ["Power Armour", "2 Force Kopesh", "Mark of Tzeentch"] },
+        { "name": "Khenetai Occult", "count": 2, "canAddMore": true, "statsKey": "Khenetai Occult", "wargear": ["Power Armour", "2 Force Kopesh", "Mark of Tzeentch"] }
+      ],
+      "defaultWargear": ["Power Armour", "2 Force Kopesh", "Mark of Tzeentch"],
+      "specialRules": ["Allegiance: Thousand Sons", "Let the Galaxy Burn", "Brotherhood of Sorcerers", "Servants of Fate", "Psyker (1)"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Thousand Sons", "Khenetai Occult", "Psyker", "Veterans", "Tzeentch", "M31"],
+      "options": [
+        { "id": "opt-ts-khenetai-add", "name": "Include up to 3 additional Khenetai Occult models for 53pts each.", "cost": 53, "type": "add_model", "maxCount": 3 },
+        { "id": "opt-ts-khenetai-pwr-divine-shot", "name": "Psychic Power: Divine Shot (Arcana)", "cost": 25, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-khenetai-pwr-hallucination", "name": "Psychic Power: Hallucination (Arcana)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-khenetai-pwr-levitation", "name": "Psychic Power: Levitation (Arcana)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-khenetai-pwr-temporal", "name": "Psychic Power: Temporal Manipulation (Arcana)", "cost": 5, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-khenetai-pwr-telekinetic", "name": "Psychic Power: Telekinetic Throw (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-khenetai-pwr-twist", "name": "Psychic Power: Twist of Fate (Arcana)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-khenetai-pwr-tainted", "name": "Psychic Power: Tainted Battlefield (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-khenetai-tz-boon", "name": "Psychic Power: Boon of Change (Lore of Tzeentch)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-khenetai-tz-siphon", "name": "Psychic Power: Siphon Magic (Lore of Tzeentch)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-khenetai-tz-treason", "name": "Psychic Power: Treason of Tzeentch (Lore of Tzeentch)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-khenetai-tz-baleful", "name": "Psychic Power: Baleful Devolution (Lore of Tzeentch)", "cost": 30, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-khenetai-tz-bolt", "name": "Psychic Power: Bolt of Change (Lore of Tzeentch)", "cost": 15, "type": "psychic_power", "maxCount": 1 }
+      ]
+    },
+    {
+      "id": "unit-ts-sorcerer-disciples",
+      "name": "Sorcerer Disciples",
+      "role": "Elite",
+      "points": 60,
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 12,
+      "unitType": "Infantry",
+      "stats": {
+        "Sorcerer Disciples": { "M": "6\"", "WS": 2, "BS": 2, "S": 3, "T": 3, "W": 1, "I": 1, "A": 3, "Ld": 6, "Sv": "-" }
+      },
+      "defaultWargear": ["Close Combat Weapon", "Stub Pistols"],
+      "specialRules": ["Allegiance: Thousand Sons", "Brotherhood of Sorcerers", "Servants of Fate", "Psyker (1)"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Thousand Sons", "Sorcerer Disciples", "Psyker", "Tzeentch", "M32+"],
+      "options": [
+        { "id": "opt-ts-disciples-add", "name": "Include up to 5 additional Sorcerer Disciples models for 12pts each.", "cost": 12, "type": "add_model", "maxCount": 5 },
+        { "id": "opt-ts-disciples-pwr-divine-shot", "name": "Psychic Power: Divine Shot (Arcana)", "cost": 25, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-disciples-pwr-hallucination", "name": "Psychic Power: Hallucination (Arcana)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-disciples-pwr-levitation", "name": "Psychic Power: Levitation (Arcana)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-disciples-pwr-temporal", "name": "Psychic Power: Temporal Manipulation (Arcana)", "cost": 5, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-disciples-pwr-telekinetic", "name": "Psychic Power: Telekinetic Throw (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-disciples-pwr-twist", "name": "Psychic Power: Twist of Fate (Arcana)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-disciples-pwr-tainted", "name": "Psychic Power: Tainted Battlefield (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-disciples-tz-boon", "name": "Psychic Power: Boon of Change (Lore of Tzeentch)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-disciples-tz-siphon", "name": "Psychic Power: Siphon Magic (Lore of Tzeentch)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-disciples-tz-treason", "name": "Psychic Power: Treason of Tzeentch (Lore of Tzeentch)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-disciples-tz-baleful", "name": "Psychic Power: Baleful Devolution (Lore of Tzeentch)", "cost": 30, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-disciples-tz-bolt", "name": "Psychic Power: Bolt of Change (Lore of Tzeentch)", "cost": 15, "type": "psychic_power", "maxCount": 1 }
+      ]
+    },
+    {
+      "id": "unit-ts-sekhetar-automata",
+      "name": "Sekhetar Automata",
+      "role": "Elite",
+      "points": 165,
+      "modelsCount": 2,
+      "maxModelsCount": 4,
+      "perModelCost": 67,
+      "unitType": "Automata",
+      "stats": {
+        "Sekhetar Automata": { "M": "5\"", "WS": 3, "BS": 3, "S": 5, "T": 6, "W": 3, "I": 3, "A": 2, "Ld": 5, "Sv": "2+", "Inv": "5+" }
+      },
+      "defaultWargear": ["Dreadnought Plate", "Helfyre Missiles", "Heavy Warpflamer", "Lightning Claw", "Mark of Tzeentch"],
+      "specialRules": ["Allegiance: Thousand Sons", "Brotherhood of Sorcerers", "Servants of Fate", "Runes of Obfuscation", "Slow & Purposeful", "Firing Protocols (3)", "Move Through Cover", "Relentless"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Thousand Sons", "Sekhetar Automata", "Tzeentch", "M32"],
+      "options": [
+        { "id": "opt-ts-sekhetar-add", "name": "Include up to 2 additional Sekhetar Automata models for 67pts each.", "cost": 67, "type": "add_model", "maxCount": 2 },
+        { "id": "opt-ts-sekhetar-melta", "name": "Any model: Exchange Lightning Claw for Melta Gun", "cost": 5, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "id": "unit-ts-castellax-achae-automata",
+      "name": "Castellax-Achae Automata",
+      "role": "Elite",
+      "points": 130,
+      "modelsCount": 1,
+      "maxModelsCount": 2,
+      "perModelCost": 95,
+      "unitType": "Automata",
+      "stats": {
+        "Castellax-Achae Automata": { "M": "5\"", "WS": 3, "BS": 3, "S": 7, "T": 6, "W": 4, "I": 3, "A": 3, "Ld": 5, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Heavy Battlehide", "2 Lightning Claws", "2 Inferno Boltguns", "1 Bolt Cannon", "Atomantic Shielding", "Mark of Tzeentch"],
+      "specialRules": ["Allegiance: Thousand Sons", "Brotherhood of Sorcerers", "Servants of Fate", "Relentless", "Slow & Purposeful", "Move Through Cover", "Hammer of Wrath (1)", "Firing Protocols (3)", "Psi-Control Matrix", "Psychic Anchor Point"],
+      "keywords": ["Chaos", "Thousand Sons", "Castellax-Achae Automata", "Tzeentch", "M31"],
+      "options": [
+        { "id": "opt-ts-castellax-add", "name": "Include 1 additional Castellax-Achae Automata model for 95pts.", "cost": 95, "type": "add_model", "maxCount": 1 },
+        { "id": "opt-ts-castellax-warpflamers", "name": "Exchange 2 Inferno Boltguns for 2 Warpflamers", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ts-castellax-multi-melta", "name": "Exchange Bolt Cannon for Multi-Melta", "cost": 20, "type": "exchange_weapon" },
+        { "id": "opt-ts-castellax-aether-flame", "name": "Exchange Bolt Cannon for Aether Flame Cannon", "cost": 15, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "id": "unit-ts-osirin-contemptor-dreadnought",
+      "name": "Osirin Contemptor Dreadnought",
+      "role": "Elite",
+      "points": 135,
+      "modelsCount": 1,
+      "unitType": "Walker",
+      "limitPerDetachment": 1,
+      "stats": {
+        "Osirin Contemptor Dreadnought": { "M": "8\"", "WS": 5, "BS": 5, "S": 6, "T": 7, "W": 4, "I": 3, "A": 4, "Ld": 8, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["1 Dreadnought Close Combat Weapon & Inferno Combi-Bolter", "Force Blade", "Atomantic Shielding", "Dreadnought Plate", "Mark of Tzeentch"],
+      "specialRules": ["Allegiance: Thousand Sons", "Let the Galaxy Burn", "Brotherhood of Sorcerers", "Servants of Fate", "Psyker (1)", "Relentless", "Hammer of Wrath (1)", "Firing Protocols (All)", "Feel No Pain (6+)", "Limit: 1 per Detachment"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Veteran", "Thousand Sons", "Dreadnought", "Psyker", "Contemptor", "Tzeentch", "M31"],
+      "options": [
+        { "id": "opt-ts-osirin-warpflamer-cb", "name": "Exchange Inferno Combi-Bolter for Warpflamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-assault-cannon", "name": "Exchange Dreadnought Close Combat Weapon & Inferno Combi-Bolter for Assault Cannon", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-multi-melta", "name": "Exchange Dreadnought Close Combat Weapon & Inferno Combi-Bolter for Multi-Melta", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-missile-launcher", "name": "Exchange Dreadnought Close Combat Weapon & Inferno Combi-Bolter for Missile Launcher", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-linked-lascannon", "name": "Exchange Dreadnought Close Combat Weapon & Inferno Combi-Bolter for Linked Lascannon", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-plasma-cannon", "name": "Exchange Dreadnought Close Combat Weapon & Inferno Combi-Bolter for Plasma Cannon", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-linked-autocannon", "name": "Exchange Dreadnought Close Combat Weapon & Inferno Combi-Bolter for Linked Autocannon", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-inferno-lhb", "name": "Exchange Dreadnought Close Combat Weapon & Inferno Combi-Bolter for Inferno Linked Heavy Bolter", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-heavy-warpflamer", "name": "Exchange Dreadnought Close Combat Weapon & Inferno Combi-Bolter for Heavy Warpflamer", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-cb-plasma-blaster", "name": "Exchange Combi-Bolter for Plasma Blaster", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-cb-heavy-flamer", "name": "Exchange Combi-Bolter for Heavy Flamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-cb-melta", "name": "Exchange Combi-Bolter for Meltagun", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-cb-grav", "name": "Exchange Combi-Bolter for Grav Gun", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-havoc", "name": "Take Havoc Launcher for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-ts-osirin-chainfist", "name": "Exchange Dreadnought Close Combat Weapon for Chainfist", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-ts-osirin-pwr-divine-shot", "name": "Psychic Power: Divine Shot (Arcana)", "cost": 25, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-osirin-pwr-hallucination", "name": "Psychic Power: Hallucination (Arcana)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-osirin-pwr-levitation", "name": "Psychic Power: Levitation (Arcana)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-osirin-pwr-temporal", "name": "Psychic Power: Temporal Manipulation (Arcana)", "cost": 5, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-osirin-pwr-telekinetic", "name": "Psychic Power: Telekinetic Throw (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-osirin-pwr-twist", "name": "Psychic Power: Twist of Fate (Arcana)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-osirin-pwr-tainted", "name": "Psychic Power: Tainted Battlefield (Arcana)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-osirin-tz-boon", "name": "Psychic Power: Boon of Change (Lore of Tzeentch)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-osirin-tz-siphon", "name": "Psychic Power: Siphon Magic (Lore of Tzeentch)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-osirin-tz-treason", "name": "Psychic Power: Treason of Tzeentch (Lore of Tzeentch)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-osirin-tz-baleful", "name": "Psychic Power: Baleful Devolution (Lore of Tzeentch)", "cost": 30, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-ts-osirin-tz-bolt", "name": "Psychic Power: Bolt of Change (Lore of Tzeentch)", "cost": 15, "type": "psychic_power", "maxCount": 1 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "id": "codex-csm-word-bearers",
+  "name": "Codex Supplement: Word Bearers",
+  "version": "5.0",
+  "faction": "Word Bearers",
+  "unitIdPrefix": "wb",
+  "baseCodexId": "codex-csm",
+  "description": "XVII Traitor Legion — Fanatical Dark Apostles, daemon-bonded hosts, and wielders of Ectomancy.",
+  "lore": "The first heretics and architects of the Long War, the Word Bearers wage endless crusade in the name of the Pantheon Undivided. Guided by rival Dark Council titans Erebus and Kor Phaeron, every warrior bears the Mark of the Dark Gods and marches to battle beneath icons of unholy zeal.",
+  "allegiances": [],
+  "replacePlaceholderFactionName": "Word Bearers",
+  "baseUnitIds": [
+    "unit-csm-daemon-prince",
+    "unit-csm-chaos-lord",
+    "unit-csm-chaos-champion",
+    "unit-csm-inductii-squad",
+    "unit-csm-legionnaire-squad",
+    "unit-csm-chosen",
+    "unit-csm-possessed",
+    "unit-csm-mutilators",
+    "unit-csm-castraferrum-dreadnought",
+    "unit-csm-contemptor-dreadnought",
+    "unit-csm-venom-crawler",
+    "unit-csm-rhino-apc",
+    "unit-csm-land-raider",
+    "unit-csm-dreadclaw-drop-pod",
+    "unit-csm-kharybdis-assault-claw",
+    "unit-csm-termite-assault-drill",
+    "unit-csm-heldrake",
+    "unit-csm-hell-blade",
+    "unit-csm-hell-talon",
+    "unit-csm-xiphon-interceptor",
+    "unit-csm-storm-eagle-gunship",
+    "unit-csm-chaos-bike-squad",
+    "unit-csm-raptors",
+    "unit-csm-warp-talons",
+    "unit-csm-chaos-spawn",
+    "unit-csm-proteus-land-speeder",
+    "unit-csm-javelin-attack-speeder",
+    "unit-csm-sabre-strike-tank",
+    "unit-csm-havocs",
+    "unit-csm-obliterators",
+    "unit-csm-rapier-battery",
+    "unit-csm-fiend-pack",
+    "unit-csm-defiler",
+    "unit-csm-predator-mbt",
+    "unit-csm-vindicator-siege-tank",
+    "unit-csm-arquitor-bombard",
+    "unit-csm-deredeo-dreadnought",
+    "unit-csm-fire-raptor-gunship",
+    "unit-csm-vindicator-laser-destroyer",
+    "unit-csm-sicaran-heavy-tank",
+    "unit-csm-kratos-super-heavy-tank",
+    "unit-csm-leviathan-dreadnought",
+    "unit-csm-spartan-assault-tank",
+    "unit-csm-cerberus",
+    "unit-csm-falchion",
+    "unit-csm-fellblade",
+    "unit-csm-mastodon",
+    "unit-csm-typhon-siege-tank",
+    "unit-csm-thunderhawk-gunship",
+    "unit-csm-hammerfall-bunker",
+    "unit-csm-noctolith-crown"
+  ],
+  "inheritBaseWeapons": true,
+  "inheritBaseWargear": true,
+  "inheritBaseArmours": true,
+  "inheritBaseRelics": false,
+  "inheritBaseWarlordTraits": false,
+  "inheritBaseRitesOfWarIds": ["ALL"],
+  "inheritBasePsychicPowers": true,
+  "inheritBaseMachineRites": true,
+  "inheritBasePrayers": true,
+  "armySpecialRules": [
+    {
+      "name": "Allegiance: Word Bearers",
+      "description": "All units with the Word Bearers keyword gain Warriors of Faith and First in Devotion.",
+      "detail": "Warriors of Faith: All Word Bearers units gain Zealot; roll 3D6 for Leadership Tests and take the two lowest results; Leadership (Ld) may not be reduced below 6. First in Devotion: Word Bearers units in your army must have a Mark of Chaos."
+    },
+    {
+      "name": "Warriors of Faith",
+      "description": "All Word Bearers units gain Zealot, roll 3D6 for Leadership Tests and take the two lowest, and cannot have their Ld reduced below 6."
+    },
+    {
+      "name": "First in Devotion",
+      "description": "Every Word Bearers unit in your army must have a Mark of Chaos."
+    }
+  ],
+  "globalUnitPatches": [
+    {
+      "addKeywords": ["Word Bearers"],
+      "addSpecialRules": ["Allegiance: Word Bearers", "Warriors of Faith", "First in Devotion", "Zealot"]
+    },
+    {
+      "when": {
+        "isNonVehicle": true
+      },
+      "addOptions": [
+        {
+          "id": "opt-wb-{unit}-hexagramatic-wards",
+          "name": "Take Hexagramatic Wards (Indomitable Spirit 5+) for 2pts per model.",
+          "cost": 2,
+          "type": "purchase_wargear",
+          "isPerModelCost": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "unitIds": ["unit-csm-chaos-lord", "unit-csm-chaos-champion"]
+      },
+      "addOptions": [
+        { "id": "opt-wb-{unit}-tainted-power-sword", "name": "Exchange Power Sword for Tainted Power Sword", "cost": 2, "type": "exchange_weapon" },
+        { "id": "opt-wb-{unit}-tainted-power-maul", "name": "Exchange Power Maul for Tainted Power Maul", "cost": 2, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "optionsNameIncludes": ["Plasma Pistol"]
+      },
+      "addOptions": [
+        { "id": "opt-wb-{unit}-warp-fire-pistol", "name": "Exchange Plasma Pistol for Warp Fire Pistol", "cost": 2, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "optionsNameIncludes": ["Plasma Gun"]
+      },
+      "addOptions": [
+        { "id": "opt-wb-{unit}-warp-fire-gun", "name": "Exchange Plasma Gun for Warp Fire Gun", "cost": 2, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "optionsNameIncludes": ["Plasma Blaster", "Plasma Blast"]
+      },
+      "addOptions": [
+        { "id": "opt-wb-{unit}-warp-fire-blaster", "name": "Exchange Plasma Blaster for Warp Fire Blaster", "cost": 2, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "optionsNameIncludes": ["Plasma Cannon"]
+      },
+      "addOptions": [
+        { "id": "opt-wb-{unit}-warp-fire-cannon", "name": "Exchange Plasma Cannon for Warp Fire Cannon", "cost": 2, "type": "exchange_weapon" }
+      ]
+    },
+    {
+      "when": {
+        "specialRulesIncludes": ["Psyker"]
+      },
+      "addOptions": [
+        { "id": "opt-wb-{unit}-pwr-empyric-shield", "name": "Psychic Power: Empyric Shield (Ectomancy)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-{unit}-pwr-ghost-storm", "name": "Psychic Power: Ghost Storm (Ectomancy)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-{unit}-pwr-warpshock", "name": "Psychic Power: Warpshock (Ectomancy)", "cost": 5, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-{unit}-pwr-coruscating-blaze", "name": "Psychic Power: Coruscating Blaze (Ectomancy)", "cost": 5, "type": "psychic_power", "maxCount": 1 }
+      ]
+    }
+  ],
+  "unitOverrides": [
+    {
+      "baseUnitId": "unit-csm-chaos-champion",
+      "addOptions": [
+        { "id": "opt-wb-champ-vor-negreth", "name": "Vor Negreth (Narthecium FnP 5+, Preferred Enemy Space Marines) for 15pts.", "cost": 15, "type": "upgrade_character", "maxCount": 1 }
+      ]
+    },
+    {
+      "baseUnitId": "unit-csm-legionnaire-squad",
+      "addOptions": [
+        { "id": "opt-wb-leg-iconoclast-priest", "name": "Iconoclast Host: Purchase Priest (1) for Aspiring Champion for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-leg-pray-hatred", "name": "Prayer: Litany of Hatred (Iconoclast Host)", "cost": 10, "type": "prayer", "maxCount": 1 },
+        { "id": "opt-wb-leg-pray-restoration", "name": "Prayer: Plea of Restoration (Iconoclast Host)", "cost": 10, "type": "prayer", "maxCount": 1 },
+        { "id": "opt-wb-leg-pray-darkness", "name": "Prayer: Benediction of Darkness (Iconoclast Host)", "cost": 0, "type": "prayer", "maxCount": 1 },
+        { "id": "opt-wb-leg-pray-despair", "name": "Prayer: Litany of Despair (Iconoclast Host)", "cost": 5, "type": "prayer", "maxCount": 1 }
+      ]
+    },
+    {
+      "baseUnitId": "unit-csm-hammerfall-bunker",
+      "pointsOverride": 145
+    }
+  ],
+  "addedWargear": [
+    {
+      "name": "Vor Negreth",
+      "description": "Chaos Champion upgrade granting a Narthecium (Feel No Pain 5+ to bearer and attached unit) and Preferred Enemy (Space Marines).",
+      "category": "Specialist Upgrades"
+    },
+    {
+      "name": "Hexagramatic Wards",
+      "description": "Grants the Indomitable Spirit (5+) special rule.",
+      "category": "Wards & Talismans"
+    },
+    {
+      "name": "The Terminus Consolaris",
+      "description": "Custom Cataphractii Terminator Armour conferring 2+ Armour save, 4+ Invulnerable save, Relentless, Bulky (2), Feel No Pain (5+), Slow & Purposeful, and -1\" M (included in Kor Phaeron's profile).",
+      "category": "Unique Armour"
+    },
+    {
+      "name": "Daemon Enhanced Atomantic Shielding",
+      "description": "Confers a 4+ Invulnerable save. On death, suffers an Explodes result before removal.",
+      "category": "Dreadnought Shielding"
+    }
+  ],
+  "addedWeapons": {
+    "Melee": [
+      { "name": "Tainted Power Sword", "type": "Melee", "range": "Melee", "strength": "User", "ap": 3, "rules": ["Murderous Strike (6+)"] },
+      { "name": "Tainted Power Maul", "type": "Melee", "range": "Melee", "strength": "+2", "ap": 3, "rules": ["Concussive", "Murderous Strike (6+)"] },
+      { "name": "Axe-Rake", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 5, "rules": ["Shred", "Rending (6+)"] },
+      { "name": "Athame Dagger", "type": "Melee", "range": "Melee", "strength": "User", "ap": 1, "rules": ["Bane"] }
+    ],
+    "Ranged": [
+      { "name": "Warp Fire Pistol", "type": "Pistol 1", "range": "12\"", "strength": 6, "ap": 3, "rules": ["Pinning"] },
+      { "name": "Warp Fire Gun", "type": "Rapid Fire 1", "range": "24\"", "strength": 6, "ap": 3, "rules": ["Pinning"] },
+      { "name": "Warp Fire Blaster", "type": "Assault 2", "range": "24\"", "strength": 6, "ap": 3, "rules": ["Pinning"] },
+      { "name": "Warp Fire Cannon", "type": "Heavy 1", "range": "36\"", "strength": 6, "ap": 3, "rules": ["Blast (Small)", "Pinning"] },
+      { "name": "Digi Flamer", "type": "Pistol 1", "range": "6\"", "strength": 3, "ap": 6, "rules": ["Spray"] },
+      { "name": "Warpshock", "type": "Assault 6", "range": "18\"", "strength": 5, "ap": 4, "rules": ["Psychic Weapon"] },
+      { "name": "Coruscating Blaze", "type": "Assault D6", "range": "18\"", "strength": 5, "ap": 4, "rules": ["Psychic Weapon", "Deflagrate"] }
+    ]
+  },
+  "addedPsychicPowers": [
+    {
+      "name": "Empyric Shield",
+      "discipline": "Ectomancy",
+      "cost": 20,
+      "description": "When cast, the Psyker gains a 3+ Invulnerable save until the start of your next Shooting Phase."
+    },
+    {
+      "name": "Ghost Storm",
+      "discipline": "Ectomancy",
+      "cost": 15,
+      "description": "When cast, the Psyker and any attached unit immediately move 12\" treated as having Fly, but cannot charge in the Charge Phase."
+    },
+    {
+      "name": "Warpshock",
+      "discipline": "Ectomancy",
+      "cost": 5,
+      "description": "Psychic Weapon: Equips the Psyker with Warpshock (Assault 6, 18\", S5 AP4)."
+    },
+    {
+      "name": "Coruscating Blaze",
+      "discipline": "Ectomancy",
+      "cost": 5,
+      "description": "Psychic Weapon: Equips the Psyker with Coruscating Blaze (Assault D6, 18\", S5 AP4, Deflagrate)."
+    }
+  ],
+  "relics": [
+    {
+      "name": "The Malefic Tome",
+      "cost": 10,
+      "description": "Character without Unique keyword. Grants Psyker (1) knowing Ectomancy powers only; allows including 1 unit from Codex: Chaos Daemons in your Primary Detachment."
+    },
+    {
+      "name": "The Cursed Crozius",
+      "cost": 10,
+      "description": "Character without Unique keyword. Exchange Power Maul for The Cursed Crozius (Melee, +2 S, AP2, Master-Crafted, Concussive, Crushing (6+), Bane (Imperium)).",
+      "weapon": { "name": "The Cursed Crozius", "type": "Melee", "range": "Melee", "strength": "+2", "ap": 2, "rules": ["Master-Crafted", "Concussive", "Crushing (6+)", "Bane (Imperium)"] }
+    },
+    {
+      "name": "Baleful Icon",
+      "cost": 20,
+      "description": "Character without Unique keyword. Enemy units engaged in combat with the bearer suffer -1 to their Strength (S) and Attacks (A) characteristics."
+    },
+    {
+      "name": "Crown of the Blasphemer",
+      "cost": 20,
+      "description": "Character without Unique keyword. Grants 4+ Invulnerable save, Adamantium Will, and Fear (1) (or increases existing Fear (x) by +1)."
+    },
+    {
+      "name": "The Skull of Monarchia",
+      "cost": 15,
+      "description": "Character without Unique keyword. While included, all Word Bearers units in your army gain Hatred (Imperium) and re-roll all Wound rolls against Ultramarines."
+    },
+    {
+      "name": "The Scripts of Erebus",
+      "cost": 10,
+      "description": "Character without Unique keyword. Once per game, when an enemy within 18\" attempts a Psychic Power, it automatically fails and suffers Perils of the Warp."
+    },
+    {
+      "name": "Book of the Reviler",
+      "cost": 5,
+      "description": "Character without Unique keyword. At the start of the game, bearer immediately generates a Chaos Boon."
+    }
+  ],
+  "warlordTraits": [
+    {
+      "id": "wt-wb-voice-of-lorgar",
+      "category": "Word Bearers",
+      "name": "The Voice of Lorgar",
+      "lore": "This warlord speaks with the authority of his Primarch; when he commands, others follow without question.",
+      "effect": "Friendly units within 18\" count as scoring +1 additional Wound for Combat Resolution and may re-roll Pinning and Panic tests."
+    },
+    {
+      "id": "wt-wb-latent-powers",
+      "category": "Word Bearers",
+      "name": "Latent Powers",
+      "lore": "Just like Lorgar of old, this Warlord has begun to develop formidable psychic powers.",
+      "effect": "Warlord gains Psyker (1) or increases existing Psyker (x) value by 1."
+    },
+    {
+      "id": "wt-wb-unbreakable-devotion",
+      "category": "Word Bearers",
+      "name": "Unbreakable Devotion",
+      "lore": "This Warlord's dedication to the dark powers grants him indomitable resolve.",
+      "effect": "Warlord gains Indomitable Spirit (3+) and automatically passes all Pinning and Panic tests."
+    },
+    {
+      "id": "wt-wb-arch-heretic",
+      "category": "Preset",
+      "name": "Arch Heretic",
+      "lore": "Architect of the Horus Heresy and High Apostle of the Dark Council.",
+      "effect": "Erebus may re-roll Psychic Tests for Daemonology and include Codex: Renegades & Heretics units in the Primary Detachment.",
+      "isPresetOnly": true
+    }
+  ],
+  "ritesOfWar": [
+    {
+      "id": "row-wb-iconoclast-host",
+      "name": "Iconoclast Host",
+      "lore": "Zealous Ashen Circle iconoclasts and Dark Apostles smashing false shrines alongside Siege-wreathed armour.",
+      "restrictions": [
+        "Your army must include at least 2 Ashen Circle units.",
+        "Your army must include at least 1 Chaos Champion upgraded to Dark Apostle.",
+        "Your army must include 1 unit with the Daemon special rule."
+      ],
+      "benefits": [
+        "You may field Ashen Circle units as Troops choices.",
+        "Word Bearers Vehicle units in your army gain the Siege Attacker special rule.",
+        "Legionnaire Squads may purchase Priest (1) for 10pts (active while Aspiring Champion is alive)."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-wb-high-apostle-erebus",
+      "name": "High Apostle Erebus",
+      "role": "HQ",
+      "points": 130,
+      "modelsCount": 1,
+      "unitType": "Infantry",
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Arch Heretic",
+      "stats": {
+        "High Apostle Erebus": { "M": "6\"", "WS": 6, "BS": 4, "S": 4, "T": 4, "W": 4, "I": 4, "A": 4, "Ld": 10, "Sv": "3+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Power Armour", "Warp Flame Pistol", "Power Maul", "Athame Dagger", "Chaos Sigil", "Frag Grenades", "Krak Grenades"],
+      "specialRules": ["Allegiance: Word Bearers", "Let the Galaxy Burn", "Warriors of Faith", "First in Devotion", "Zealot", "Lord of Damnation", "Priest (2)", "Psyker (1)", "Indomitable Spirit (4+)", "Deny the Witch", "Hatred", "Stubborn", "True Undivided", "Rivals in Faith", "Character", "Limit: 1 per Army", "Preset Warlord Trait: Arch Heretic"],
+      "keywords": ["Chaos", "Chaos Space Marines", "Word Bearers", "Chaos Lord", "High Apostle Erebus", "Psyker", "Priest", "Unique", "M41"],
+      "options": [
+        { "id": "opt-wb-erebus-pwr-empyric", "name": "Psychic Power: Empyric Shield (Ectomancy)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-ghost-storm", "name": "Psychic Power: Ghost Storm (Ectomancy)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-warpshock", "name": "Psychic Power: Warpshock (Ectomancy)", "cost": 5, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-coruscating", "name": "Psychic Power: Coruscating Blaze (Ectomancy)", "cost": 5, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-blades", "name": "Psychic Power: Blades of Putrefaction (Lore of Nurgle)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-nurgles-rot", "name": "Psychic Power: Nurgles Rot (Lore of Nurgle)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-fleshy", "name": "Psychic Power: Fleshy Abundance (Lore of Nurgle)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-curse", "name": "Psychic Power: Curse of the Leper (Lore of Nurgle)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-plague-wind", "name": "Psychic Power: Plague Wind (Lore of Nurgle)", "cost": 5, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-hysterical", "name": "Psychic Power: Hysterical Frenzy (Lore of Slaanesh)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-delightful", "name": "Psychic Power: Delightful Agonies (Lore of Slaanesh)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-symphony", "name": "Psychic Power: Symphony of Pain (Lore of Slaanesh)", "cost": 20, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-sonic", "name": "Psychic Power: Sonic Shockwave (Lore of Slaanesh)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-sensory", "name": "Psychic Power: Sensory Overload (Lore of Slaanesh)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-boon", "name": "Psychic Power: Boon of Change (Lore of Tzeentch)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-siphon", "name": "Psychic Power: Siphon Magic (Lore of Tzeentch)", "cost": 0, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-treason", "name": "Psychic Power: Treason of Tzeentch (Lore of Tzeentch)", "cost": 10, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-baleful", "name": "Psychic Power: Baleful Devolution (Lore of Tzeentch)", "cost": 30, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pwr-bolt", "name": "Psychic Power: Bolt of Change (Lore of Tzeentch)", "cost": 15, "type": "psychic_power", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pray-hatred", "name": "Prayer: Litany of Hatred", "cost": 10, "type": "prayer", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pray-restoration", "name": "Prayer: Plea of Restoration", "cost": 10, "type": "prayer", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pray-darkness", "name": "Prayer: Benediction of Darkness", "cost": 0, "type": "prayer", "maxCount": 1 },
+        { "id": "opt-wb-erebus-pray-despair", "name": "Prayer: Litany of Despair", "cost": 5, "type": "prayer", "maxCount": 1 }
+      ]
+    },
+    {
+      "id": "unit-wb-black-cardinal-kor-phaeron",
+      "name": "Black Cardinal Kor Phaeron",
+      "role": "HQ",
+      "points": 120,
+      "modelsCount": 1,
+      "unitType": "Infantry",
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "The Voice of Lorgar",
+      "stats": {
+        "Black Cardinal Kor Phaeron": { "M": "5\"", "WS": 4, "BS": 4, "S": 3, "T": 3, "W": 4, "I": 4, "A": 4, "Ld": 10, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["The Terminus Consolaris", "2 Lightning Claws", "Digi Flamer", "Sigil of Corruption", "Mark of Chaos Undivided"],
+      "specialRules": ["Allegiance: Word Bearers", "Let the Galaxy Burn", "Warriors of Faith", "First in Devotion", "Zealot", "Lord of Damnation", "Relentless", "Slow & Purposeful", "Bulky (2)", "Feel No Pain (5+)", "Priest (3)", "Rivals in Faith", "Hatred", "Stubborn", "Adamantium Will", "Character", "Limit: 1 per Army", "Preset Warlord Trait: The Voice of Lorgar"],
+      "keywords": ["Chaos", "Chaos Space Marines", "Word Bearers", "Chaos Lord", "Black Cardinal Kor Phaeron", "Priest", "Unique", "M31"],
+      "options": [
+        { "id": "opt-wb-kor-pray-hatred", "name": "Prayer: Litany of Hatred", "cost": 10, "type": "prayer", "maxCount": 1 },
+        { "id": "opt-wb-kor-pray-restoration", "name": "Prayer: Plea of Restoration", "cost": 10, "type": "prayer", "maxCount": 1 },
+        { "id": "opt-wb-kor-pray-darkness", "name": "Prayer: Benediction of Darkness", "cost": 0, "type": "prayer", "maxCount": 1 },
+        { "id": "opt-wb-kor-pray-despair", "name": "Prayer: Litany of Despair", "cost": 5, "type": "prayer", "maxCount": 1 }
+      ]
+    },
+    {
+      "id": "unit-wb-anointed",
+      "name": "Anointed",
+      "role": "Elite",
+      "points": 260,
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 41,
+      "unitType": "Infantry",
+      "limitPerDetachment": 1,
+      "stats": {
+        "Anointed": { "M": "7\"", "WS": 5, "BS": 4, "S": 5, "T": 4, "W": 2, "I": 2, "A": 4, "Ld": 9, "Sv": "2+", "Inv": "5+" }
+      },
+      "defaultWargear": ["Combi Bolter", "Tainted Power Maul", "Hexagramatic Wards", "Indomitus Terminator Armour"],
+      "specialRules": ["Allegiance: Word Bearers", "Let the Galaxy Burn", "Warriors of Faith", "First in Devotion", "Zealot", "Chosen of Chaos", "Daemon", "Relentless", "Deep Strike", "Bulky (2)", "Priest (1)", "Limit: 1 per Detachment"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Word Bearers", "Anointed", "Veterans", "Terminators", "M31"],
+      "options": [
+        { "id": "opt-wb-anointed-add", "name": "Include up to 5 additional Anointed in Indomitus Armour for 41pts each.", "cost": 41, "type": "add_model", "maxCount": 5 },
+        { "id": "opt-wb-anointed-heavy-flamer", "name": "1 in 5: Exchange Combi Bolter for Heavy Flamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-wb-anointed-reaper", "name": "1 in 5: Exchange Combi Bolter for Reaper Autocannon", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-wb-anointed-warp-blaster", "name": "1 in 5: Exchange Combi Bolter for Warp Flame Blaster", "cost": 13, "type": "exchange_weapon" },
+        { "id": "opt-wb-anointed-warp-cannon", "name": "1 in 5: Exchange Combi Bolter for Warp Flame Cannon", "cost": 23, "type": "exchange_weapon" },
+        { "id": "opt-wb-anointed-tainted-sword", "name": "Exchange Tainted Power Maul for Tainted Power Sword", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-wb-anointed-power-axe", "name": "Exchange Tainted Power Maul for Power Axe", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-wb-anointed-lclaw", "name": "Exchange Tainted Power Maul for Lightning Claw", "cost": 0, "type": "exchange_weapon" },
+        { "id": "opt-wb-anointed-pfist", "name": "Exchange Tainted Power Maul for Power Fist", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-wb-anointed-thammer", "name": "Exchange Tainted Power Maul for Thunder Hammer", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-wb-anointed-cfist", "name": "Exchange Tainted Power Maul for Chainfist", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-wb-anointed-2lclaws", "name": "Exchange Tainted Power Maul and Combi Bolter for 2 Lightning Claws", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-wb-anointed-mark-khorne", "name": "Mark of Khorne for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-anointed-mark-tzeentch", "name": "Mark of Tzeentch for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-anointed-mark-nurgle", "name": "Mark of Nurgle for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-anointed-mark-slaanesh", "name": "Mark of Slaanesh for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-anointed-mark-undivided", "name": "Mark of Chaos Undivided for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-anointed-pray-hatred", "name": "Prayer: Litany of Hatred", "cost": 10, "type": "prayer", "maxCount": 1 },
+        { "id": "opt-wb-anointed-pray-restoration", "name": "Prayer: Plea of Restoration", "cost": 10, "type": "prayer", "maxCount": 1 },
+        { "id": "opt-wb-anointed-pray-darkness", "name": "Prayer: Benediction of Darkness", "cost": 0, "type": "prayer", "maxCount": 1 },
+        { "id": "opt-wb-anointed-pray-despair", "name": "Prayer: Litany of Despair", "cost": 5, "type": "prayer", "maxCount": 1 }
+      ]
+    },
+    {
+      "id": "unit-wb-possessed-contemptor-dreadnought",
+      "name": "Possessed Contemptor Dreadnought",
+      "role": "Elite",
+      "points": 140,
+      "modelsCount": 1,
+      "unitType": "Walker",
+      "limitPerDetachment": 1,
+      "stats": {
+        "Possessed Contemptor Dreadnought": { "M": "9\"", "WS": 5, "BS": 5, "S": 7, "T": 7, "W": 4, "I": 3, "A": 4, "Ld": 8, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["1 Dreadnought Close Combat Weapon & Warp Flame Blaster", "Warp Fire Cannon", "Daemon Enhanced Atomantic Shielding", "Dreadnought Plate"],
+      "specialRules": ["Allegiance: Word Bearers", "Let the Galaxy Burn", "Warriors of Faith", "First in Devotion", "Zealot", "Relentless", "Firing Protocols (All)", "Hammer of Wrath (1)", "Feel No Pain (6+)", "Daemon", "Limit: 1 per Detachment"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Veteran", "Word Bearers", "Dreadnought", "Contemptor", "Daemon", "Possessed Dreadnought", "M31"],
+      "options": [
+        { "id": "opt-wb-pcontemptor-chainfist", "name": "Exchange Dreadnought Close Combat Weapon for Chainfist", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-wb-pcontemptor-mark-khorne", "name": "Mark of Khorne for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-pcontemptor-mark-tzeentch", "name": "Mark of Tzeentch for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-pcontemptor-mark-nurgle", "name": "Mark of Nurgle for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-pcontemptor-mark-slaanesh", "name": "Mark of Slaanesh for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-pcontemptor-mark-undivided", "name": "Mark of Chaos Undivided for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 }
+      ]
+    },
+    {
+      "id": "unit-wb-ashen-circle",
+      "name": "Ashen Circle",
+      "role": "Fast Attack",
+      "points": 185,
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "perModelCost": 37,
+      "unitType": "Infantry",
+      "stats": {
+        "Ashen Circle": { "M": "12\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 2, "A": 4, "Ld": 8, "Sv": "3+" },
+        "Aspiring Champion": { "M": "12\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 3, "A": 4, "Ld": 9, "Sv": "3+" }
+      },
+      "modelLayouts": [
+        { "name": "Aspiring Champion", "count": 1, "isLeader": true, "statsKey": "Aspiring Champion", "wargear": ["Power Armour", "Jump Pack", "Hexagramatic Wards", "Hand Flamer", "Chaos Runes", "Axe-Rake"] },
+        { "name": "Ashen Circle", "count": 4, "canAddMore": true, "statsKey": "Ashen Circle", "wargear": ["Power Armour", "Jump Pack", "Hexagramatic Wards", "Hand Flamer", "Chaos Runes", "Axe-Rake"] }
+      ],
+      "defaultWargear": ["Power Armour", "Jump Pack", "Hexagramatic Wards", "Hand Flamer", "Chaos Runes", "Axe-Rake"],
+      "specialRules": ["Allegiance: Word Bearers", "Let the Galaxy Burn", "Warriors of Faith", "First in Devotion", "Zealot", "Hammer of Wrath (1)", "Fly", "Deep Strike", "Bulky (2)"],
+      "keywords": ["Chaos", "Chaos Space Marine", "Word Bearers", "Ashen Circle", "Veterans", "M31"],
+      "options": [
+        { "id": "opt-wb-ashen-add", "name": "Include up to 5 additional Ashen Circle models for 37pts each.", "cost": 37, "type": "add_model", "maxCount": 5 },
+        { "id": "opt-wb-ashen-mark-khorne", "name": "Mark of Khorne for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-ashen-mark-tzeentch", "name": "Mark of Tzeentch for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-ashen-mark-nurgle", "name": "Mark of Nurgle for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-ashen-mark-slaanesh", "name": "Mark of Slaanesh for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-wb-ashen-mark-undivided", "name": "Mark of Chaos Undivided for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 }
+      ]
+    }
+  ]
+}

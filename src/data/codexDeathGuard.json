@@ -1,0 +1,663 @@
+{
+  "id": "codex-csm-death-guard",
+  "name": "Codex Supplement: Death Guard",
+  "version": "5.0",
+  "faction": "Death Guard",
+  "unitIdPrefix": "dg",
+  "baseCodexId": "codex-csm",
+  "description": "XIV Traitor Legion — Unyielding plague-ridden Space Marines sworn to Nurgle.",
+  "lore": "Once the Dusk Raiders and later the XIV Legion of Mortarion, the Death Guard are bloated, implacable engines of pestilence who march unstopping through any fire, spreading the Destroyer Plague and Nurgle's blessings across realspace.",
+  "allegiances": [],
+  "replacePlaceholderFactionName": "Death Guard",
+  "baseUnitIds": [
+    "unit-csm-daemon-prince",
+    "unit-csm-chaos-lord",
+    "unit-csm-chaos-champion",
+    "unit-csm-inductii-squad",
+    "unit-csm-possessed",
+    "unit-csm-mutilators",
+    "unit-csm-castraferrum-dreadnought",
+    "unit-csm-contemptor-dreadnought",
+    "unit-csm-rhino-apc",
+    "unit-csm-land-raider",
+    "unit-csm-dreadclaw-drop-pod",
+    "unit-csm-kharybdis-assault-claw",
+    "unit-csm-termite-assault-drill",
+    "unit-csm-heldrake",
+    "unit-csm-hell-blade",
+    "unit-csm-hell-talon",
+    "unit-csm-xiphon-interceptor",
+    "unit-csm-storm-eagle-gunship",
+    "unit-csm-chaos-bike-squad",
+    "unit-csm-chaos-spawn",
+    "unit-csm-proteus-land-speeder",
+    "unit-csm-javelin-attack-speeder",
+    "unit-csm-sabre-strike-tank",
+    "unit-csm-havocs",
+    "unit-csm-obliterators",
+    "unit-csm-rapier-battery",
+    "unit-csm-fiend-pack",
+    "unit-csm-defiler",
+    "unit-csm-predator-mbt",
+    "unit-csm-vindicator-siege-tank",
+    "unit-csm-arquitor-bombard",
+    "unit-csm-deredeo-dreadnought",
+    "unit-csm-fire-raptor-gunship",
+    "unit-csm-vindicator-laser-destroyer",
+    "unit-csm-sicaran-heavy-tank",
+    "unit-csm-kratos-super-heavy-tank",
+    "unit-csm-leviathan-dreadnought",
+    "unit-csm-spartan-assault-tank",
+    "unit-csm-cerberus",
+    "unit-csm-falchion",
+    "unit-csm-fellblade",
+    "unit-csm-mastodon",
+    "unit-csm-typhon-siege-tank",
+    "unit-csm-thunderhawk-gunship",
+    "unit-csm-hammerfall-bunker",
+    "unit-csm-noctolith-crown"
+  ],
+  "inheritBaseWeapons": true,
+  "inheritBaseWargear": true,
+  "inheritBaseArmours": true,
+  "inheritBaseRelics": false,
+  "inheritBaseWarlordTraits": false,
+  "inheritBaseRitesOfWarIds": ["row-heavy-mechanized-assault"],
+  "inheritBasePsychicPowers": ["Lore of Nurgle"],
+  "inheritBaseMachineRites": true,
+  "inheritBasePrayers": true,
+  "removeGlobalMarkOptions": ["all"],
+  "armySpecialRules": [
+    {
+      "name": "Allegiance: Death Guard",
+      "description": "All units with the Death Guard keyword gain Inexorable and Plague Fathers Chosen.",
+      "detail": "Inexorable: Poison (x) weapons suffer -1 to (x) when rolling to wound Death Guard units, and all Death Guard units gain Move Through Cover. Plague Fathers Chosen: Death Guard units gain Slow & Purposeful and Mark of Nurgle (for free), may only ally with Chaos Daemons with the Nurgle keyword, cannot take Sorcerer Lord / Master of Possessions / Lord Discordant on Chaos Lords, and cannot take Dark Apostle / Master of Executions on Chaos Champions."
+    },
+    {
+      "name": "Inexorable",
+      "description": "All weapons with Poison (x) have -1 to (x) for determining to wound rolls against Death Guard units. Death Guard units gain the Move Through Cover special rule."
+    },
+    {
+      "name": "Plague Fathers Chosen",
+      "description": "Death Guard units gain Slow & Purposeful and must have Mark of Nurgle / Nurgle keyword. Chaos Lords cannot purchase Sorcerer Lord, Master of Possessions, or Lord Discordant; Chaos Champions cannot purchase Dark Apostle or Master of Executions."
+    }
+  ],
+  "globalUnitPatches": [
+    {
+      "addKeywords": ["Death Guard", "Nurgle"],
+      "addSpecialRules": ["Allegiance: Death Guard", "Inexorable", "Plague Fathers Chosen", "Mark of Nurgle", "Move Through Cover", "Slow & Purposeful"],
+      "removeOptionPatterns": [
+        "Daemon Weapon of (?:Undivided|Khorne|Tzeentch|Slaanesh)"
+      ]
+    },
+    {
+      "when": {
+        "isNonVehicle": true,
+        "excludeUnitIds": ["unit-csm-castraferrum-dreadnought", "unit-csm-contemptor-dreadnought", "unit-csm-deredeo-dreadnought", "unit-csm-leviathan-dreadnought", "unit-csm-venom-crawler"],
+        "defaultWargearIncludes": ["Close Combat Weapon"]
+      },
+      "addOptions": [
+        {
+          "id": "opt-dg-{unit}-plague-knife",
+          "name": "Exchange Close Combat Weapon for Plague Knife",
+          "cost": 0,
+          "type": "exchange_weapon"
+        }
+      ]
+    },
+    {
+      "when": {
+        "defaultWargearIncludes": ["Frag Grenades"]
+      },
+      "addOptions": [
+        {
+          "id": "opt-dg-{unit}-blight-grenades",
+          "name": "Exchange Frag Grenades for Blight Grenades",
+          "cost": 0,
+          "type": "exchange_weapon"
+        }
+      ]
+    },
+    {
+      "when": {
+        "unitIds": ["unit-csm-chaos-lord", "unit-csm-chaos-champion"]
+      },
+      "addOptions": [
+        {
+          "id": "opt-dg-{unit}-manreaper",
+          "name": "Exchange Power Lance for Manreaper",
+          "cost": 3,
+          "type": "exchange_weapon"
+        }
+      ]
+    }
+  ],
+  "unitOverrides": [
+    {
+      "baseUnitId": "unit-csm-daemon-prince",
+      "removeOptionIds": ["opt-csm-dp-psyker2"]
+    },
+    {
+      "baseUnitId": "unit-csm-chaos-lord",
+      "removeOptionIds": [
+        "opt-csm-chaos-lord-1",
+        "opt-csm-chaos-lord-2",
+        "opt-csm-chaos-lord-3",
+        "opt-csm-chaos-lord-psyker2",
+        "opt-csm-chaos-lord-force-sword",
+        "opt-csm-chaos-lord-force-axe",
+        "opt-csm-chaos-lord-force-stave",
+        "opt-csm-chaos-lord-disc-autocannon"
+      ],
+      "removeOptionPatterns": ["^Psychic Power:", "^Prayer:", "^Machine Rite:"],
+      "addOptions": [
+        {
+          "id": "opt-dg-lord-contagion",
+          "name": "Lord of Contagion (Cataphractii Armour, Manreaper, Deflagrate on Melee) for 25pts.",
+          "cost": 25,
+          "type": "upgrade_character"
+        },
+        {
+          "id": "opt-dg-lord-contagion-blight-gren",
+          "name": "Lord of Contagion: Take Blight Grenades for 0pts.",
+          "cost": 0,
+          "type": "purchase_wargear"
+        },
+        {
+          "id": "opt-dg-lord-contagion-plaguereaper",
+          "name": "Lord of Contagion: Exchange Manreaper for Plaguereaper",
+          "cost": 10,
+          "type": "exchange_weapon"
+        },
+        {
+          "id": "opt-dg-lord-poxes",
+          "name": "Lord of Poxes (Great Plague Blade, Plasma Pistol, Miasmic Turbine) for 20pts.",
+          "cost": 20,
+          "type": "upgrade_character"
+        },
+        {
+          "id": "opt-dg-lord-virulence",
+          "name": "Lord of Virulence (Indomitus Armour, Power Fist, Plague Spewer) for 25pts.",
+          "cost": 25,
+          "type": "upgrade_character"
+        }
+      ]
+    },
+    {
+      "baseUnitId": "unit-csm-chaos-champion",
+      "removeOptionIds": [
+        "opt-csm-chaos-champion-2",
+        "opt-csm-chaos-champion-4"
+      ],
+      "addOptions": [
+        {
+          "id": "opt-dg-champ-noxious-blightbringer",
+          "name": "Noxious Blightbringer (Plasma Pistol, Deny the Witch, Fear (1)) for 30pts.",
+          "cost": 30,
+          "type": "upgrade_character"
+        },
+        {
+          "id": "opt-dg-champ-plague-surgeon",
+          "name": "Plague Surgeon (Power Sword, Re-roll Feel No Pain 1s) for 10pts.",
+          "cost": 10,
+          "type": "upgrade_character"
+        },
+        {
+          "id": "opt-dg-champ-foul-blightspawn",
+          "name": "Foul Blightspawn (Plague Spewer, Unholy Deaths Head Grenade) for 15pts.",
+          "cost": 15,
+          "type": "upgrade_character"
+        },
+        {
+          "id": "opt-dg-champ-biologus-putrifier",
+          "name": "Biologus Putrifier (Injector Pistol, Blight Grenades) for 15pts.",
+          "cost": 15,
+          "type": "upgrade_character"
+        },
+        {
+          "id": "opt-dg-champ-tallyman",
+          "name": "Tallyman (Plasma Pistol, Hatred, Stubborn, Zealot, Priest (1)) for 55pts.",
+          "cost": 55,
+          "type": "upgrade_character"
+        }
+      ]
+    }
+  ],
+  "addedWargear": [
+    {
+      "name": "The Barbaran Plate",
+      "description": "Confers a 2+ Armour save and 4+ Invulnerable save. Re-rolls all saves (Armour & Invulnerable) against weapons with the Poison or Spray special rules.",
+      "category": "Unique Armour"
+    },
+    {
+      "name": "Rotor Jets",
+      "description": "Increases Movement (M) characteristic to 12\" and grants Hammer of Wrath (1), Fly, and Deep Strike.",
+      "category": "Daemon Engine"
+    }
+  ],
+  "addedArmours": [
+    {
+      "name": "The Suppurating Plate",
+      "description": "Relic Warp Armour: Confers a 2+ Armour Save. All attacks in the combat phase made with Melee weapons against a model or unit containing this wargear count as having Gets Hot!.",
+      "save": "2+"
+    }
+  ],
+  "addedWeapons": {
+    "General Melee": [
+      { "name": "Plague Knife", "type": "Melee", "range": "Melee", "strength": "User", "ap": "-", "rules": ["Poison (4+)"] },
+      { "name": "Manreaper", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 3, "rules": ["Reach", "Two-Handed", "Sweeping (1)"] },
+      { "name": "Plaguereaper", "type": "Melee", "range": "Melee", "strength": "+3", "ap": 2, "rules": ["Unwieldy", "Two-Handed"] },
+      { "name": "Great Plague Blade", "type": "Melee", "range": "Melee", "strength": "+2", "ap": 2, "rules": ["Two-Handed", "Poison (4+)"] },
+      { "name": "Flail of Corruption", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 3, "rules": ["Two-Handed", "Sweeping (2)"] },
+      { "name": "Great Plague Cleaver", "type": "Melee", "range": "Melee", "strength": "X2", "ap": 2, "rules": ["Unwieldy", "Sunder", "Two-Handed"] },
+      { "name": "Fleshmower", "type": "Melee", "range": "Melee", "strength": "User", "ap": 3, "rules": ["Sweeping (3)"] }
+    ],
+    "Flamer Weapons": [
+      { "name": "Plague Belcher", "type": "Assault 1", "range": "12\"", "strength": 4, "ap": "-", "rules": ["Spray", "Poison (4+)"] },
+      { "name": "Plague Spewer", "type": "Assault 1", "range": "12\"", "strength": 5, "ap": "-", "rules": ["Spray", "Poison (4+)"] },
+      { "name": "Plague Spurt Gauntlets", "type": "Assault 1", "range": "9\"", "strength": 3, "ap": "-", "rules": ["Poison (4+)", "Spray"] },
+      { "name": "Bile Spurt", "type": "Assault 1", "range": "18\"", "strength": "User", "ap": "-", "rules": ["Blast (Small)", "Poison (4+)"] }
+    ],
+    "Artillery & Power Weapons": [
+      { "name": "Plague Burst Mortar", "type": "Heavy 1", "range": "12-72\"", "strength": 7, "ap": 3, "rules": ["Blast (Large)", "Poison (4+)", "Indirect Fire"] },
+      { "name": "Blight Launcher", "type": "Assault 1", "range": "24\"", "strength": 6, "ap": 3, "rules": ["Poison (4+)"] },
+      { "name": "Heavy Blight Launcher", "type": "Assault 3", "range": "24\"", "strength": 6, "ap": 3, "rules": ["Linked", "Poison (4+)"] }
+    ],
+    "Grenade, Kinetic & Exotic Weapons": [
+      { "name": "Injector Pistol", "type": "Melee", "range": "Melee", "strength": "User", "ap": "-", "rules": ["Rending (4+)", "Bane"] },
+      { "name": "Blight Grenades", "type": "Grenade 1", "range": "12\"", "strength": 3, "ap": "-", "rules": ["Blast (Small)", "Poison (4+)"] },
+      { "name": "Unholy Deaths Head Grenade", "type": "Grenade 1", "range": "12\"", "strength": 5, "ap": 5, "rules": ["Blast (Large)", "Poison (2+)"] }
+    ],
+    "Unique & Vehicle Weapons": [
+      { "name": "The Destroyer Hive", "type": "Pistol 1", "range": "12\"", "strength": 1, "ap": "-", "rules": ["Poison (4+)", "Ignores Cover"] },
+      { "name": "Phosphex Bombs", "type": "Grenade 1", "range": "12\"", "strength": 6, "ap": 2, "rules": ["Poison (3+)", "Blast", "Ammo (2)"] },
+      { "name": "The Lantern", "type": "Pistol 3", "range": "18\"", "strength": 6, "ap": 3, "rules": ["Master-Crafted", "Deflagrate"] },
+      { "name": "Silence", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 2, "rules": ["Master-Crafted", "Two-Handed", "Sweeping (3)"] }
+    ]
+  },
+  "relics": [
+    {
+      "name": "The Suppurating Plate",
+      "cost": 10,
+      "description": "Exchange Warp Armour for a 2+ Armour Save. All Melee attacks against this model or its unit count as having Gets Hot!."
+    },
+    {
+      "name": "Plague Skull of Glothila",
+      "cost": 10,
+      "description": "Exchange Blight Grenades for Plague Skull of Glothila.",
+      "weapon": { "name": "Plague Skull of Glothila", "type": "Grenade 1", "range": "18\"", "strength": 5, "ap": 3, "rules": ["Master-Crafted", "Shred", "Poison (2+)", "Blast (Large)", "Ammo (1)"] }
+    },
+    {
+      "name": "Puscleaver",
+      "cost": 5,
+      "description": "Exchange Plague Knife or Close Combat Weapon for Puscleaver.",
+      "weapon": { "name": "Puscleaver", "type": "Melee", "range": "Melee", "strength": "User", "ap": 3, "rules": ["Master-Crafted", "Poison (2+)"] }
+    },
+    {
+      "name": "Poxwalker Hive",
+      "cost": 30,
+      "description": "At the start of each of your Movement Phases, you may summon a unit of Poxwalkers from Codex Renegades & Heretics wholly within 12\" of a model with this wargear."
+    },
+    {
+      "name": "Dolorous Knell",
+      "cost": 10,
+      "description": "All enemy units within 12\" suffer -1 Leadership and must perform all Pinning and Panic tests with 3D6."
+    },
+    {
+      "name": "Plaguebringer",
+      "cost": 10,
+      "description": "Exchange Power Sword for Plaguebringer.",
+      "weapon": { "name": "Plaguebringer", "type": "Melee", "range": "Melee", "strength": "User", "ap": 2, "rules": ["Master-Crafted", "Poison (2+)", "Murderous Strike (6+)"] }
+    },
+    {
+      "name": "Fugaris' Helm",
+      "cost": 5,
+      "description": "All friendly Nurgle units within 12\" gain +1 to their Leadership characteristic."
+    },
+    {
+      "name": "Reaper of Glorious Entropy",
+      "cost": 15,
+      "description": "Exchange Plaguereaper or Manreaper for Reaper of Glorious Entropy.",
+      "weapon": { "name": "Reaper of Glorious Entropy", "type": "Melee", "range": "Melee", "strength": "X2", "ap": 2, "rules": ["Master-Crafted", "Reach", "Two-Handed", "Sweeping (2)"] }
+    },
+    {
+      "name": "The Ague Stone",
+      "cost": 5,
+      "description": "Enemy units within 3\" of a model equipped with this relic have -1 to their Strength (S) characteristic."
+    },
+    {
+      "name": "The Epydemicyst Blade",
+      "cost": 10,
+      "description": "Exchange Power Sword for The Epydemicyst Blade.",
+      "weapon": { "name": "The Epydemicyst Blade", "type": "Melee", "range": "Melee", "strength": "+1", "ap": 3, "rules": ["Master-Crafted", "Poison (4+)", "Arcing (4+)"] }
+    },
+    {
+      "name": "Wormspitter",
+      "cost": 5,
+      "description": "Exchange Bolt Pistol for Wormspitter.",
+      "weapon": { "name": "Wormspitter", "type": "Pistol", "range": "12\"", "strength": 5, "ap": 4, "rules": ["Master-Crafted", "Poison (4+)", "Shred"] }
+    }
+  ],
+  "warlordTraits": [
+    {
+      "id": "wt-dg-revoltingly-resilient",
+      "category": "Death Guard",
+      "name": "Revoltingly Resilient",
+      "lore": "So vast and bloated has this warlord become that he is all but immune to the pain of injury.",
+      "effect": "Gains Regeneration and Battle-Hardened."
+    },
+    {
+      "id": "wt-dg-living-plague",
+      "category": "Death Guard",
+      "name": "Living Plague",
+      "lore": "Saturated as he is with Nurgle's contagious blessings, merely to stand before this warlord is to be assailed by an oppressive aura of plague.",
+      "effect": "All enemy units within 3\" have -1 to their Toughness (T) characteristic."
+    },
+    {
+      "id": "wt-dg-arch-contaminator",
+      "category": "Death Guard",
+      "name": "Arch Contaminator",
+      "lore": "Virulent emanations make even the deadliest toxins deadlier still.",
+      "effect": "This Warlord and any attached unit gain Poison (4+) on all equipped Melee weapons (or improve existing Poison (x) by 1, max 2+)."
+    },
+    {
+      "id": "wt-dg-master-living-dead",
+      "category": "Death Guard",
+      "name": "Master of the Living Dead",
+      "lore": "Typhus brings the shambling Walking Pox to every battlefront.",
+      "effect": "May include 1 Pox Walker unit from Codex Renegades & Heretics without taking up a Force Organization Slot (joins Typhus only).",
+      "isPresetOnly": true
+    },
+    {
+      "id": "wt-dg-primarch-xiv",
+      "category": "Death Guard",
+      "name": "Primarch of the XIV",
+      "lore": "The Death Lord's towering presence steals terror from his sons' hearts.",
+      "effect": "Friendly Death Guard units with visibility may use Mortarion's Ld for Pinning/Panic tests; while alive on the battlefield, all Death Guard units ignore Pinning.",
+      "isPresetOnly": true
+    }
+  ],
+  "ritesOfWar": [
+    {
+      "id": "row-dg-harbingers-of-nurgle",
+      "name": "Harbingers of Nurgle",
+      "lore": "The 1st Plague Company of the Death Guard who spread the walking pox behind Typhus the Traveler.",
+      "restrictions": [
+        "If your army contains Typhus, he must be your Warlord.",
+        "Your army must include at least 3 units of Pox Walkers.",
+        "Your army may not include Mortarion, Daemon Primarch of the Death Guard."
+      ],
+      "benefits": [
+        "You may field Pox Walkers from Codex Renegades & Heretics as Troops choices (they gain Support Squad).",
+        "You may field Plague Ogryns from Codex Renegades & Heretics as Elites choices.",
+        "Pox Walker units in your army gain the Deep Strike special rule."
+      ]
+    },
+    {
+      "id": "row-dg-the-ferrymen",
+      "name": "The Ferrymen",
+      "lore": "The renowned 6th Plague Company, brutal boarding parties veiled by the droning cloud of flies.",
+      "restrictions": [
+        "Your army must include at least 2 Blightlord Terminator units.",
+        "Your army must include a Chaos Lord equipped with Terminator Armour.",
+        "Your army may not contain more Vehicles, Bikes or Monsters than Infantry type units."
+      ],
+      "benefits": [
+        "You may field Blightlord Terminator units as Troops choices.",
+        "You may field Foetid Bloat Drones as Elites choices instead of Fast Attack choices.",
+        "During the first Battle Round, all friendly Death Guard units gain the benefit of Heavy Cover."
+      ]
+    },
+    {
+      "id": "row-dg-mortarions-chosen",
+      "name": "Mortarion's Chosen",
+      "lore": "The 7th Plague Company — master alchemists and silent Deathshroud bodyguards of the Daemon Primarch.",
+      "restrictions": [
+        "Your army must include at least 1 unit of Deathshroud Terminators.",
+        "If Mortarion, Daemon Primarch of the Death Guard is in your army, he must be your Warlord.",
+        "Your army must include at least 2 Chaos Champions."
+      ],
+      "benefits": [
+        "You may field Chaos Champions as Elites choices.",
+        "You may field Deathshroud Terminators as Troops choices.",
+        "All Spray weapons that Death Guard units in your army are equipped with gain +1 to their Strength characteristic."
+      ]
+    },
+    {
+      "id": "row-dg-plaguekin-of-nurgle",
+      "name": "Plaguekin of Nurgle",
+      "lore": "Followers of Nurgle bound together with daemons and plague-born monstrosities.",
+      "restrictions": [
+        "Your army must include at least 1 unit with the Daemon special rule.",
+        "Your army must include at least 1 Daemon Prince or Great Unclean One unit."
+      ],
+      "benefits": [
+        "You may field units with the Nurgle Keyword from Codex Chaos Daemons as part of your Primary Detachment.",
+        "You may field units with the Nurgle Keyword from Codex Renegades & Heretics as part of your Primary Detachment."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-dg-typhus",
+      "name": "Typhus",
+      "role": "HQ",
+      "points": 140,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Master of the Living Dead",
+      "stats": {
+        "Typhus": { "M": "6\"", "WS": 6, "BS": 5, "S": 4, "T": 4, "W": 4, "I": 5, "A": 4, "Ld": 10, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Cataphractii Terminator Armour", "Manreaper", "Chaos Sigil", "The Destroyer Hive", "Mark of Nurgle"],
+      "specialRules": ["Allegiance: Death Guard", "Inexorable", "Plague Fathers Chosen", "Slow & Purposeful", "Move Through Cover", "Let the Galaxy Burn", "Lord of Damnation", "Psyker (1)", "Relentless", "Bulky (2)", "Master of the Living Dead", "Feel No Pain (5+)", "Character", "Limit: 1 per Army"],
+      "options": [
+        { "id": "opt-dg-typhus-pwr-blades", "name": "Psychic Power: Blades of Putrefaction (Lore of Nurgle)", "cost": 15, "type": "psychic_power" },
+        { "id": "opt-dg-typhus-pwr-rot", "name": "Psychic Power: Nurgles Rot (Lore of Nurgle)", "cost": 0, "type": "psychic_power" },
+        { "id": "opt-dg-typhus-pwr-fleshy", "name": "Psychic Power: Fleshy Abundance (Lore of Nurgle)", "cost": 15, "type": "psychic_power" },
+        { "id": "opt-dg-typhus-pwr-curse", "name": "Psychic Power: Curse of the Leper (Lore of Nurgle)", "cost": 20, "type": "psychic_power" },
+        { "id": "opt-dg-typhus-pwr-wind", "name": "Psychic Power: Plague Wind (Lore of Nurgle)", "cost": 5, "type": "psychic_power" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Death Guard", "Chaos Lord", "Typhus", "Psyker", "Unique", "Nurgle", "M31"]
+    },
+    {
+      "id": "unit-dg-necrosius",
+      "name": "Necrosius",
+      "role": "HQ",
+      "points": 125,
+      "unitType": "Infantry",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "presetWarlordTrait": "Arch Contaminator",
+      "stats": {
+        "Necrosius": { "M": "6\"", "WS": 6, "BS": 5, "S": 4, "T": 4, "W": 4, "I": 5, "A": 4, "Ld": 10, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Warp Armour", "Power Lance", "Bolt Pistol", "Chaos Sigil", "Mark of Nurgle"],
+      "specialRules": ["Allegiance: Death Guard", "Inexorable", "Plague Fathers Chosen", "Slow & Purposeful", "Move Through Cover", "Let the Galaxy Burn", "Lord of Damnation", "Psyker (2)", "Feel No Pain (5+)", "Necromantic Power", "Character", "Limit: 1 per Army"],
+      "options": [
+        { "id": "opt-dg-nec-pwr-blades", "name": "Psychic Power: Blades of Putrefaction (Lore of Nurgle)", "cost": 15, "type": "psychic_power" },
+        { "id": "opt-dg-nec-pwr-rot", "name": "Psychic Power: Nurgles Rot (Lore of Nurgle)", "cost": 0, "type": "psychic_power" },
+        { "id": "opt-dg-nec-pwr-fleshy", "name": "Psychic Power: Fleshy Abundance (Lore of Nurgle)", "cost": 15, "type": "psychic_power" },
+        { "id": "opt-dg-nec-pwr-curse", "name": "Psychic Power: Curse of the Leper (Lore of Nurgle)", "cost": 20, "type": "psychic_power" },
+        { "id": "opt-dg-nec-pwr-wind", "name": "Psychic Power: Plague Wind (Lore of Nurgle)", "cost": 5, "type": "psychic_power" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Death Guard", "Chaos Lord", "Necrosius", "Psyker", "Unique", "Nurgle", "M31"]
+    },
+    {
+      "id": "unit-dg-mortarion",
+      "name": "Mortarion, Daemon Primarch of the Death Guard",
+      "role": "HQ",
+      "points": 325,
+      "unitType": "Primarch",
+      "modelsCount": 1,
+      "isUnique": true,
+      "limitPerArmy": 1,
+      "mandatoryWarlordIfIncluded": true,
+      "presetWarlordTrait": "Primarch of the XIV",
+      "stats": {
+        "Mortarion, Daemon Primarch of the Death Guard": { "M": "13\"", "WS": 6, "BS": 6, "S": 7, "T": 8, "W": 6, "I": 6, "A": 5, "Ld": 10, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["The Barbaran Plate", "Silence", "Phosphex Bombs", "The Lantern", "Wings", "Mark of Nurgle"],
+      "specialRules": ["Allegiance: Death Guard", "Inexorable", "Plague Fathers Chosen", "Slow & Purposeful", "Move Through Cover", "Let the Galaxy Burn", "Master of Damnation", "Bulky (4)", "Relentless", "Regeneration", "Battle-Hardened", "Stubborn", "Firing Protocols (3)", "Hammer of Wrath (1)", "Deep Strike", "Fly", "Daemon", "Feel No Pain (5+)", "Psyker (1)", "Shadow of Death", "Host of Plagues", "Character", "Limit: 1 per Army"],
+      "options": [
+        { "id": "opt-dg-mort-pwr-blades", "name": "Psychic Power: Blades of Putrefaction (Lore of Nurgle)", "cost": 15, "type": "psychic_power" },
+        { "id": "opt-dg-mort-pwr-rot", "name": "Psychic Power: Nurgles Rot (Lore of Nurgle)", "cost": 0, "type": "psychic_power" },
+        { "id": "opt-dg-mort-pwr-fleshy", "name": "Psychic Power: Fleshy Abundance (Lore of Nurgle)", "cost": 15, "type": "psychic_power" },
+        { "id": "opt-dg-mort-pwr-curse", "name": "Psychic Power: Curse of the Leper (Lore of Nurgle)", "cost": 20, "type": "psychic_power" },
+        { "id": "opt-dg-mort-pwr-wind", "name": "Psychic Power: Plague Wind (Lore of Nurgle)", "cost": 5, "type": "psychic_power" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Death Guard", "Daemon Prince", "Daemon", "Mortarion, Daemon Primarch of the Death Guard", "Primarch", "Psyker", "Unique", "Nurgle", "M31"]
+    },
+    {
+      "id": "unit-dg-plague-marines",
+      "name": "Plague Marines",
+      "role": "Troops",
+      "points": 85,
+      "perModelCost": 15,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 15,
+      "modelLayouts": [
+        { "name": "Plague Champion", "count": 1, "isLeader": true, "statsKey": "Plague Champion", "wargear": ["Plague Knife", "Boltgun", "Bolt Pistol", "Power Armour", "Blight Grenades", "Krak Grenades", "Mark of Nurgle"] },
+        { "name": "Plague Marine", "count": 4, "canAddMore": true, "statsKey": "Plague Marine", "wargear": ["Plague Knife", "Boltgun", "Bolt Pistol", "Power Armour", "Blight Grenades", "Krak Grenades", "Mark of Nurgle"] }
+      ],
+      "stats": {
+        "Plague Marine": { "M": "6\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 1, "I": 4, "A": 1, "Ld": 7, "Sv": "3+" },
+        "Plague Champion": { "M": "6\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 1, "I": 4, "A": 2, "Ld": 8, "Sv": "3+" }
+      },
+      "defaultWargear": ["Plague Knife", "Boltgun", "Bolt Pistol", "Power Armour", "Blight Grenades", "Krak Grenades", "Mark of Nurgle"],
+      "specialRules": ["Allegiance: Death Guard", "Inexorable", "Plague Fathers Chosen", "Slow & Purposeful", "Move Through Cover", "Let the Galaxy Burn", "Feel No Pain (5+)"],
+      "options": [
+        { "id": "opt-dg-pm-add", "name": "Include up to 10 additional Plague Marines for 15pts each.", "cost": 15, "type": "add_model" },
+        { "id": "opt-dg-pm-blight", "name": "Exchange Boltgun for Blight Launcher (2 in 4)", "cost": 10, "type": "exchange_weapon", "quotaGroup": "pm-special", "quotaPerModels": 4, "quotaAllowance": 2 },
+        { "id": "opt-dg-pm-belcher", "name": "Exchange Boltgun for Plague Belcher (2 in 4)", "cost": 5, "type": "exchange_weapon", "quotaGroup": "pm-special", "quotaPerModels": 4, "quotaAllowance": 2 },
+        { "id": "opt-dg-pm-plasma", "name": "Exchange Boltgun for Plasma Gun (2 in 4)", "cost": 10, "type": "exchange_weapon", "quotaGroup": "pm-special", "quotaPerModels": 4, "quotaAllowance": 2 },
+        { "id": "opt-dg-pm-melta", "name": "Exchange Boltgun for Meltagun (2 in 4)", "cost": 15, "type": "exchange_weapon", "quotaGroup": "pm-special", "quotaPerModels": 4, "quotaAllowance": 2 },
+        { "id": "opt-dg-pm-flail", "name": "Exchange Boltgun for Flail of Corruption (2 in 4)", "cost": 15, "type": "exchange_weapon", "quotaGroup": "pm-special", "quotaPerModels": 4, "quotaAllowance": 2 },
+        { "id": "opt-dg-pm-cleaver", "name": "Exchange Boltgun for Great Plague Cleaver (2 in 4)", "cost": 20, "type": "exchange_weapon", "quotaGroup": "pm-special", "quotaPerModels": 4, "quotaAllowance": 2 },
+        { "id": "opt-dg-pm-axe", "name": "Exchange Boltgun for Power Axe", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-dg-pm-maul", "name": "Exchange Boltgun for Power Maul", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-dg-pm-icon", "name": "Take Icon of Chaos for 10pts.", "cost": 10, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-dg-pm-spewer", "name": "Exchange Boltgun for Plague Spewer (1 in 9)", "cost": 5, "type": "exchange_weapon", "quotaGroup": "pm-spewer", "quotaPerModels": 9, "quotaAllowance": 1 },
+        { "id": "opt-dg-pm-champ-psword", "name": "Plague Champion: Take Power Sword for 5pts.", "cost": 5, "type": "purchase_wargear", "maxCount": 1 },
+        { "id": "opt-dg-pm-champ-ppistol", "name": "Plague Champion: Exchange Bolt Pistol for Plasma Pistol", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-dg-pm-champ-pgun", "name": "Plague Champion: Exchange Bolt Pistol for Plasma Gun", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-dg-pm-champ-paxe", "name": "Plague Champion: Exchange Plague Knife for Power Axe", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-dg-pm-champ-pmaul", "name": "Plague Champion: Exchange Plague Knife for Power Maul", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-dg-pm-champ-pfist", "name": "Plague Champion: Exchange Plague Knife for Power Fist", "cost": 20, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Despoiler", "Death Guard", "Plague Marines", "Nurgle", "M31"]
+    },
+    {
+      "id": "unit-dg-blightlord-terminators",
+      "name": "Blightlord Terminators",
+      "role": "Elite",
+      "points": 225,
+      "perModelCost": 42,
+      "unitType": "Infantry",
+      "modelsCount": 5,
+      "maxModelsCount": 10,
+      "modelLayouts": [
+        { "name": "Blightlord Terminator Champion", "count": 1, "isLeader": true, "statsKey": "Blightlord Terminator Champion", "wargear": ["Combi Bolter", "Power Sword", "Cataphractii Terminator Armour", "Mark of Nurgle"] },
+        { "name": "Blightlord Terminator", "count": 4, "canAddMore": true, "statsKey": "Blightlord Terminator", "wargear": ["Combi Bolter", "Power Sword", "Cataphractii Terminator Armour", "Mark of Nurgle"] }
+      ],
+      "stats": {
+        "Blightlord Terminator": { "M": "5\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 4, "A": 2, "Ld": 8, "Sv": "2+", "Inv": "4+" },
+        "Blightlord Terminator Champion": { "M": "5\"", "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 4, "A": 2, "Ld": 8, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Combi Bolter", "Power Sword", "Cataphractii Terminator Armour", "Mark of Nurgle"],
+      "specialRules": ["Allegiance: Death Guard", "Inexorable", "Plague Fathers Chosen", "Move Through Cover", "Let the Galaxy Burn", "Aura of Entropy", "Relentless", "Slow & Purposeful", "Feel No Pain (5+)", "Bulky (2)"],
+      "options": [
+        { "id": "opt-dg-bl-add", "name": "Include up to 5 additional Blightlord Terminators for 42pts each.", "cost": 42, "type": "add_model" },
+        { "id": "opt-dg-bl-axe", "name": "Exchange Power Sword for Power Axe", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-dg-bl-cflamer", "name": "Exchange Combi Bolter for Combi-Flamer", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-dg-bl-cplasma", "name": "Exchange Combi Bolter for Combi-Plasma", "cost": 10, "type": "exchange_weapon" },
+        { "id": "opt-dg-bl-cmelta", "name": "Exchange Combi Bolter for Combi Melta", "cost": 15, "type": "exchange_weapon" },
+        { "id": "opt-dg-bl-spewer", "name": "Exchange Combi Bolter for Plague Spewer (1 in 4)", "cost": 5, "type": "exchange_weapon", "quotaGroup": "bl-heavy", "quotaPerModels": 4, "quotaAllowance": 1 },
+        { "id": "opt-dg-bl-reaper", "name": "Exchange Combi Bolter for Reaper Autocannon (1 in 4)", "cost": 15, "type": "exchange_weapon", "quotaGroup": "bl-heavy", "quotaPerModels": 4, "quotaAllowance": 1 },
+        { "id": "opt-dg-bl-blight", "name": "Exchange Combi Bolter for Blight Launcher (1 in 4)", "cost": 10, "type": "exchange_weapon", "quotaGroup": "bl-heavy", "quotaPerModels": 4, "quotaAllowance": 1 },
+        { "id": "opt-dg-bl-flail", "name": "Exchange Power Sword & Combi Bolter for Flail of Corruption (1 in 4)", "cost": 10, "type": "exchange_weapon", "quotaGroup": "bl-flail", "quotaPerModels": 4, "quotaAllowance": 1 }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Death Guard", "Blightlord Terminators", "Veterans", "Terminators", "Nurgle", "M31"]
+    },
+    {
+      "id": "unit-dg-deathshroud-terminators",
+      "name": "Deathshroud Terminators",
+      "role": "Elite",
+      "points": 145,
+      "perModelCost": 49,
+      "unitType": "Infantry",
+      "modelsCount": 3,
+      "maxModelsCount": 5,
+      "limitPerArmy": 1,
+      "modelLayouts": [
+        { "name": "Deathshroud Terminator Champion", "count": 1, "isLeader": true, "statsKey": "Deathshroud Terminator Champion", "wargear": ["Manreaper", "2 Plague Spurt Gauntlets", "Cataphractii Terminator Armour", "Mark of Nurgle"] },
+        { "name": "Deathshroud Terminator", "count": 2, "canAddMore": true, "statsKey": "Deathshroud Terminator", "wargear": ["Manreaper", "Plague Spurt Gauntlets", "Cataphractii Terminator Armour", "Mark of Nurgle"] }
+      ],
+      "stats": {
+        "Deathshroud Terminator": { "M": "5\"", "WS": 5, "BS": 4, "S": 4, "T": 5, "W": 2, "I": 4, "A": 2, "Ld": 8, "Sv": "2+", "Inv": "4+" },
+        "Deathshroud Terminator Champion": { "M": "5\"", "WS": 5, "BS": 4, "S": 4, "T": 5, "W": 2, "I": 4, "A": 2, "Ld": 8, "Sv": "2+", "Inv": "4+" }
+      },
+      "defaultWargear": ["Manreaper", "Plague Spurt Gauntlets", "Cataphractii Terminator Armour", "Mark of Nurgle"],
+      "specialRules": ["Allegiance: Death Guard", "Inexorable", "Plague Fathers Chosen", "Move Through Cover", "Let the Galaxy Burn", "Relentless", "Slow & Purposeful", "Bulky (2)", "Feel No Pain (5+)", "Limit: 1 per Army"],
+      "options": [
+        { "id": "opt-dg-ds-add", "name": "Include up to 2 additional Deathshroud Terminators for 49pts each.", "cost": 49, "type": "add_model" },
+        { "id": "opt-dg-ds-tartaros", "name": "All models exchange Cataphractii Terminator Armour for Tartaros Terminator Armour for 5pts.", "cost": 5, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Death Guard", "Deathshroud Terminators", "Veterans", "Terminators", "Nurgle", "M31"]
+    },
+    {
+      "id": "unit-dg-myphitic-blight-hauler",
+      "name": "Myphitic Blight Hauler",
+      "role": "Elite",
+      "points": 145,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Myphitic Blight Hauler": { "M": "9\"", "WS": 4, "BS": 4, "S": 5, "T": 5, "W": 3, "I": 4, "A": 3, "Ld": 10, "Sv": "3+" }
+      },
+      "defaultWargear": ["Daemon Engine Armour", "Close Combat Weapon", "Bile Spurt", "Missile Launcher", "Multi-Melta", "Mark of Nurgle"],
+      "specialRules": ["Allegiance: Death Guard", "Inexorable", "Plague Fathers Chosen", "Slow & Purposeful", "Let the Galaxy Burn", "Daemon", "Regeneration", "Hammer of Wrath (1)", "Relentless", "Firing Protocols (2)", "Move Through Cover", "Feel No Pain (5+)"],
+      "options": [],
+      "keywords": ["Chaos", "Chaos Space Marine", "Death Guard", "Daemon", "Daemon Engine", "Myphitic Blight Hauler", "Nurgle", "M36"]
+    },
+    {
+      "id": "unit-dg-foetid-bloat-drone",
+      "name": "Foetid Bloat Drone",
+      "role": "Fast Attack",
+      "points": 120,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Foetid Bloat Drone": { "M": "13\"", "WS": 4, "BS": 4, "S": 5, "T": 6, "W": 3, "I": 4, "A": 3, "Ld": 10, "Sv": "3+" }
+      },
+      "defaultWargear": ["Daemon Engine Armour", "Close Combat Weapon", "Rotor Jets", "2 Plague Spewer", "Mark of Nurgle"],
+      "specialRules": ["Allegiance: Death Guard", "Inexorable", "Plague Fathers Chosen", "Slow & Purposeful", "Let the Galaxy Burn", "Daemon", "Regeneration", "Hammer of Wrath (2)", "Deep Strike", "Fly", "Firing Protocols (2)", "Move Through Cover", "Feel No Pain (5+)"],
+      "options": [
+        { "id": "opt-dg-drone-mower", "name": "Exchange 2 Plague Spewer for Fleshmower", "cost": 5, "type": "exchange_weapon" },
+        { "id": "opt-dg-drone-launcher", "name": "Exchange 2 Plague Spewer for Heavy Blight Launcher", "cost": 15, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Death Guard", "Daemon", "Daemon Engine", "Foetid Bloat Drone", "Nurgle", "M36"]
+    },
+    {
+      "id": "unit-dg-plague-burst-crawler",
+      "name": "Plague Burst Crawler",
+      "role": "Heavy Support",
+      "points": 155,
+      "unitType": "Monster",
+      "modelsCount": 1,
+      "stats": {
+        "Plague Burst Crawler": { "M": "9\"", "WS": 4, "BS": 4, "S": 6, "T": 7, "W": 4, "I": 4, "A": 3, "Ld": 10, "Sv": "3+" }
+      },
+      "defaultWargear": ["Daemon Engine Armour", "Close Combat Weapon", "Heavy Stubber", "Plague Burst Mortar", "2 Plague Spewer", "Mark of Nurgle"],
+      "specialRules": ["Allegiance: Death Guard", "Inexorable", "Plague Fathers Chosen", "Slow & Purposeful", "Let the Galaxy Burn", "Daemon", "Regeneration", "Hammer of Wrath (1)", "Relentless", "Move Through Cover", "Firing Protocols (3)", "Feel No Pain (5+)"],
+      "options": [
+        { "id": "opt-dg-pbc-las", "name": "Exchange 2 Plague Spewer for 2 Lascannons", "cost": 30, "type": "exchange_weapon" }
+      ],
+      "keywords": ["Chaos", "Chaos Space Marine", "Death Guard", "Daemon", "Daemon Engine", "Plague Burst Crawler", "Nurgle", "M36"]
+    }
+  ]
+}

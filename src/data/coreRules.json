@@ -1,0 +1,406 @@
+[
+  {
+    "id": "sec-1",
+    "code": "1.0",
+    "title": "Core Concepts",
+    "category": "core",
+    "content": "This section of the core rules contains important principles that are used in all games of the Long War. Rules terms appear in Bold. Keywords appear in Bold Red, and unit names/types appear in Blue Bold.",
+    "subsections": [
+      {
+        "code": "1.1",
+        "title": "Factions, Codices and Missions",
+        "content": "To play a game of the Long War, first you must pick the factions you wish to include in your army (see 1.4). Each Faction has its own Codex, which contains the Army rules, points and data sheets for that faction. Then you and your opponent must agree on a Battleplan to use from a Battle pack. The Battleplan contains the instructions on how to pick your army, set up a mission, set up the battlefield and what you need to do to win the game."
+      },
+      {
+        "code": "1.2",
+        "title": "Models & Coherency",
+        "content": "The miniatures that make up your army are referred to as models. Most models have a plastic base used when measuring distances. The base is considered part of the model. A model cannot be set up or end a move on top of another model wholly or partially. Friendly models are your army; enemy models are your opponent's. Removed from play models are placed to one side."
+      },
+      {
+        "code": "1.3.3",
+        "title": "Unit Coherency",
+        "content": "Units must be set up and finish every move as a single Coherent group. Each model in a unit except for Vehicle models are coherent if within 2\" horizontally and 6\" vertically of at least 1 other model in the unit. If a unit cannot end a turn in coherency, the controlling player removes models until in coherency or able to move into coherency."
+      },
+      {
+        "code": "1.4.1",
+        "title": "Factions & Army Construction",
+        "content": "All units in your army must be from the same faction or from an allied faction. The Long War factions include: Space Marines, Imperial Guard, Sisters of Battle, Talons of the Emperor, Imperial Agents, Adeptus Mechanicus, Chaos Space Marines, Renegades & Heretics, Chaos Daemons, Craftworld Eldar, Ynnari, Dark Eldar, Leagues of Votann, T'au Empire, Orks, Necron Dynasties, Tyranids, Genestealer Cults."
+      },
+      {
+        "code": "1.4.2",
+        "title": "Your Warlord",
+        "content": "After picking your army, you must pick 1 unit in your army with the Character special rule to be your Warlord. That unit must have the HQ or Lord of War battlefield Role."
+      },
+      {
+        "code": "1.5",
+        "title": "Tools of War, Distances & Dice",
+        "content": "Distances are in inches (\"). Measured base-to-base (hull-to-base for vehicles without bases; aircraft measure from base unless hovering). Six-sided dice (D6) are used. Modifiers apply after re-rolls. An unmodified roll refers to dice after re-rolls but before modifiers."
+      },
+      {
+        "code": "1.7",
+        "title": "Special Rules Hierarchy & Triggers",
+        "content": "A Rule in a Codex supersedes a rule in the main rulebook. Higher numbered rules supersede earlier ones. Simultaneous effects: active player applies their effects first, then opponent. Contradictory effects: the last one applied takes precedence. Triggered effects (e.g. roll of 6): applied immediately; if multiple triggered by same roll, roll maker chooses only one to apply. Shooting/Fighting twice: cannot exceed twice in the same phase. Characteristics cannot be reduced below 1 (except saves/wounds). Rounding: always round up."
+      }
+    ],
+    "tags": ["core", "concepts", "warlord", "factions"]
+  },
+  {
+    "id": "sec-3",
+    "code": "3.0",
+    "title": "Deployment & Reserves",
+    "category": "core",
+    "content": "After battlefield setup, players deploy armies per battleplan. No more than 50% of your army may be placed in reserves during deployment.",
+    "subsections": [
+      {
+        "code": "3.1",
+        "title": "Reserve Units",
+        "content": "Keep reserve units to one side. At the start of the fourth battle round, units still in reserve that have not arrived are destroyed. Units cannot cast powers or use special rules while in reserve unless specifically noted."
+      },
+      {
+        "code": "3.2",
+        "title": "Summoned Units",
+        "content": "Units added to your army once the battle is underway. Count as having made a Normal Movement on arrival. Arrive via Outflank without rolling, or Deep Strike with Minor Deviation. Do not count for Victory Points in scenarios unless noted."
+      },
+      {
+        "code": "3.5",
+        "title": "Ongoing Reserves",
+        "content": "Units entering reserves from the battlefield are placed in ongoing reserves and are NOT destroyed at the start of round 4."
+      }
+    ],
+    "tags": ["deployment", "reserves", "summoned"]
+  },
+  {
+    "id": "sec-4",
+    "code": "4.0",
+    "title": "Battle Rounds & Turn Sequence",
+    "category": "core",
+    "content": "A battle lasts 5 battle rounds. At start of round 1, players make a priority roll (highest rolls wins and decides who goes first). Turn Sequence: 1. Movement Phase, 2. Shooting Phase, 3. Charge Phase, 4. Combat Phase.",
+    "subsections": [
+      {
+        "code": "5.0",
+        "title": "Phase Flow",
+        "content": "Each turn consists of Movement -> Shooting -> Charge -> Combat. After both players have completed their turns, resolve End of Battle Round, then begin the next round."
+      }
+    ],
+    "tags": ["turns", "sequence", "priority"]
+  },
+  {
+    "id": "sec-6",
+    "code": "6.0",
+    "title": "Movement Phase",
+    "category": "movement",
+    "content": "Pick friendly units to make a Normal Move, Advance, Retreat, or Remain Stationary.",
+    "subsections": [
+      {
+        "code": "6.1",
+        "title": "Normal Move",
+        "content": "Move each model up to Movement (M)\". Cannot move within 3\" of enemy units."
+      },
+      {
+        "code": "6.1.1",
+        "title": "Flyers & Minimum Move",
+        "content": "Units with min-max move (e.g. 20-30\") must move at least the minimum or be destroyed as a casualty (does not apply on Retreat)."
+      },
+      {
+        "code": "6.1.2",
+        "title": "Embarking & Disembarking",
+        "content": "Disembark up to M\" if Transport remained stationary or moved less than half M. Cannot disembark if Transport advanced. Embark if ending normal move wholly within 3\" of Transport. Cannot embark the same turn as disembarking."
+      },
+      {
+        "code": "6.2",
+        "title": "Retreat",
+        "content": "For units within 1\" of enemy. Move up to M\", must end >3\" away from all enemies. May still shoot in Shooting Phase as Snap Shots (full BS for Fly or Vehicles with Fade & Fire, or Pistols)."
+      },
+      {
+        "code": "6.3",
+        "title": "Advance",
+        "content": "Increase M by model's Initiative (I)\". No part of move within 3\" of enemies. Cannot shoot or charge this turn."
+      },
+      {
+        "code": "6.5",
+        "title": "Fall Back Move",
+        "content": "Special move made on failed Panic or Rallying test: 2D6\" directly toward nearest board edge. Not slowed by terrain. Must stay 3\" from enemies. Trapped models are slain. Can only fire Snap Shots; cannot embark or charge. Charged while falling back = automatic sweeping advance wounds!"
+      },
+      {
+        "code": "6.6",
+        "title": "Rallying",
+        "content": "Start of Movement phase, falling back units roll 2D6 <= Ld. If passed, move up to Initiative (I)\" as normal move (cannot embark). If failed, must make another Fall Back move."
+      },
+      {
+        "code": "6.7",
+        "title": "Fleeing",
+        "content": "Moving off battlefield edge = unit has fled and is slain. Aircraft entering off-board go into Ongoing Reserves instead."
+      }
+    ],
+    "tags": ["movement", "advance", "retreat", "fallback", "rally"]
+  },
+  {
+    "id": "sec-7",
+    "code": "7.0",
+    "title": "Terrain & Movement Rules",
+    "category": "terrain",
+    "content": "Models cannot pass through other models or impassable terrain. Base must sit stably on terrain ledges.",
+    "subsections": [
+      {
+        "code": "7.2",
+        "title": "Vehicles & Aircraft Pivoting",
+        "content": "Vehicles pivot freely from center; pivoting only counts as stationary. Aircraft pivot up to 90 degrees once as part of move."
+      },
+      {
+        "code": "7.3.1",
+        "title": "Jumping Down",
+        "content": "Trace to ledge, drop down. Vertical drop doesn't consume movement, but model must make a Dangerous Terrain test (unless Infantry/Swarm/Beast/Monster climbing down and counting vertical distance)."
+      },
+      {
+        "code": "7.3.2",
+        "title": "Breachable Terrain",
+        "content": "Ruins/windows that models can pass through. Always treated as Difficult terrain."
+      },
+      {
+        "code": "7.3.3",
+        "title": "Difficult Terrain",
+        "content": "Subtract -2\" to Movement (M). Charges through difficult terrain become Disordered charges."
+      },
+      {
+        "code": "7.3.5",
+        "title": "Dangerous Terrain Test",
+        "content": "Roll D6 for each qualifying model. On roll of 1: 1 automatic wound with no saves allowed! Vehicles suffer Immobilised result instead."
+      },
+      {
+        "code": "7.3.6",
+        "title": "Impassable Terrain",
+        "content": "Cannot be crossed or climbed. Only Fly / Aircraft can finish on top if space permits."
+      }
+    ],
+    "tags": ["terrain", "difficult", "dangerous", "breachable", "pivoting"]
+  },
+  {
+    "id": "sec-8",
+    "code": "8.0",
+    "title": "Shooting Phase",
+    "category": "shooting",
+    "content": "Active player selects units one by one to make shooting attacks with eligible ranged weapons. Each model fires 1 weapon unless special rules permit.",
+    "subsections": [
+      {
+        "code": "8.1",
+        "title": "Reactions (Overwatch & Smoke)",
+        "content": "Declared in Shooting phase. Unit gives up shooting to react in opponent's turn. Overwatch: unit attacks when charged; if uncharged, can shoot at end of enemy charge phase at target within 12\". Smoke: gives up shooting for 4+ Cover save until next movement phase."
+      },
+      {
+        "code": "8.2.1",
+        "title": "Snap Shots",
+        "content": "Hit rolls resolved at BS 1. Cannot be modified, but re-rolls are permitted. Blast weapons can never make Snap Shots."
+      },
+      {
+        "code": "8.2.2",
+        "title": "Hard to Hit (Aircraft)",
+        "content": "Attacking Aircraft resolved as Snap Shots (unmodified 6s) unless Aircraft is Hovering. Spray/Blast cannot hit flying Aircraft."
+      },
+      {
+        "code": "8.4.1",
+        "title": "Weapon Types",
+        "content": "Pistol (X): can shoot within 3\" in melee at full BS; can shoot after advancing/retreating; can charge after shooting; can shoot 2 pistols. Rapid Fire (X): double attacks at half range; cannot charge. Assault (X): can charge after shooting. Heavy (X): Snap Shots if moved; cannot charge. Grenade (X): only 1 model per unit fires; can charge after shooting; can use in melee vs Vehicle/Fortification/Aircraft."
+      },
+      {
+        "code": "8.5",
+        "title": "Attack Sequence (Steps 1 - 5)",
+        "content": "Step 1: Roll to Hit (BS chart: BS1=6+, BS2=5+, BS3=4+, BS4=3+, BS5=2+, BS6+=2+ with re-roll 1s). Step 2: Roll to Wound (S vs T chart: S>=T+2 is 2+, S=T+1 is 3+, S=T is 4+, S=T-1 is 5+, S<=T-2 is 6+) or Vehicle Penetration (D6 + S >= AV). Step 3: Save Roll (Armour, Invulnerable, or Cover. If AP <= Sv, no Armour save!). Step 4: Allocate Wounds. Step 5: Panic Tests (if >= 25% slain, 2D6 <= Ld or Fall Back)."
+      },
+      {
+        "code": "8.5.2",
+        "title": "Cover Saves",
+        "content": "Light Cover (>25% obscured): 6+ Cover save. Heavy Cover (>50% obscured): 5+ Cover save. Cover saves ignore weapon AP."
+      },
+      {
+        "code": "8.5.7",
+        "title": "Penetrating Vehicles",
+        "content": "Roll D6 + Weapon Strength vs AV (Front, Side, or Rear). If >= AV, scores Penetrating hit and roll on Vehicle Damage Chart. Vehicles have no Armour Save, but can take Invulnerable or Cover saves before damage chart roll."
+      }
+    ],
+    "tags": ["shooting", "overwatch", "smoke", "to-hit", "to-wound", "ap", "cover"]
+  },
+  {
+    "id": "sec-10",
+    "code": "10.0",
+    "title": "Vehicle, Aircraft & Fortification Damage",
+    "category": "vehicles",
+    "content": "When penetrating a vehicle, roll D6 on the damage chart (AP2: +1, AP1: +2, AP-: -1).",
+    "subsections": [
+      {
+        "code": "10.1",
+        "title": "Vehicle Damage Chart",
+        "content": "1: Superficial damage (bounces/superficial).\n2-3: Crew shaken or injured (unit is Automatically Pinned).\n4-5: Weapon destroyed (Primary weapon destroyed; if none left, secondary weapons destroyed; if none, immobilised).\n6: Immobilised (cannot move, charge, pile-in, or sweeping advance. If already immobilised, counts as weapon destroyed. Aircraft explode on Critical hit instead).\n7+: Critical Hit (Roll D3: 1=Crippled & Wreck terrain; 2=Explodes 5\" S5 AP5; 3=Out of Control moves D6\", then explodes 5\" S5 AP5 & becomes wreck)."
+      },
+      {
+        "code": "10.2",
+        "title": "Transport Destroyed (Emergency Disembark)",
+        "content": "Embarked models place within 3\". Roll D6 per model: on roll of 1, model is slain. Models that cannot fit are slain."
+      },
+      {
+        "code": "10.3",
+        "title": "Primary & Secondary Weapons",
+        "content": "Secondary weapons can shoot enemy units within 3\" with no penalty. Primary weapons cannot shoot within 3\" unless melee."
+      }
+    ],
+    "tags": ["vehicles", "damage", "chart", "critical", "transport"]
+  },
+  {
+    "id": "sec-11",
+    "code": "11.0",
+    "title": "Charge Phase",
+    "category": "charges",
+    "content": "Declare charge against targets within 12\". Eligible if unit did not Advance, Retreat, Fall Back, or fire Heavy/Rapid Fire weapon.",
+    "subsections": [
+      {
+        "code": "11.1",
+        "title": "Charge Sequence",
+        "content": "1. Declare target(s). 2. Roll 2D6\". 3. First model must reach within 1/2\" of target. Successful charge grants +1 Attack bonus in combat. If failed, can move up to Initiative (I)\" but must stay >3\" from enemies and cannot fight."
+      },
+      {
+        "code": "11.1.4",
+        "title": "Disordered Charges",
+        "content": "Occurs when charging through difficult/dangerous terrain (-2\" move), charging aircraft, or charging multiple targets. Disordered charges LOSE the +1 Attack charge bonus."
+      }
+    ],
+    "tags": ["charge", "disordered", "assault"]
+  },
+  {
+    "id": "sec-12",
+    "code": "12.0",
+    "title": "Combat Phase",
+    "category": "combat",
+    "content": "Melee combats resolved in descending Initiative Order (Initiative 10 down to 0). Models in combat pile in, select weapons, and attack at their initiative step.",
+    "subsections": [
+      {
+        "code": "12.1",
+        "title": "Initiative Order",
+        "content": "Step 10: I 10 models & Hammer of Wrath. Steps 9 down to 0: models fight. Step 0: End of combat resolution, Panic tests, Sweeping Advance. Tied Initiative strikes simultaneously."
+      },
+      {
+        "code": "12.2",
+        "title": "Melee Attack Sequence",
+        "content": "Step 1: Pile in 3\". Step 2: Pick target (within 1\" or base contact). Step 3: Attacks (Base A + 1 for charge + 1 for 2 melee weapons/pistol). Step 4: To Hit WS chart (WS >= T+2 -> 2+, WS = T+1 -> 3+, WS = T or T-1 -> 4+, WS <= T-2 -> 5+). Step 5: Roll to wound (Rear AV for vehicles). Step 6: Saves (Invulnerable only; no cover saves in melee). Step 7: Allocate wounds."
+      },
+      {
+        "code": "12.3",
+        "title": "Combat Resolution & Sweeping Advance",
+        "content": "Total unsaved wounds inflicted by each side. Highest wounds wins! Loser rolls Panic test (2D6 <= Ld). If failed, falls back 2D6\". Winner may make Sweeping Advance (I + D6\"). If sweeping unit reaches fleeing enemy within 3\", fleeing unit takes automatic wounds equal to models within 3\" (no saves) and is locked in combat!"
+      }
+    ],
+    "tags": ["combat", "initiative", "melee", "sweeping", "pile-in"]
+  },
+  {
+    "id": "sec-15",
+    "code": "15.0",
+    "title": "Universal Special Rules (USRs)",
+    "category": "usr",
+    "content": "Full catalog of Universal Special Rules shared across all armies in The Long War.",
+    "subsections": [
+      { "code": "USR-1", "title": "Adamantium Will", "content": "When targeted by Psychic Weapon or Psychic Power, attack is resolved with -1 to hit and -1 to wound." },
+      { "code": "USR-2", "title": "Assault Vehicle", "content": "Embarked models can shoot and fight while embarked. Measuring from vehicle hull. Disembark slain on 1 or 2 if transport explodes. Pinned with transport." },
+      { "code": "USR-3", "title": "Bulky (X)", "content": "Each model counts as X models for transport capacity." },
+      { "code": "USR-4", "title": "Battle Smith (X)", "content": "In Shooting Phase, forfeit shooting to perform X Machine Rites on 2D6 <= Ld." },
+      { "code": "USR-5", "title": "Battle-Hardened", "content": "Treats Toughness (T) as 1 higher for determining Instant Death." },
+      { "code": "USR-6", "title": "Character", "content": "May attach to a friendly unit of same type (2+ models) during deployment. Wounds resolved against character or unit. Sets to reactions together." },
+      { "code": "USR-7", "title": "Counter Attack", "content": "When charged, gains +1 Attacks (A) until end of following Combat Phase." },
+      { "code": "USR-8", "title": "Crusader", "content": "Rolls an extra D6 when making Sweeping Advance rolls." },
+      { "code": "USR-9", "title": "Deep Strike", "content": "Deploy off board. Arrives turn 2+ >3\" from enemy. Roll D6: 1-2 Mishap (back to reserve); 3-4 Minimal Deviation (opponent scatters 5\"); 5-6 Perfect landing. Can charge turn of arrival!" },
+      { "code": "USR-10", "title": "Deny the Witch", "content": "Enemy Psykers within 24\" and LOS suffer -1 to Ld on Psychic tests." },
+      { "code": "USR-11", "title": "Fade & Fire", "content": "May perform a Retreat move and still shoot at full Ballistic Skill." },
+      { "code": "USR-12", "title": "Feel no Pain (X+)", "content": "Roll D6 when allocated a wound; if >= X, wound is ignored." },
+      { "code": "USR-13", "title": "Fear (X)", "content": "Enemy units within 3\" suffer -X to Leadership (LD)." },
+      { "code": "USR-14", "title": "Fleet", "content": "May Advance and still declare a charge in the Charge Phase." },
+      { "code": "USR-15", "title": "Fly", "content": "Ignores models and terrain when moving. Can charge Aircraft. Can retreat and shoot at full BS." },
+      { "code": "USR-16", "title": "Expendable", "content": "Does not count as contesting if enemy within 6\". Never counts for VP when slain." },
+      { "code": "USR-17", "title": "Frenzy", "content": "Once wounded or models slain, permanently gains +1 Attack but must always charge if within 12\"." },
+      { "code": "USR-18", "title": "Firing Protocols (X)", "content": "Can attack with X different weapons in shooting phase, targeting different units." },
+      { "code": "USR-19", "title": "Furious Charge (X)", "content": "Gains +1 Strength (S) in combat phase on turns it successfully charged." },
+      { "code": "USR-20", "title": "Hammer of Wrath (X)", "content": "At Initiative 10 on charge, makes X attacks at Strength User AP6 (AP2 if W4+ Monster/Vehicle/Walker) hitting automatically." },
+      { "code": "USR-21", "title": "Hatred (X)", "content": "Re-roll wound rolls of 1 against enemy units (or specified keyword)." },
+      { "code": "USR-22", "title": "Hit & Run", "content": "At Initiative 0, pass Initiative test (D6 <= I) to make immediate normal move and escape combat." },
+      { "code": "USR-23", "title": "Hover", "content": "Aircraft chooses at start of movement to Hover: M becomes 12\", +1 BS, treated as Vehicle, hit normally (not 6s)." },
+      { "code": "USR-24", "title": "Infiltrate", "content": "Deploy anywhere outside enemy deployment zone >6\" from other infiltrators after normal deployment." },
+      { "code": "USR-25", "title": "Last Stand", "content": "If slain before eligible to fight, still fights at Initiative 1 before being removed." },
+      { "code": "USR-26", "title": "Monster Hunter", "content": "Re-roll wound rolls against Monster type units." },
+      { "code": "USR-27", "title": "Move through Cover", "content": "Ignores effects of Difficult and Dangerous terrain." },
+      { "code": "USR-28", "title": "Outflank", "content": "From reserves on 3+, deploy wholly within M\" of any board edge >6\" from enemy." },
+      { "code": "USR-29", "title": "Preferred Enemy (X)", "content": "Re-roll hit rolls of 1 against specified targets." },
+      { "code": "USR-30", "title": "Psyker (X)", "content": "Can cast X powers per shooting phase on 2D6 <= Ld. Perils on double 1 or double 6!" },
+      { "code": "USR-31", "title": "Relentless", "content": "Fire Heavy weapons at full BS after moving. Can charge after firing Heavy/Rapid Fire weapons." },
+      { "code": "USR-32", "title": "Scout", "content": "After deployment before round 1, make a free normal move." },
+      { "code": "USR-33", "title": "Slow and Purposeful", "content": "No reactions (except smoke). Cannot Advance or Sweeping Advance." },
+      { "code": "USR-34", "title": "Sprint (X)", "content": "Adds +X\" to all Advance and Charge moves." },
+      { "code": "USR-35", "title": "Stubborn", "content": "Never suffers negative modifiers to Leadership." },
+      { "code": "USR-36", "title": "Sudden Strike", "content": "+1 Initiative (I) in combat phase on turns it completed a charge." },
+      { "code": "USR-37", "title": "Super Heavy (X)", "content": "Has X Structure Points; ignores wrecked/explode until Structure points depleted. 10\" S6 AP4 explosion." },
+      { "code": "USR-38", "title": "Tank Hunters", "content": "Roll 2D6 on Vehicle damage chart and pick result." },
+      { "code": "USR-39", "title": "Zealot", "content": "+1 Attacks (A) in combat phase after completing a charge." },
+      { "code": "USR-40", "title": "Skirmisher", "content": "3\" horizontal / 9\" vertical coherency, +1 to Cover Saves (max 4+)." },
+      { "code": "USR-41", "title": "Support Squad", "content": "May NOT be fielded as a compulsory choice in Force Organization." }
+    ],
+    "tags": ["usr", "special-rules", "universal"]
+  },
+  {
+    "id": "sec-16",
+    "code": "16.0",
+    "title": "Weapon Special Rules",
+    "category": "weapon_usr",
+    "content": "Special rules for ranged and melee weaponry.",
+    "subsections": [
+      { "code": "W-1", "title": "Arcing (X)", "content": "Hit rolls >= X inflict 2 hits instead of 1." },
+      { "code": "W-2", "title": "Bane (X)", "content": "Target may not make Invulnerable saves against wounds caused by this weapon." },
+      { "code": "W-3", "title": "Barrage (X)", "content": "Scores +X additional hits under blast marker." },
+      { "code": "W-4", "title": "Piercing", "content": "Treated as Strength x2 if completed a charge." },
+      { "code": "W-5", "title": "Blast (Small / Large)", "content": "Place 2\" or 3\" blast marker touching target. On miss, opponent scatters D6\" or D6+2\"." },
+      { "code": "W-6", "title": "Blind", "content": "Target cannot make reactions and halves BS & WS until end of next combat phase." },
+      { "code": "W-7", "title": "Bombing Run", "content": "Attacks enemy unit passed over in movement. Always hits Rear Armor." },
+      { "code": "W-8", "title": "Concussive", "content": "Target halves Initiative (I) until end of following combat phase." },
+      { "code": "W-9", "title": "Crushing (X)", "content": "Wound rolls >= X inflict 2 wounds instead of 1." },
+      { "code": "W-10", "title": "Gets Hot!", "content": "Roll of 1 to hit inflicts 1 wound on firer (Armour save allowed). Vehicle suffers Weapon Destroyed." },
+      { "code": "W-11", "title": "Haywire (X+)", "content": "Scores wound or penetrating hit on Vehicles/Automata/Walkers/Drones on X+ regardless of Toughness/AV." },
+      { "code": "W-12", "title": "Ignores Cover", "content": "Cover saves cannot be taken." },
+      { "code": "W-13", "title": "Lance", "content": "Vehicle/Knight/Aircraft Armor Value higher than 12 counts as 12." },
+      { "code": "W-14", "title": "Master-Crafted", "content": "Re-roll 1 hit roll per phase (or 1 wound roll for Spray)." },
+      { "code": "W-15", "title": "Melta", "content": "+2 Strength within half range or melee." },
+      { "code": "W-16", "title": "Murderous Strike (X+)", "content": "Wound roll >= X counts as Instant Death (D3 wounds vs Monsters/Walkers/Primarchs)." },
+      { "code": "W-17", "title": "Pinning", "content": "Target must make Pinning test (2D6 <= Ld) or suffer Pinned (-1 hit, half M, no reactions)." },
+      { "code": "W-18", "title": "Poison (X+)", "content": "Always wounds on X+ against non-vehicles." },
+      { "code": "W-19", "title": "Rending (X+)", "content": "Wound roll of X+ resolves at AP2. +1 Strength vs Vehicle AV." },
+      { "code": "W-20", "title": "Shred", "content": "Re-roll all failed wound rolls." },
+      { "code": "W-21", "title": "Spray", "content": "Automatic hits on models within range (max 5 hits; max 10 if Linked). Ignores cover. Max 5 on overwatch." },
+      { "code": "W-22", "title": "Skyfire", "content": "Fires at Aircraft with full BS. -1 to hit vs non-flyers." },
+      { "code": "W-23", "title": "Sunder", "content": "Re-rolls penetration rolls against Vehicles." },
+      { "code": "W-24", "title": "Unwieldy", "content": "Initiative reduced to 1 in melee." },
+      { "code": "W-25", "title": "Two-Handed", "content": "Does not gain +1 Attack for extra melee weapon." },
+      { "code": "W-26", "title": "Parry", "content": "Counts WS as +1 higher when attacked in combat." },
+      { "code": "W-27", "title": "Deflagrate", "content": "Each unsaved wound inflicts an additional automatic hit." }
+    ],
+    "tags": ["weapons", "traits", "lance", "melta", "poison", "rending", "haywire"]
+  },
+  {
+    "id": "sec-17",
+    "code": "17.0",
+    "title": "Unit Types",
+    "category": "unit_types",
+    "content": "Rules, characteristics and innate abilities for all Unit Types.",
+    "subsections": [
+      { "code": "UT-1", "title": "Infantry", "content": "Movement: 6\". Can Go to Ground when targeted for +1 Cover Save (max 4+) and becomes Pinned." },
+      { "code": "UT-2", "title": "Cavalry", "content": "Movement: 12\". Hammer of Wrath (1), Outflank, Fleet, Relentless, Fade & Fire, Auto Advance 6\", re-roll Cover saves if Advanced." },
+      { "code": "UT-3", "title": "Monster", "content": "Movement: 8\". Regeneration, Hammer of Wrath (1), Move through Cover, fire Heavy/Rapid Fire and charge." },
+      { "code": "UT-4", "title": "Walker", "content": "Movement: 8\". Relentless, Hammer of Wrath (1), Firing Protocols (All)." },
+      { "code": "UT-5", "title": "Drones", "content": "Movement: 8\". Hammer of Wrath (1), Relentless, Advance 6\", Fly." },
+      { "code": "UT-6", "title": "Vehicle", "content": "Movement: 12\". Relentless, Hammer of Wrath (1), Fade & Fire, Firing Protocols (All), Auto Advance 6\". Front/Side/Rear AV. Immune to Panic/Pinning." },
+      { "code": "UT-7", "title": "Battlesuit", "content": "Movement: 8\". Hammer of Wrath (1), Deep Strike, Firing Protocols (2). Advance 6\" with Fly." },
+      { "code": "UT-8", "title": "Swarm", "content": "Movement: 8\". Regeneration, Hit & Run, Move through Cover. Ignores Instant Death except from Spray/Blast." },
+      { "code": "UT-9", "title": "Jetbike", "content": "Movement: 14\". Hammer of Wrath (1), Outflank, Relentless, Fleet, Fade & Fire, Auto Advance 6\", Fly, re-roll Cover if Advanced." },
+      { "code": "UT-10", "title": "Bike", "content": "Movement: 12\". Hammer of Wrath (1), Outflank, Relentless, Fleet, Fade & Fire, Auto Advance 6\", re-roll Cover if Advanced." },
+      { "code": "UT-11", "title": "Beast", "content": "Movement: 10\". Hammer of Wrath (1), Sprint (1), Fleet, Move Through Cover." },
+      { "code": "UT-12", "title": "Fortification", "content": "Movement: 0\". Firing Protocols (All), Armor facings, Damage Chart. Units within 3\" not locked in combat." },
+      { "code": "UT-13", "title": "Knight", "content": "Movement: 10\". Relentless, Fade & Fire, Firing Protocols (All), Hammer of Wrath (2), Move Through Cover. Can step over smaller infantry/beasts." },
+      { "code": "UT-14", "title": "Aircraft", "content": "Movement: 20-30\". Relentless, Firing Protocols (All), Fly, Outflank, Fleet, Auto Advance 6\". Only hit on unmodified 6s in shooting. Immune to Blast/Spray unless Hovering." },
+      { "code": "UT-15", "title": "Primarch", "content": "Movement: 6\". Bulky (4), Relentless, Regeneration, Move Through Cover, Battle-Hardened, Stubborn, Firing Protocols (3). Counts as Infantry for joining. Auto-passes Panic; immune to Blind/Pinning/Concussive." },
+      { "code": "UT-16", "title": "Titan", "content": "Movement: 12\". Relentless, Hammer of Wrath (3), Super-heavy damage chart, fires all weapons. Can Retreat and still shoot/charge." }
+    ],
+    "tags": ["unit-types", "infantry", "vehicle", "aircraft", "monster"]
+  }
+]
